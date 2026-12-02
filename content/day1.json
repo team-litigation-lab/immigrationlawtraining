@@ -74,7 +74,7 @@
       "keyPoints": [
         "Immediate relatives of U.S. citizens (spouses, unmarried minor children, parents) have priority and are not subject to annual caps.",
         "Family preferences: F1 unmarried adult children of USCs (23,400); F2A spouses and minor children of LPRs (87,900); F2B unmarried adult children of LPRs (26,300); F3 married adult children of USCs (23,400); F4 brothers and sisters of USCs (65,000).",
-        "Employment preferences (each 40,040 for categories 1-3; 9,940 for 4 and 5): 1 exceptional/extraordinary talent, professors, researchers, multinational executives; 2 advanced degrees or exceptional ability; 3 skilled workers, professionals, and 'other' unskilled workers (limited to 10,000); 4 special immigrants such as religious workers; 5 investors in job-creating enterprises employing at least 10 full-time U.S. workers.",
+        "Employment preferences: 1 extraordinary ability, outstanding professors and researchers, and multinational executives (40,040); 2 advanced degrees or exceptional ability (40,040, plus unused EB-1); 3 skilled workers, professionals and 'other' workers (40,040, 'other' capped at 10,000); 4 special immigrants (9,940); 5 investors in enterprises that create at least 10 full-time jobs (9,940).",
         "The annual cap for permanent employment-based immigrants is 140,000, including spouses and unmarried minor children; unused family preference numbers from the prior year are added.",
         "Temporary employment visas (L-1, P, R-1, E, O-1, H) usually tie the worker to the sponsoring employer; there are over 20 types.",
         "Employment-based sequence: PERM labor certification (Form ETA-9089 to DOL), then Form I-140 with USCIS, then Form I-485 if in the U.S. or consular processing if abroad.",
@@ -88,10 +88,10 @@
       "summary": "Covers the humanitarian path (refugees and asylum), the Diversity Immigrant Visa lottery, and investment-based immigration. Each has its own eligibility rules, filing deadlines, and numerical limits.",
       "keyPoints": [
         "Refugees must show a well-founded fear of persecution based on race, social group, political opinion, religion, or national origin, and apply from outside the U.S.",
-        "The President sets the annual refugee admissions ceiling with Congress; the slides trace ceilings from 110,000 (FY 2017) to 18,000 (FY 2020) to 125,000 (FY 2022-2025).",
-        "Asylum: file Form I-589 within one year of arrival; there is no application fee.",
+        "The President sets the annual refugee ceiling with Congress. The slides trace it from 110,000 (FY 2017) to 18,000 (FY 2020) to 125,000 (FY 2022-2025). Update: admissions were suspended in January 2025, and the FY2026 ceiling is 17,500.",
+        "Asylum: file Form I-589 within one year of arrival. Update: since July 2025 there is a $100 filing fee plus an annual fee while the application is pending (the slide says there is no fee).",
         "An asylum applicant may include a spouse and unmarried children under 21 who are physically present in the U.S., at filing or any time before a final decision.",
-        "The DV Program ('green card lottery') offers up to 50,000 randomly selected visas a year to nationals of low-immigration countries and is managed by the Department of State.",
+        "The DV Program ('green card lottery') offers up to 50,000 randomly selected visas a year to nationals of low-immigration countries and is run by the State Department. Update: the program is in litigation, and DV-2027 registration has not opened.",
         "Diversity visa winners must adjust status by September 30 of the fiscal year; the visas do not roll over.",
         "Investment-based immigration grants residency through a substantial financial contribution; each program has its own requirements, so research and attorney consultation are essential."
       ]
@@ -134,7 +134,7 @@
       "keyPoints": [
         "Family: I-130 filed by USC or LPR, then USCIS approval and transfer to the National Visa Center (NVC), then DS-260 if abroad, then consular interview, then entry as an LPR.",
         "Employment: PERM labor certification (if applicable), then I-140, then check the Visa Bulletin for priority dates, then I-485 (in U.S.) or DS-260 (abroad), then an interview if required.",
-        "Naturalization: eligibility assessment, then Form N-400 with fee, then biometrics, then interview and civics test, then Oath of Allegiance.",
+        "Naturalization: eligibility assessment, then Form N-400 with fee (paid by card or ACH), then biometrics, then interview with the 2025 civics test, then the Oath of Allegiance.",
         "Refugee/asylum: I-589 within one year of arrival, then interview with an asylum officer (or immigration judge if referred), then decision; if granted, green card eligibility after one year."
       ]
     },
@@ -145,10 +145,10 @@
       "summary": "Lists the eight eligibility requirements for U.S. citizenship through naturalization and the main exceptions. Gathering documentation and consulting an attorney are recommended.",
       "keyPoints": [
         "LPR status for at least five years (three if married to a U.S. citizen).",
-        "Continuous residence for five years (three if married to a USC); trips abroad of six months or longer without a valid reason could disrupt it.",
+        "Continuous residence for five years (three if married to a U.S. citizen). An absence of more than 6 months is presumed to break it, and 1 year or more breaks it.",
         "Physical presence for at least half the required period: 30 months of five years, or 18 months of three years.",
         "Good moral character for the statutory period; certain criminal offenses can affect this requirement.",
-        "Basic English (read, write, speak), a civics test on U.S. history and government, willingness to take the Oath of Allegiance, and age 18 or older at application.",
+        "Basic English (read, write, speak); the 2025 civics test (128-question bank, 12 of 20 correct to pass); willingness to take the Oath of Allegiance; age 18 or older at application.",
         "Exceptions: three-year rule for spouses of USCs; disability exemptions from English/civics; expedited processes for certain military service members."
       ]
     },
@@ -165,94 +165,423 @@
     }
   ],
   "glossary": [
-    { "term": "Adjustment of Status (AOS)", "definition": "The process of applying for a green card while in the U.S. without having to leave the country; filed on Form I-485." },
-    { "term": "Consular Processing", "definition": "The process of applying for an immigrant visa at a U.S. embassy or consulate outside the U.S.; uses Form DS-260." },
-    { "term": "Affidavit of Support (Form I-864)", "definition": "A document a sponsor submits to show they can financially support an immigrant." },
-    { "term": "Employment Authorization Document (EAD)", "definition": "A card that grants the holder permission to work in the U.S. for a specified period; requested on Form I-765." },
-    { "term": "Labor Certification (PERM)", "definition": "A process employers complete, by filing Form ETA-9089 with the Department of Labor, to prove there are no qualified U.S. workers for a job before sponsoring a foreign worker." },
-    { "term": "Priority Date", "definition": "The date on which an immigrant petition is filed; it determines the immigrant's place in line for a green card." },
-    { "term": "Visa Bulletin", "definition": "A monthly U.S. Department of State publication showing the availability of immigrant visas based on priority dates." },
-    { "term": "Form I-130", "definition": "Petition for Alien Relative, filed by a U.S. citizen or LPR to establish a family relationship with a foreign national." },
-    { "term": "Form I-140", "definition": "Immigrant Petition for Alien Worker, filed by an employer to sponsor a foreign worker for a green card." },
-    { "term": "Form DS-260", "definition": "Immigrant Visa Electronic Application, used for consular processing of immigrant visas." },
-    { "term": "Inadmissibility", "definition": "Grounds that can prevent an individual from entering or remaining in the U.S., such as criminal history, health issues, or immigration violations." },
-    { "term": "Waiver", "definition": "A legal document that allows a noncitizen to bypass certain inadmissibility grounds, such as prior visa overstays or criminal convictions." },
-    { "term": "Conditional Permanent Resident", "definition": "A status for people who obtain a green card through marriage to a U.S. citizen or permanent resident, subject to conditions for a two-year period." },
-    { "term": "Temporary Protected Status (TPS)", "definition": "A status for individuals from certain countries experiencing ongoing conflict or natural disasters, allowing them to remain in the U.S. temporarily." },
-    { "term": "Notice to Appear (Form I-862)", "definition": "The DHS document that places a person in removal proceedings and orders them to appear before an immigration judge." }
+    {
+      "term": "Adjustment of Status (AOS)",
+      "definition": "The process of applying for a green card while in the U.S. without having to leave the country; filed on Form I-485."
+    },
+    {
+      "term": "Consular Processing",
+      "definition": "The process of applying for an immigrant visa at a U.S. embassy or consulate outside the U.S.; uses Form DS-260."
+    },
+    {
+      "term": "Affidavit of Support (Form I-864)",
+      "definition": "A document a sponsor submits to show they can financially support an immigrant."
+    },
+    {
+      "term": "Employment Authorization Document (EAD)",
+      "definition": "A card that grants the holder permission to work in the U.S. for a specified period; requested on Form I-765."
+    },
+    {
+      "term": "Labor Certification (PERM)",
+      "definition": "A process employers complete, by filing Form ETA-9089 with the Department of Labor, to prove there are no qualified U.S. workers for a job before sponsoring a foreign worker."
+    },
+    {
+      "term": "Priority Date",
+      "definition": "The date on which an immigrant petition is filed; it determines the immigrant's place in line for a green card."
+    },
+    {
+      "term": "Visa Bulletin",
+      "definition": "A monthly U.S. Department of State publication showing the availability of immigrant visas based on priority dates."
+    },
+    {
+      "term": "Form I-130",
+      "definition": "Petition for Alien Relative, filed by a U.S. citizen or LPR to establish a family relationship with a foreign national."
+    },
+    {
+      "term": "Form I-140",
+      "definition": "Immigrant Petition for Alien Worker, filed by an employer to sponsor a foreign worker for a green card."
+    },
+    {
+      "term": "Form DS-260",
+      "definition": "Immigrant Visa Electronic Application, used for consular processing of immigrant visas."
+    },
+    {
+      "term": "Inadmissibility",
+      "definition": "Grounds that can prevent an individual from entering or remaining in the U.S., such as criminal history, health issues, or immigration violations."
+    },
+    {
+      "term": "Waiver",
+      "definition": "A legal document that allows a noncitizen to bypass certain inadmissibility grounds, such as prior visa overstays or criminal convictions."
+    },
+    {
+      "term": "Conditional Permanent Resident",
+      "definition": "A status for people who obtain a green card through marriage to a U.S. citizen or permanent resident, subject to conditions for a two-year period."
+    },
+    {
+      "term": "Temporary Protected Status (TPS)",
+      "definition": "A status for individuals from certain countries experiencing ongoing conflict or natural disasters, allowing them to remain in the U.S. temporarily."
+    },
+    {
+      "term": "Notice to Appear (Form I-862)",
+      "definition": "The DHS document that places a person in removal proceedings and orders them to appear before an immigration judge."
+    }
   ],
   "slides": [
-    { "n": 1, "title": "Immigration Law - Training Day 1", "text": "Title slide: 'Immigration Law, Training Day 1' with the Legal Support Help logo, over an image of a U.S. flag and wooden letters spelling VISA." },
-    { "n": 2, "title": "Objective", "text": "Objective: Become well-acquainted with the Basics of Immigration Law in the U.S. and establish a solid foundation to ensure that all tasks are executed correctly. Image of a passport, an approved visa, and a U.S. flag." },
-    { "n": 3, "title": "Training Agenda", "text": "Training Agenda: Overview; The Immigration World; Immigration Terminologies; Bases of Immigration; Types of Visas; Commonly Used Documents; Immigration Procedures; Eligibility Requirements." },
-    { "n": 4, "title": "Introduction", "text": "U.S. Immigration Law is a complex system that governs the entry, stay, and removal of foreign nationals in the United States. It is a multifaceted system that reflects the country's values, economic needs, and security concerns. It is subject to continuous changes and reforms, making it essential for individuals and practitioners to stay informed about current laws and policies. Reference: Article - Immigration System." },
-    { "n": 5, "title": "Introduction: Refugee Admissions", "text": "Every year, the U.S. President must engage with Congress to establish the annual quota of refugees admitted to the United States through the U.S. Refugee Admissions Program (USRAP). USRAP provides safety for individuals fleeing persecution and violence, showcasing the nation's commitment to humanitarian values and offering a fresh start in the United States." },
-    { "n": 6, "title": "Introduction: Lawful Permanent Residents", "text": "When an individual is awarded an immigrant visa or obtains protections such as asylum or refugee status, they may apply for Lawful Permanent Resident (LPR) status, also known as 'green card' holders. Those who enter with immigrant visas automatically become LPRs upon arrival. After five years (or three in some cases) LPRs can apply for citizenship, though it is not mandatory. They can apply for most jobs and stay indefinitely while following immigration regulations." },
-    { "n": 7, "title": "Introduction: Agencies and Visa Caps", "text": "CBP, USCIS, and ICE collect and share immigration statistics. These agencies manage lawful immigration, protect borders, and uphold America's values of opportunity, hospitality, fairness, integrity, and respect. Each year the U.S. issues temporary nonimmigrant visas to tourists, foreign students, and temporary workers for varying durations. Some employment-based visas have annual caps, while tourist and student visas do not have numerical restrictions." },
-    { "n": 8, "title": "United States Immigration System Overview", "text": "U.S. Immigration Law revolves around several foundational principles that shape its framework, aiming to balance economic needs, humanitarian considerations, and family unity while promoting a diverse population: Family Reunification; Admission of Skilled Immigrants; Promotion of Diversity; Humanitarian Protections." },
-    { "n": 9, "title": "The Immigration World", "text": "No status/undocumented: individuals in a country without legal permission or proper immigration status. Nonimmigrant status / temporary visa: a temporary visa that allows foreign nationals to enter the U.S. for a specific purpose and duration. Permanent resident: an individual granted permission to reside permanently in the U.S. who holds a green card." },
-    { "n": 10, "title": "The Immigration World (continued)", "text": "United States citizen: this legal status enables individuals to engage fully in the country's political and civic activities, such as voting, serving on juries, and applying for federal employment. Citizenship can be acquired by birth or through naturalization. Misc/Other: there are various 'statuses' outside of those mentioned that permit individuals to live or work in the United States." },
-    { "n": 11, "title": "Immigration Terminologies", "text": "Adjustment of Status (AOS): applying for a green card while in the U.S. without leaving the country. Affidavit of Support (Form I-864): a document a sponsor submits to show they can financially support an immigrant. Employment Authorization Document (EAD): a card granting permission to work in the U.S. for a specified period. Green Card: a permanent resident card allowing an individual to live and work permanently in the U.S. Immigrant vs. Non-immigrant: immigrants intend to stay permanently; nonimmigrants enter temporarily for specific purposes (tourism, work, study)." },
-    { "n": 12, "title": "Immigration Terminologies", "text": "Labor Certification (PERM): a process employers must complete to prove there are no qualified U.S. workers for a job before sponsoring a foreign worker. Priority Date: the date an immigrant petition is filed; it determines the immigrant's place in line for a green card. Visa Bulletin: a monthly Department of State publication indicating immigrant visa availability based on priority dates. Consular Processing: applying for an immigrant visa at a U.S. embassy or consulate outside the U.S. Immigrant vs. Non-immigrant (repeated)." },
-    { "n": 13, "title": "Immigration Terminologies", "text": "Deportation: the formal removal of a noncitizen from the U.S. for violating immigration laws. Naturalization: the process by which a noncitizen becomes a U.S. citizen. Temporary Protected Status (TPS): a status for individuals from certain countries experiencing ongoing conflict or natural disasters, allowing them to remain temporarily. Waiver: a legal document allowing a noncitizen to bypass certain inadmissibility grounds, such as prior visa overstays or criminal convictions. Form I-140: Immigrant Petition for Alien Worker, filed by an employer to sponsor a foreign worker for a green card." },
-    { "n": 14, "title": "Immigration Terminologies", "text": "Visa: a document issued by a country that allows a foreign national to enter, stay, and/or work there temporarily. Non-immigrant visa: for temporary entry for specific purposes such as tourism (B-2), business (B-1), study (F-1), or work (H-1B). Family-sponsored immigration: U.S. citizens and LPRs sponsor certain family members. Employment-based immigration: sponsorship by an employer for a work visa or green card. Form I-130: Petition for Alien Relative, filed by a U.S. citizen or LPR to establish a family relationship with a foreign national." },
-    { "n": 15, "title": "Immigration Terminologies", "text": "Form DS-260: Immigrant Visa Electronic Application, used for consular processing. Conditional Permanent Resident: status for those who obtain a green card through marriage to a U.S. citizen or permanent resident, subject to conditions for a two-year period. Removal Proceedings: legal proceedings to determine whether a noncitizen should be deported. Asylum: protection for individuals in the U.S. who fear persecution due to race, religion, nationality, political opinion, or membership in a particular social group. Refugee: a person who fled their home country due to persecution or a well-founded fear of persecution." },
-    { "n": 16, "title": "Immigration Terminologies", "text": "Visa Overstay: remaining in the U.S. beyond the authorized period granted by a visa. Inadmissibility: grounds that can prevent an individual from entering or remaining in the U.S., such as criminal history, health issues, or immigration violations. Re-entry Permit: a travel document allowing a permanent resident to re-enter after traveling abroad for an extended period. K-1 Visa: a nonimmigrant visa for a fiance(e) of a U.S. citizen to enter for marriage. Naturalization Test: an exam on U.S. history, government, and civics." },
-    { "n": 17, "title": "Immigration Terminologies", "text": "Unlawful Presence: staying in the U.S. without legal status, which can lead to bars on re-entry after departure. Board of Immigration Appeals (BIA): the highest administrative body for interpreting and applying immigration laws. Immigration Judge (IJ): conducts removal proceedings and decides whether individuals should be removed or granted relief. SIJS: relief for minors abused, neglected, or abandoned by their parents. DACA: policy allowing certain undocumented individuals brought to the U.S. as children to receive temporary protection from deportation." },
-    { "n": 18, "title": "Bases of Immigration: Family-Based Immigration", "text": "U.S. citizens and lawful permanent residents can sponsor relatives for immigration. Immediate relatives (spouses, children, parents) have priority and are not subject to annual caps. The family-based system permits U.S. citizens and LPRs to help certain family members obtain LPR status, requiring them to petition for a visa even for immediate family already in the U.S." },
-    { "n": 19, "title": "Family-Based Immigration Preference System", "text": "Table: Immediate Relatives (U.S. citizen adults; spouses, unmarried minor children, parents) - unlimited. 1: U.S. citizen, unmarried adult children - 23,400 (plus unused 4th preference). 2A: LPR, spouses and minor children - 87,900. 2B: LPR, unmarried adult children - 26,300. 3: U.S. citizen, married adult children - 23,400 (plus unused 1st and 2nd). 4: U.S. citizen, brothers and sisters - 65,000 (plus unused from all other family preferences). Reference: Article - Immigration System." },
-    { "n": 20, "title": "Bases of Immigration: Employment-Based Immigration", "text": "An employer may 'sponsor' a foreign national to become a permanent resident. Various categories exist based on job skills, including EB-1 for extraordinary ability, EB-2 for advanced degrees, and EB-3 for skilled workers. The United States offers multiple avenues for skilled immigrants to enter, whether for a temporary stay or on a permanent basis." },
-    { "n": 21, "title": "Employment-Based Immigration: Temporary Visa Classifications", "text": "Temporary employment-based visas let employers recruit foreign nationals for designated positions for a limited duration. Most temporary workers must work exclusively for the sponsoring employer, and job changes are restricted. There are over 20 types, including L-1 (intracompany transfers), P (athletes, entertainers, skilled performers), R-1 (religious workers), E (treaty traders and qualified employees), O-1 (extraordinary ability), and H (highly skilled and lesser-skilled workers). They vary in eligibility, duration, dependents allowed, and other factors." },
-    { "n": 22, "title": "Employment-Based Immigration: Permanent Immigration", "text": "The annual cap for permanent employment-based immigrants is 140,000, including spouses and unmarried minor children, resulting in a lower actual number. Unused family preference numbers from the previous year are added. The sponsor's first step is a petition to USCIS, or the foreign national can self-petition. The final step is applying for an immigrant visa at a U.S. embassy or adjusting status if in the U.S. For consular processing, the visa application is filed only after USCIS approves the petition; for adjustment, timing depends on visa number availability." },
-    { "n": 23, "title": "Family-Based Immigration Preference System (Employment Preference 1)", "text": "Slide headed 'Family-Based Immigration Preference System' but showing the employment preference table. Preference 1: individuals with exceptional talent in arts, science, education, business, or athletics, including distinguished professors, researchers, and multinational executives. Yearly limit: 40,040 (plus unused visas from the 4th and 5th preferences)." },
-    { "n": 24, "title": "Family-Based Immigration Preference System (Employment Preference 2)", "text": "Slide headed 'Family-Based Immigration Preference System' but showing the employment preference table. Preference 2: individuals in professions with advanced degrees or who possess exceptional talent in the arts, sciences, or business. Yearly limit: 40,040 (plus unused visas from the 4th and 5th preferences)." },
-    { "n": 25, "title": "Permanent Employment-Based Preference System (3)", "text": "Preference 3: workers with specialized skills who have at least two years of training or experience, professionals holding college degrees, or 'other' individuals engaged in unskilled labor that is neither temporary nor seasonal. Yearly limit: 40,040 (plus unused 1st and 2nd preference visas); 'other' unskilled laborers restricted to 10,000." },
-    { "n": 26, "title": "Permanent Employment-Based Preference System (4)", "text": "Preference 4: certain categories of 'special immigrants,' including religious workers, employees of U.S. foreign service posts, former U.S. government employees, and various other groups of foreign nationals. Yearly limit: 9,940." },
-    { "n": 27, "title": "Permanent Employment-Based Preference System (5)", "text": "Preference 5: individuals who invest the minimum required amount in a job-creating enterprise that employs at least 10 full-time U.S. workers and remain invested for two years. Minimum investment amounts are adjusted periodically. Yearly limit: 9,940." },
-    { "n": 28, "title": "Employment Based-Immigration: Forms and Processes", "text": "Labor Certification (PERM): employers must demonstrate there are no qualified U.S. workers for the position by submitting a labor certification application (Form ETA-9089) to the Department of Labor (DOL). Immigrant Petition: after obtaining labor certification, the employer files Form I-140 (Immigrant Petition for Alien Worker) with USCIS to classify the worker as eligible for an employment-based green card." },
-    { "n": 29, "title": "Employment Based-Immigration: Forms and Processes", "text": "Adjustment of Status or Consular Processing: if the worker is in the U.S., they may file Form I-485 (Application to Register Permanent Residence or Adjust Status); if outside, they go through consular processing at a U.S. embassy or consulate. Form I-765 (Employment Authorization Document): can be filed concurrently with Form I-485 to request the right to work while the adjustment application is pending." },
-    { "n": 30, "title": "Employment Based-Immigration: Forms and Processes", "text": "Form I-765 (Employment Authorization Document): can be filed concurrently with Form I-485 to request the right to work while the adjustment application is pending. Form I-131 (Application for Travel Document): can be filed for advance parole, allowing the applicant to travel while their adjustment application is pending." },
-    { "n": 31, "title": "Bases of Immigration: Asylum and Refugee Status", "text": "Refugees are admitted if they have a 'well-founded fear of persecution' based on race, social group, political opinion, religion, or national origin. They apply from outside the U.S.; admission is based on risk, membership in special concern groups, and family ties in the U.S. The President sets the annual refugee ceiling with Congress. Admissions fell after 9/11, rebounded under Obama, were cut from 110,000 (FY 2017) to 18,000 (FY 2020), and raised from 15,000 (FY 2021) to 125,000 annually for FY 2022-2025." },
-    { "n": 32, "title": "Bases of Immigration: Asylum and Refugee Status", "text": "If eligible for asylum, one can stay in the U.S. To apply, submit Form I-589 within one year of arrival; see the Obtaining Asylum in the United States page for affirmative and defensive applications. There is no application fee. The applicant may include a spouse and children physically present in the U.S. as dependents, at filing or any time before a final decision. A child dependent must be under 21 and unmarried." },
-    { "n": 33, "title": "Bases of Immigration: Diversity Immigrant Visa Program", "text": "The Diversity Immigrant Visa Program (DV Program), or 'green card lottery,' promotes diversity by offering up to 50,000 randomly selected visas annually to individuals from countries with low immigration rates. It is managed by the U.S. Department of State. Most winners live outside the U.S. and enter through consular processing with an immigrant visa. Winners must adjust status by September 30 of the respective fiscal year, as visas cannot roll over." },
-    { "n": 34, "title": "Bases of Immigration: Investment Based Immigration", "text": "Investment-based immigration enables individuals to secure residency or citizenship in a country through a substantial financial contribution. Each program has specific requirements, benefits, and processing times. It is crucial to research thoroughly and consider consulting an immigration attorney or expert." },
-    { "n": 35, "title": "Types of Permanent Visas", "text": "Family-Based Green Cards: Immediate Relative Immigrant Visas for close family of U.S. citizens (spouses, unmarried children under 21, parents); Family Preference Immigrant Visas for other relatives of U.S. citizens and some relatives of LPRs (siblings, married children). Employment-Based Green Cards: priority workers; professionals with advanced degrees or aliens of exceptional ability; skilled workers, professionals, and needed unskilled workers. Asylum and Refugee Status: may apply for a green card after one year. Reference: Permanent Visas." },
-    { "n": 36, "title": "Types of Permanent Visas", "text": "Diversity Visa Lottery: a limited number of visas each year for individuals from countries with low immigration rates to the U.S. Special Categories: groups such as those under the Violence Against Women Act (VAWA) or Special Immigrant Juvenile (SIJ) status for minors may have unique paths to permanent residency. Long-term Temporary Residents: individuals who have lived in the U.S. temporarily for a certain period may qualify for a green card through specific provisions." },
-    { "n": 37, "title": "Types of Permanent Visas (Temporary Work Visas)", "text": "Slide headed 'Types of Permanent Visas' listing temporary classifications. L-1 visas: Intracompany Transferee Executive/Manager; Intracompany Transferee Specialized Knowledge. P visas: Athlete; Member of an Internationally Recognized Entertainment Group. R-1 visas: ministers and non-ministers in religious vocations and occupations may come to the U.S. temporarily to perform religious work. Reference: Temporary Visas." },
-    { "n": 38, "title": "Types of Permanent Visas (Temporary Work Visas)", "text": "Slide headed 'Types of Permanent Visas' listing temporary classifications. H visas: Specialty Occupations. O visas: Individuals with Extraordinary Ability or Achievement. E visas: treaty traders and qualified employees; certain 'specialty occupation' professionals from Australia." },
-    { "n": 39, "title": "Sample K1 Visa", "text": "Image of a sample K-1 visa foil issued in London, one entry, annotated 'Fiancee of' a named U.S. citizen. The K-1 visa, commonly known as the fiance(e) visa, allows a foreign national engaged to a U.S. citizen to enter the United States for the purpose of marriage." },
-    { "n": 40, "title": "Sample H1B Visa", "text": "Image of a sample H1B visa foil issued in Paris with multiple entries. The H-1B visa is a nonimmigrant visa that allows U.S. employers to temporarily employ foreign workers in specialty occupations that require theoretical or technical expertise." },
-    { "n": 41, "title": "Sample Immigrant Visa", "text": "Image of a sample immigrant visa issued by a U.S. Consulate General, showing IV case number, IV category IR1, and the annotation 'Upon endorsement serves as temporary I-551 evidencing permanent residence for 1 year.' An immigrant visa allows foreign nationals to live and work permanently in the United States." },
-    { "n": 42, "title": "Sample B1/B2 Visa", "text": "Image of a sample B1/B2 visa foil issued in Bangkok with multiple entries. The B1/B2 visa is a non-immigrant visa that allows foreign nationals to visit the United States temporarily for business (B1) or tourism (B2). Also known as the Tourist Visa." },
-    { "n": 43, "title": "Sample CR1/IR-1 Visa", "text": "Image of a sample permanent resident card with category IR1. The Married Spouse Visa, often referred to as the CR-1 or IR-1 visa, allows foreign nationals who are married to U.S. citizens or lawful permanent residents to immigrate to the United States as permanent residents." },
-    { "n": 44, "title": "Sample Green Card", "text": "USCIS image of the redesigned green card front with labeled security features (color-shifting ink, laser-engraved fingerprint and signature, holographic infogram, embedded RFID). A Green Card, officially known as a Permanent Resident Card, is issued by the U.S. government and grants foreign nationals the right to live and work permanently in the U.S." },
-    { "n": 45, "title": "Immigration Processes", "text": "Visa Application: foreign nationals must apply for visas through U.S. embassies or consulates, including providing documentation and attending interviews. Adjustment of Status: allows eligible individuals in the U.S. to apply for a green card without leaving the country. Consular Processing: for individuals outside the U.S. to apply for immigrant visas." },
-    { "n": 46, "title": "Commonly Used Immigration Documents: Form I-485", "text": "Form I-485, Application to Register Permanent Residence or Adjust Status. Image of page 1 showing the USCIS-use-only block, the attorney/G-28 section, the A-Number field, and Part 1, Information About You." },
-    { "n": 47, "title": "Commonly Used Immigration Documents: Form I-129F", "text": "Form I-129F, Petition for Alien Fiance(e). Image of page 1 showing the USCIS-use-only block and Part 1, where the petitioner selects the classification requested: Fiance(e) (K-1 visa) or Spouse (K-3 visa)." },
-    { "n": 48, "title": "Commonly Used Immigration Documents: Form I-9", "text": "Form I-9, Employment Eligibility Verification (3 pages). Image of page 1 showing Section 1, Employee Information and Attestation, and Section 2, Employer Review and Verification, with List A or List B and C documents." },
-    { "n": 49, "title": "Commonly Used Immigration Documents: G-1055 Fee Schedule", "text": "G-1055 Fee Schedule (55 pages). Image of the USCIS fee schedule explaining fee exemptions (forms listed with a $0 filing fee) and a table of form numbers, filing categories, and filing fees, such as the USCIS Immigrant Fee and the AR-11 change of address card." },
-    { "n": 50, "title": "Commonly Used Immigration Documents: G-1145", "text": "G-1145, E-Notification of Application/Petition Acceptance. Used to request an e-mail and/or text notification when USCIS accepts an application filed at a USCIS Lockbox. Clip it to the first page of the application package. The notice includes the receipt number; USCIS also mails a receipt notice (I-797C) within 10 days." },
-    { "n": 51, "title": "Commonly Used Immigration Documents: I-90", "text": "I-90, Application to Replace Permanent Resident Card (Green Card) (7 pages). Image of page 1 showing Part 1, Information About You: A-Number, full name, name changes, and mailing and physical address." },
-    { "n": 52, "title": "Commonly Used Immigration Documents: I-129", "text": "I-129, Petition for a Nonimmigrant Worker (36 pages). Image of page 1 showing the USCIS-use-only block and Part 1, Petitioner Information: individual or company name, mailing address, contact information, and Federal Employer Identification Number (FEIN)." },
-    { "n": 53, "title": "Commonly Used Immigration Documents: Form I-797", "text": "Form I-797, Notice of Action. Sample notice with callouts identifying the Receipt Number, Receipt Date, and the applicant's Full Name, along with the case type, notice date, and notice type." },
-    { "n": 54, "title": "Commonly Used Immigration Documents: Form I-862", "text": "Form I-862, Notice to Appear. Sample DHS notice for removal proceedings under section 240 of the Immigration and Nationality Act, stating the allegations and ordering the respondent to appear before an immigration judge at a stated date, time, and place." },
-    { "n": 55, "title": "Commonly Used Immigration Documents: Form I-385", "text": "Form I-385, Alien Booking Record. Sample DHS record showing name, age, country of citizenship, date apprehended, A-file number, bond, transfer and release information, and fingerprints." },
-    { "n": 56, "title": "Commonly Used Immigration Documents: Form N-560", "text": "Form N-560, Certificate of Citizenship (current version). Sample certificate with callouts identifying the Citizenship Certificate Number, the USCIS/A-Number, Date of Birth, and Full Name." },
-    { "n": 57, "title": "Commonly Used Immigration Documents: Form I-571", "text": "Form I-571, Refugee Travel Document. Image of the booklet cover and data page with callouts identifying last name, first name, date of birth, USCIS/A-Number, expiration date, and category/class of admission (Refugee)." },
-    { "n": 58, "title": "Immigration Procedures: Family-Sponsored Immigration", "text": "Petitioning: a U.S. citizen or LPR files Form I-130 (Petition for Alien Relative) to establish the family relationship. Approval: USCIS reviews the petition; if approved, it is forwarded to the National Visa Center (NVC). Visa Application: the beneficiary completes Form DS-260 if outside the U.S. Interview: attend a visa interview at a U.S. embassy or consulate. Entry: if approved, the immigrant receives an immigrant visa and can enter as a lawful permanent resident." },
-    { "n": 59, "title": "Immigration Procedures: Employment-Based Immigration", "text": "Labor Certification (if applicable): employers may need to file for PERM to prove no qualified U.S. workers are available. Petitioning: the employer files Form I-140. Visa Availability: check the Visa Bulletin for current priority dates and visa availability. Consular Processing: if in the U.S., file Form I-485; if outside, use Form DS-260. Interview: may be required for adjustment of status or consular processing." },
-    { "n": 60, "title": "Immigration Procedures: Naturalization Process", "text": "Eligibility Assessment: determine if you meet all requirements. Application: complete Form N-400 (Application for Naturalization) and submit it with the required fee. Biometrics Appointment: provide fingerprints and biometric information. Interview and Civics Test: answer questions about your application and take the civics test. Oath of Allegiance: if approved, attend a naturalization ceremony and take the oath, becoming a U.S. citizen." },
-    { "n": 61, "title": "Immigration Procedures: Refugee and Asylum Procedures", "text": "Application: file Form I-589 (Application for Asylum and for Withholding of Removal) within one year of arriving in the U.S. Interview: attend an interview with an asylum officer, or appear before an immigration judge if your case is referred. Decision: if granted asylum, you may apply for a green card after one year." },
-    { "n": 62, "title": "Eligibility Requirements", "text": "Meeting eligibility requirements is essential for a successful citizenship application through naturalization; gather documentation and consider consulting an immigration attorney. 1. LPR status: green card holder for at least five years (three if married to a U.S. citizen). 2. Continuous residence: at least five years (three if married to a U.S. citizen); no trips abroad of six months or longer without a valid reason, which could disrupt continuous residence." },
-    { "n": 63, "title": "Eligibility Requirements", "text": "3. Physical presence: physically present in the U.S. for at least half the required residence period (30 months out of five years, or 18 months out of three years). 4. Good moral character: for the statutory period (five or three years); certain criminal offenses can affect this. 5. English language proficiency: read, write, and speak basic English, with exceptions for older applicants or those with disabilities." },
-    { "n": 64, "title": "Eligibility Requirements", "text": "6. Knowledge of U.S. history and government: pass a civics test covering U.S. history, government, and the rights and responsibilities of citizens. 7. Oath of Allegiance: be willing to take the oath, renouncing allegiance to any other country and pledging loyalty to the U.S. 8. Age requirement: be at least 18 years old at the time of application." },
-    { "n": 65, "title": "Exceptions and Considerations: Marriage to a U.S. Citizen", "text": "If you are married to a U.S. citizen, the residency requirement is shortened to three years; however, you still need to prove continuous residence and maintain good moral character." },
-    { "n": 66, "title": "Exceptions and Considerations: Disability Exceptions", "text": "Applicants who are unable to comply with the English or civics requirements due to physical or developmental disabilities may qualify for exemptions." },
-    { "n": 67, "title": "Exceptions and Considerations: Service Members", "text": "Certain U.S. military service members may have expedited naturalization processes and different requirements." },
-    { "n": 68, "title": "Conclusion", "text": "U.S. immigration is complex, with various pathways for entry or residency. A virtual assistant specializing in immigration law must understand immigration basics to support clients effectively, ensure operational efficiency, and collaborate successfully with legal experts. This knowledge enhances client service and contributes to the immigration practice's success." },
-    { "n": 69, "title": "Questions?", "text": "Closing slide asking 'Questions?' with the Legal Support Help logo and a photo of three people wrapped in a U.S. flag." },
-    { "n": 70, "title": "Thank You!!", "text": "Closing slide reading 'Thank You!!' with the Legal Support Help logo and a photo of a smiling woman holding a U.S. flag." },
-    { "n": 71, "title": "Legal Support Help", "text": "Final slide showing only the Legal Support Help logo." }
+    {
+      "n": 1,
+      "title": "Immigration Law - Training Day 1",
+      "text": "Title slide: 'Immigration Law, Training Day 1' with the Legal Support Help logo, over an image of a U.S. flag and wooden letters spelling VISA."
+    },
+    {
+      "n": 2,
+      "title": "Objective",
+      "text": "Objective: Become well-acquainted with the Basics of Immigration Law in the U.S. and establish a solid foundation to ensure that all tasks are executed correctly. Image of a passport, an approved visa, and a U.S. flag."
+    },
+    {
+      "n": 3,
+      "title": "Training Agenda",
+      "text": "Training Agenda: Overview; The Immigration World; Immigration Terminologies; Bases of Immigration; Types of Visas; Commonly Used Documents; Immigration Procedures; Eligibility Requirements."
+    },
+    {
+      "n": 4,
+      "title": "Introduction",
+      "text": "U.S. Immigration Law is a complex system that governs the entry, stay, and removal of foreign nationals in the United States. It is a multifaceted system that reflects the country's values, economic needs, and security concerns. It is subject to continuous changes and reforms, making it essential for individuals and practitioners to stay informed about current laws and policies. Reference: Article - Immigration System."
+    },
+    {
+      "n": 5,
+      "title": "Introduction: Refugee Admissions",
+      "text": "Every year, the U.S. President must engage with Congress to establish the annual quota of refugees admitted to the United States through the U.S. Refugee Admissions Program (USRAP). USRAP provides safety for individuals fleeing persecution and violence, showcasing the nation's commitment to humanitarian values and offering a fresh start in the United States."
+    },
+    {
+      "n": 6,
+      "title": "Introduction: Lawful Permanent Residents",
+      "text": "When an individual is awarded an immigrant visa or obtains protections such as asylum or refugee status, they may apply for Lawful Permanent Resident (LPR) status, also known as 'green card' holders. Those who enter with immigrant visas automatically become LPRs upon arrival. After five years (or three in some cases) LPRs can apply for citizenship, though it is not mandatory. They can apply for most jobs and stay indefinitely while following immigration regulations."
+    },
+    {
+      "n": 7,
+      "title": "Introduction: Agencies and Visa Caps",
+      "text": "CBP, USCIS, and ICE collect and share immigration statistics. These agencies manage lawful immigration, protect borders, and uphold America's values of opportunity, hospitality, fairness, integrity, and respect. Each year the U.S. issues temporary nonimmigrant visas to tourists, foreign students, and temporary workers for varying durations. Some employment-based visas have annual caps, while tourist and student visas do not have numerical restrictions."
+    },
+    {
+      "n": 8,
+      "title": "United States Immigration System Overview",
+      "text": "U.S. Immigration Law revolves around several foundational principles that shape its framework, aiming to balance economic needs, humanitarian considerations, and family unity while promoting a diverse population: Family Reunification; Admission of Skilled Immigrants; Promotion of Diversity; Humanitarian Protections."
+    },
+    {
+      "n": 9,
+      "title": "The Immigration World",
+      "text": "No status/undocumented: individuals in a country without legal permission or proper immigration status. Nonimmigrant status / temporary visa: a temporary visa that allows foreign nationals to enter the U.S. for a specific purpose and duration. Permanent resident: an individual granted permission to reside permanently in the U.S. who holds a green card."
+    },
+    {
+      "n": 10,
+      "title": "The Immigration World (continued)",
+      "text": "United States citizen: this legal status enables individuals to engage fully in the country's political and civic activities, such as voting, serving on juries, and applying for federal employment. Citizenship can be acquired by birth or through naturalization. Misc/Other: there are various 'statuses' outside of those mentioned that permit individuals to live or work in the United States."
+    },
+    {
+      "n": 11,
+      "title": "Immigration Terminologies",
+      "text": "Adjustment of Status (AOS): applying for a green card while in the U.S. without leaving the country. Affidavit of Support (Form I-864): a document a sponsor submits to show they can financially support an immigrant. Employment Authorization Document (EAD): a card granting permission to work in the U.S. for a specified period. Green Card: a permanent resident card allowing an individual to live and work permanently in the U.S. Immigrant vs. Non-immigrant: immigrants intend to stay permanently; nonimmigrants enter temporarily for specific purposes (tourism, work, study)."
+    },
+    {
+      "n": 12,
+      "title": "Immigration Terminologies",
+      "text": "Labor Certification (PERM): a process employers must complete to prove there are no qualified U.S. workers for a job before sponsoring a foreign worker. Priority Date: the date an immigrant petition is filed; it determines the immigrant's place in line for a green card. Visa Bulletin: a monthly Department of State publication indicating immigrant visa availability based on priority dates. Consular Processing: applying for an immigrant visa at a U.S. embassy or consulate outside the U.S. Immigrant vs. Non-immigrant (repeated)."
+    },
+    {
+      "n": 13,
+      "title": "Immigration Terminologies",
+      "text": "Deportation: the formal removal of a noncitizen from the U.S. for violating immigration laws. Naturalization: the process by which a noncitizen becomes a U.S. citizen. Temporary Protected Status (TPS): a status for individuals from certain countries experiencing ongoing conflict or natural disasters, allowing them to remain temporarily. Waiver: a legal document allowing a noncitizen to bypass certain inadmissibility grounds, such as prior visa overstays or criminal convictions. Form I-140: Immigrant Petition for Alien Worker, filed by an employer to sponsor a foreign worker for a green card."
+    },
+    {
+      "n": 14,
+      "title": "Immigration Terminologies",
+      "text": "Visa: a document issued by a country that allows a foreign national to enter, stay, and/or work there temporarily. Non-immigrant visa: for temporary entry for specific purposes such as tourism (B-2), business (B-1), study (F-1), or work (H-1B). Family-sponsored immigration: U.S. citizens and LPRs sponsor certain family members. Employment-based immigration: sponsorship by an employer for a work visa or green card. Form I-130: Petition for Alien Relative, filed by a U.S. citizen or LPR to establish a family relationship with a foreign national."
+    },
+    {
+      "n": 15,
+      "title": "Immigration Terminologies",
+      "text": "Form DS-260: Immigrant Visa Electronic Application, used for consular processing. Conditional Permanent Resident: status for those who obtain a green card through marriage to a U.S. citizen or permanent resident, subject to conditions for a two-year period. Removal Proceedings: legal proceedings to determine whether a noncitizen should be deported. Asylum: protection for individuals in the U.S. who fear persecution due to race, religion, nationality, political opinion, or membership in a particular social group. Refugee: a person who fled their home country due to persecution or a well-founded fear of persecution."
+    },
+    {
+      "n": 16,
+      "title": "Immigration Terminologies",
+      "text": "Visa Overstay: remaining in the U.S. beyond the authorized period granted by a visa. Inadmissibility: grounds that can prevent an individual from entering or remaining in the U.S., such as criminal history, health issues, or immigration violations. Re-entry Permit: a travel document allowing a permanent resident to re-enter after traveling abroad for an extended period. K-1 Visa: a nonimmigrant visa for a fiance(e) of a U.S. citizen to enter for marriage. Naturalization Test: an exam on U.S. history, government, and civics."
+    },
+    {
+      "n": 17,
+      "title": "Immigration Terminologies",
+      "text": "Unlawful Presence: staying in the U.S. without legal status, which can lead to bars on re-entry after departure. Board of Immigration Appeals (BIA): the highest administrative body for interpreting and applying immigration laws. Immigration Judge (IJ): conducts removal proceedings and decides whether individuals should be removed or granted relief. SIJS: relief for minors abused, neglected, or abandoned by their parents. DACA: policy allowing certain undocumented individuals brought to the U.S. as children to receive temporary protection from deportation."
+    },
+    {
+      "n": 18,
+      "title": "Bases of Immigration: Family-Based Immigration",
+      "text": "U.S. citizens and lawful permanent residents can sponsor relatives for immigration. Immediate relatives (spouses, children, parents) have priority and are not subject to annual caps. The family-based system permits U.S. citizens and LPRs to help certain family members obtain LPR status, requiring them to petition for a visa even for immediate family already in the U.S."
+    },
+    {
+      "n": 19,
+      "title": "Family-Based Immigration Preference System",
+      "text": "Table: Immediate Relatives (U.S. citizen adults; spouses, unmarried minor children, parents) - unlimited. 1: U.S. citizen, unmarried adult children - 23,400 (plus unused 4th preference). 2A: LPR, spouses and minor children - 87,900. 2B: LPR, unmarried adult children - 26,300. 3: U.S. citizen, married adult children - 23,400 (plus unused 1st and 2nd). 4: U.S. citizen, brothers and sisters - 65,000 (plus unused from all other family preferences). Reference: Article - Immigration System."
+    },
+    {
+      "n": 20,
+      "title": "Bases of Immigration: Employment-Based Immigration",
+      "text": "An employer may 'sponsor' a foreign national to become a permanent resident. Various categories exist based on job skills, including EB-1 for extraordinary ability, EB-2 for advanced degrees, and EB-3 for skilled workers. The United States offers multiple avenues for skilled immigrants to enter, whether for a temporary stay or on a permanent basis."
+    },
+    {
+      "n": 21,
+      "title": "Employment-Based Immigration: Temporary Visa Classifications",
+      "text": "Temporary employment-based visas let employers recruit foreign nationals for designated positions for a limited duration. Most temporary workers must work exclusively for the sponsoring employer, and job changes are restricted. There are over 20 types, including L-1 (intracompany transfers), P (athletes, entertainers, skilled performers), R-1 (religious workers), E (treaty traders and qualified employees), O-1 (extraordinary ability), and H (highly skilled and lesser-skilled workers). They vary in eligibility, duration, dependents allowed, and other factors."
+    },
+    {
+      "n": 22,
+      "title": "Employment-Based Immigration: Permanent Immigration",
+      "text": "The annual cap for permanent employment-based immigrants is 140,000, including spouses and unmarried minor children, resulting in a lower actual number. Unused family preference numbers from the previous year are added. The sponsor's first step is a petition to USCIS, or the foreign national can self-petition. The final step is applying for an immigrant visa at a U.S. embassy or adjusting status if in the U.S. For consular processing, the visa application is filed only after USCIS approves the petition; for adjustment, timing depends on visa number availability."
+    },
+    {
+      "n": 23,
+      "title": "Family-Based Immigration Preference System (Employment Preference 1)",
+      "text": "Slide headed 'Family-Based Immigration Preference System' but showing the employment preference table. Preference 1: individuals with exceptional talent in arts, science, education, business, or athletics, including distinguished professors, researchers, and multinational executives. Yearly limit: 40,040 (plus unused visas from the 4th and 5th preferences)."
+    },
+    {
+      "n": 24,
+      "title": "Family-Based Immigration Preference System (Employment Preference 2)",
+      "text": "Slide headed 'Family-Based Immigration Preference System' but showing the employment preference table. Preference 2: individuals in professions with advanced degrees or who possess exceptional talent in the arts, sciences, or business. Yearly limit: 40,040 (plus unused visas from the 4th and 5th preferences)."
+    },
+    {
+      "n": 25,
+      "title": "Permanent Employment-Based Preference System (3)",
+      "text": "Preference 3: workers with specialized skills who have at least two years of training or experience, professionals holding college degrees, or 'other' individuals engaged in unskilled labor that is neither temporary nor seasonal. Yearly limit: 40,040 (plus unused 1st and 2nd preference visas); 'other' unskilled laborers restricted to 10,000."
+    },
+    {
+      "n": 26,
+      "title": "Permanent Employment-Based Preference System (4)",
+      "text": "Preference 4: certain categories of 'special immigrants,' including religious workers, employees of U.S. foreign service posts, former U.S. government employees, and various other groups of foreign nationals. Yearly limit: 9,940."
+    },
+    {
+      "n": 27,
+      "title": "Permanent Employment-Based Preference System (5)",
+      "text": "Preference 5: individuals who invest the minimum required amount in a job-creating enterprise that employs at least 10 full-time U.S. workers and remain invested for two years. Minimum investment amounts are adjusted periodically. Yearly limit: 9,940."
+    },
+    {
+      "n": 28,
+      "title": "Employment Based-Immigration: Forms and Processes",
+      "text": "Labor Certification (PERM): employers must demonstrate there are no qualified U.S. workers for the position by submitting a labor certification application (Form ETA-9089) to the Department of Labor (DOL). Immigrant Petition: after obtaining labor certification, the employer files Form I-140 (Immigrant Petition for Alien Worker) with USCIS to classify the worker as eligible for an employment-based green card."
+    },
+    {
+      "n": 29,
+      "title": "Employment Based-Immigration: Forms and Processes",
+      "text": "Adjustment of Status or Consular Processing: if the worker is in the U.S., they may file Form I-485 (Application to Register Permanent Residence or Adjust Status); if outside, they go through consular processing at a U.S. embassy or consulate. Form I-765 (Employment Authorization Document): can be filed concurrently with Form I-485 to request the right to work while the adjustment application is pending."
+    },
+    {
+      "n": 30,
+      "title": "Employment Based-Immigration: Forms and Processes",
+      "text": "Form I-765 (Employment Authorization Document): can be filed concurrently with Form I-485 to request the right to work while the adjustment application is pending. Form I-131 (Application for Travel Document): can be filed for advance parole, allowing the applicant to travel while their adjustment application is pending."
+    },
+    {
+      "n": 31,
+      "title": "Bases of Immigration: Asylum and Refugee Status",
+      "text": "Refugees are admitted if they have a 'well-founded fear of persecution' based on race, social group, political opinion, religion, or national origin. They apply from outside the U.S.; admission is based on risk, membership in special concern groups, and family ties in the U.S. The President sets the annual refugee ceiling with Congress. Admissions fell after 9/11, rebounded under Obama, were cut from 110,000 (FY 2017) to 18,000 (FY 2020), and raised from 15,000 (FY 2021) to 125,000 annually for FY 2022-2025."
+    },
+    {
+      "n": 32,
+      "title": "Bases of Immigration: Asylum and Refugee Status",
+      "text": "If eligible for asylum, one can stay in the U.S. To apply, submit Form I-589 within one year of arrival; see the Obtaining Asylum in the United States page for affirmative and defensive applications. There is no application fee. The applicant may include a spouse and children physically present in the U.S. as dependents, at filing or any time before a final decision. A child dependent must be under 21 and unmarried."
+    },
+    {
+      "n": 33,
+      "title": "Bases of Immigration: Diversity Immigrant Visa Program",
+      "text": "The Diversity Immigrant Visa Program (DV Program), or 'green card lottery,' promotes diversity by offering up to 50,000 randomly selected visas annually to individuals from countries with low immigration rates. It is managed by the U.S. Department of State. Most winners live outside the U.S. and enter through consular processing with an immigrant visa. Winners must adjust status by September 30 of the respective fiscal year, as visas cannot roll over."
+    },
+    {
+      "n": 34,
+      "title": "Bases of Immigration: Investment Based Immigration",
+      "text": "Investment-based immigration enables individuals to secure residency or citizenship in a country through a substantial financial contribution. Each program has specific requirements, benefits, and processing times. It is crucial to research thoroughly and consider consulting an immigration attorney or expert."
+    },
+    {
+      "n": 35,
+      "title": "Types of Permanent Visas",
+      "text": "Family-Based Green Cards: Immediate Relative Immigrant Visas for close family of U.S. citizens (spouses, unmarried children under 21, parents); Family Preference Immigrant Visas for other relatives of U.S. citizens and some relatives of LPRs (siblings, married children). Employment-Based Green Cards: priority workers; professionals with advanced degrees or aliens of exceptional ability; skilled workers, professionals, and needed unskilled workers. Asylum and Refugee Status: may apply for a green card after one year. Reference: Permanent Visas."
+    },
+    {
+      "n": 36,
+      "title": "Types of Permanent Visas",
+      "text": "Diversity Visa Lottery: a limited number of visas each year for individuals from countries with low immigration rates to the U.S. Special Categories: groups such as those under the Violence Against Women Act (VAWA) or Special Immigrant Juvenile (SIJ) status for minors may have unique paths to permanent residency. Long-term Temporary Residents: individuals who have lived in the U.S. temporarily for a certain period may qualify for a green card through specific provisions."
+    },
+    {
+      "n": 37,
+      "title": "Types of Permanent Visas (Temporary Work Visas)",
+      "text": "Slide headed 'Types of Permanent Visas' listing temporary classifications. L-1 visas: Intracompany Transferee Executive/Manager; Intracompany Transferee Specialized Knowledge. P visas: Athlete; Member of an Internationally Recognized Entertainment Group. R-1 visas: ministers and non-ministers in religious vocations and occupations may come to the U.S. temporarily to perform religious work. Reference: Temporary Visas."
+    },
+    {
+      "n": 38,
+      "title": "Types of Permanent Visas (Temporary Work Visas)",
+      "text": "Slide headed 'Types of Permanent Visas' listing temporary classifications. H visas: Specialty Occupations. O visas: Individuals with Extraordinary Ability or Achievement. E visas: treaty traders and qualified employees; certain 'specialty occupation' professionals from Australia."
+    },
+    {
+      "n": 39,
+      "title": "Sample K1 Visa",
+      "text": "Image of a sample K-1 visa foil issued in London, one entry, annotated 'Fiancee of' a named U.S. citizen. The K-1 visa, commonly known as the fiance(e) visa, allows a foreign national engaged to a U.S. citizen to enter the United States for the purpose of marriage."
+    },
+    {
+      "n": 40,
+      "title": "Sample H1B Visa",
+      "text": "Image of a sample H1B visa foil issued in Paris with multiple entries. The H-1B visa is a nonimmigrant visa that allows U.S. employers to temporarily employ foreign workers in specialty occupations that require theoretical or technical expertise."
+    },
+    {
+      "n": 41,
+      "title": "Sample Immigrant Visa",
+      "text": "Image of a sample immigrant visa issued by a U.S. Consulate General, showing IV case number, IV category IR1, and the annotation 'Upon endorsement serves as temporary I-551 evidencing permanent residence for 1 year.' An immigrant visa allows foreign nationals to live and work permanently in the United States."
+    },
+    {
+      "n": 42,
+      "title": "Sample B1/B2 Visa",
+      "text": "Image of a sample B1/B2 visa foil issued in Bangkok with multiple entries. The B1/B2 visa is a non-immigrant visa that allows foreign nationals to visit the United States temporarily for business (B1) or tourism (B2). Also known as the Tourist Visa."
+    },
+    {
+      "n": 43,
+      "title": "Sample CR1/IR-1 Visa",
+      "text": "Image of a sample permanent resident card with category IR1. The Married Spouse Visa, often referred to as the CR-1 or IR-1 visa, allows foreign nationals who are married to U.S. citizens or lawful permanent residents to immigrate to the United States as permanent residents."
+    },
+    {
+      "n": 44,
+      "title": "Sample Green Card",
+      "text": "USCIS image of the redesigned green card front with labeled security features (color-shifting ink, laser-engraved fingerprint and signature, holographic infogram, embedded RFID). A Green Card, officially known as a Permanent Resident Card, is issued by the U.S. government and grants foreign nationals the right to live and work permanently in the U.S."
+    },
+    {
+      "n": 45,
+      "title": "Immigration Processes",
+      "text": "Visa Application: foreign nationals must apply for visas through U.S. embassies or consulates, including providing documentation and attending interviews. Adjustment of Status: allows eligible individuals in the U.S. to apply for a green card without leaving the country. Consular Processing: for individuals outside the U.S. to apply for immigrant visas."
+    },
+    {
+      "n": 46,
+      "title": "Commonly Used Immigration Documents: Form I-485",
+      "text": "Form I-485, Application to Register Permanent Residence or Adjust Status. Image of page 1 showing the USCIS-use-only block, the attorney/G-28 section, the A-Number field, and Part 1, Information About You."
+    },
+    {
+      "n": 47,
+      "title": "Commonly Used Immigration Documents: Form I-129F",
+      "text": "Form I-129F, Petition for Alien Fiance(e). Image of page 1 showing the USCIS-use-only block and Part 1, where the petitioner selects the classification requested: Fiance(e) (K-1 visa) or Spouse (K-3 visa)."
+    },
+    {
+      "n": 48,
+      "title": "Commonly Used Immigration Documents: Form I-9",
+      "text": "Form I-9, Employment Eligibility Verification (3 pages). Image of page 1 showing Section 1, Employee Information and Attestation, and Section 2, Employer Review and Verification, with List A or List B and C documents."
+    },
+    {
+      "n": 49,
+      "title": "Commonly Used Immigration Documents: G-1055 Fee Schedule",
+      "text": "G-1055 Fee Schedule (55 pages). Image of the USCIS fee schedule explaining fee exemptions (forms listed with a $0 filing fee) and a table of form numbers, filing categories, and filing fees, such as the USCIS Immigrant Fee and the AR-11 change of address card."
+    },
+    {
+      "n": 50,
+      "title": "Commonly Used Immigration Documents: G-1145",
+      "text": "G-1145, E-Notification of Application/Petition Acceptance. Used to request an e-mail and/or text notification when USCIS accepts an application filed at a USCIS Lockbox. Clip it to the first page of the application package. The notice includes the receipt number; USCIS also mails a receipt notice (I-797C) within 10 days."
+    },
+    {
+      "n": 51,
+      "title": "Commonly Used Immigration Documents: I-90",
+      "text": "I-90, Application to Replace Permanent Resident Card (Green Card) (7 pages). Image of page 1 showing Part 1, Information About You: A-Number, full name, name changes, and mailing and physical address."
+    },
+    {
+      "n": 52,
+      "title": "Commonly Used Immigration Documents: I-129",
+      "text": "I-129, Petition for a Nonimmigrant Worker (36 pages). Image of page 1 showing the USCIS-use-only block and Part 1, Petitioner Information: individual or company name, mailing address, contact information, and Federal Employer Identification Number (FEIN)."
+    },
+    {
+      "n": 53,
+      "title": "Commonly Used Immigration Documents: Form I-797",
+      "text": "Form I-797, Notice of Action. Sample notice with callouts identifying the Receipt Number, Receipt Date, and the applicant's Full Name, along with the case type, notice date, and notice type."
+    },
+    {
+      "n": 54,
+      "title": "Commonly Used Immigration Documents: Form I-862",
+      "text": "Form I-862, Notice to Appear. Sample DHS notice for removal proceedings under section 240 of the Immigration and Nationality Act, stating the allegations and ordering the respondent to appear before an immigration judge at a stated date, time, and place."
+    },
+    {
+      "n": 55,
+      "title": "Commonly Used Immigration Documents: Form I-385",
+      "text": "Form I-385, Alien Booking Record. Sample DHS record showing name, age, country of citizenship, date apprehended, A-file number, bond, transfer and release information, and fingerprints."
+    },
+    {
+      "n": 56,
+      "title": "Commonly Used Immigration Documents: Form N-560",
+      "text": "Form N-560, Certificate of Citizenship (current version). Sample certificate with callouts identifying the Citizenship Certificate Number, the USCIS/A-Number, Date of Birth, and Full Name."
+    },
+    {
+      "n": 57,
+      "title": "Commonly Used Immigration Documents: Form I-571",
+      "text": "Form I-571, Refugee Travel Document. Image of the booklet cover and data page with callouts identifying last name, first name, date of birth, USCIS/A-Number, expiration date, and category/class of admission (Refugee)."
+    },
+    {
+      "n": 58,
+      "title": "Immigration Procedures: Family-Sponsored Immigration",
+      "text": "Petitioning: a U.S. citizen or LPR files Form I-130 (Petition for Alien Relative) to establish the family relationship. Approval: USCIS reviews the petition; if approved, it is forwarded to the National Visa Center (NVC). Visa Application: the beneficiary completes Form DS-260 if outside the U.S. Interview: attend a visa interview at a U.S. embassy or consulate. Entry: if approved, the immigrant receives an immigrant visa and can enter as a lawful permanent resident."
+    },
+    {
+      "n": 59,
+      "title": "Immigration Procedures: Employment-Based Immigration",
+      "text": "Labor Certification (if applicable): employers may need to file for PERM to prove no qualified U.S. workers are available. Petitioning: the employer files Form I-140. Visa Availability: check the Visa Bulletin for current priority dates and visa availability. Consular Processing: if in the U.S., file Form I-485; if outside, use Form DS-260. Interview: may be required for adjustment of status or consular processing."
+    },
+    {
+      "n": 60,
+      "title": "Immigration Procedures: Naturalization Process",
+      "text": "Eligibility Assessment: determine if you meet all requirements. Application: complete Form N-400 (Application for Naturalization) and submit it with the required fee. Biometrics Appointment: provide fingerprints and biometric information. Interview and Civics Test: answer questions about your application and take the civics test. Oath of Allegiance: if approved, attend a naturalization ceremony and take the oath, becoming a U.S. citizen."
+    },
+    {
+      "n": 61,
+      "title": "Immigration Procedures: Refugee and Asylum Procedures",
+      "text": "Application: file Form I-589 (Application for Asylum and for Withholding of Removal) within one year of arriving in the U.S. Interview: attend an interview with an asylum officer, or appear before an immigration judge if your case is referred. Decision: if granted asylum, you may apply for a green card after one year."
+    },
+    {
+      "n": 62,
+      "title": "Eligibility Requirements",
+      "text": "Meeting eligibility requirements is essential for a successful citizenship application through naturalization; gather documentation and consider consulting an immigration attorney. 1. LPR status: green card holder for at least five years (three if married to a U.S. citizen). 2. Continuous residence: at least five years (three if married to a U.S. citizen); no trips abroad of six months or longer without a valid reason, which could disrupt continuous residence."
+    },
+    {
+      "n": 63,
+      "title": "Eligibility Requirements",
+      "text": "3. Physical presence: physically present in the U.S. for at least half the required residence period (30 months out of five years, or 18 months out of three years). 4. Good moral character: for the statutory period (five or three years); certain criminal offenses can affect this. 5. English language proficiency: read, write, and speak basic English, with exceptions for older applicants or those with disabilities."
+    },
+    {
+      "n": 64,
+      "title": "Eligibility Requirements",
+      "text": "6. Knowledge of U.S. history and government: pass a civics test covering U.S. history, government, and the rights and responsibilities of citizens. 7. Oath of Allegiance: be willing to take the oath, renouncing allegiance to any other country and pledging loyalty to the U.S. 8. Age requirement: be at least 18 years old at the time of application."
+    },
+    {
+      "n": 65,
+      "title": "Exceptions and Considerations: Marriage to a U.S. Citizen",
+      "text": "If you are married to a U.S. citizen, the residency requirement is shortened to three years; however, you still need to prove continuous residence and maintain good moral character."
+    },
+    {
+      "n": 66,
+      "title": "Exceptions and Considerations: Disability Exceptions",
+      "text": "Applicants who are unable to comply with the English or civics requirements due to physical or developmental disabilities may qualify for exemptions."
+    },
+    {
+      "n": 67,
+      "title": "Exceptions and Considerations: Service Members",
+      "text": "Certain U.S. military service members may have expedited naturalization processes and different requirements."
+    },
+    {
+      "n": 68,
+      "title": "Conclusion",
+      "text": "U.S. immigration is complex, with various pathways for entry or residency. A virtual assistant specializing in immigration law must understand immigration basics to support clients effectively, ensure operational efficiency, and collaborate successfully with legal experts. This knowledge enhances client service and contributes to the immigration practice's success."
+    },
+    {
+      "n": 69,
+      "title": "Questions?",
+      "text": "Closing slide asking 'Questions?' with the Legal Support Help logo and a photo of three people wrapped in a U.S. flag."
+    },
+    {
+      "n": 70,
+      "title": "Thank You!!",
+      "text": "Closing slide reading 'Thank You!!' with the Legal Support Help logo and a photo of a smiling woman holding a U.S. flag."
+    },
+    {
+      "n": 71,
+      "title": "Legal Support Help",
+      "text": "Final slide showing only the Legal Support Help logo."
+    }
   ],
   "lab": {
     "title": "Practice Lab: The Okafor Family File Review",
@@ -292,7 +621,11 @@
           "Peter (brother)",
           "None of them - relatives of U.S. citizens are never subject to numerical limits"
         ],
-        "answer": [1, 2, 3],
+        "answer": [
+          1,
+          2,
+          3
+        ],
         "explanation": "Samuel is an unmarried adult child of a U.S. citizen (preference 1, 23,400). Ruth is a married adult child of a U.S. citizen (preference 3, 23,400). Peter is a brother of a U.S. citizen (preference 4, 65,000). Grace, as the spouse of a U.S. citizen, is an unlimited immediate relative.",
         "slideRef": 19
       },
@@ -364,7 +697,7 @@
       {
         "type": "open",
         "prompt": "Grace asked how soon she could apply for citizenship. Prepare a checklist for Attorney Marsh to review with Grace later, listing the naturalization eligibility requirements and process steps from the training that would apply to a green card holder married to a U.S. citizen.",
-        "modelAnswer": "Naturalization checklist (spouse of a U.S. citizen), for attorney review. Eligibility: (1) LPR for at least 3 years, the shortened period for spouses of U.S. citizens; (2) continuous residence for 3 years, with no trips abroad of 6 months or longer without a valid reason; (3) physical presence of at least 18 months out of the 3 years; (4) good moral character for the statutory period, because certain criminal offenses can affect this; (5) basic English reading, writing, and speaking; (6) passing the civics test on U.S. history and government; (7) willingness to take the Oath of Allegiance; (8) at least 18 years old at application. Process: eligibility assessment, then Form N-400 with the required fee, then biometrics appointment, then interview and civics test, then oath ceremony. Note: citizenship is optional for LPRs.",
+        "modelAnswer": "Naturalization checklist (spouse of a U.S. citizen), for attorney review. Eligibility: (1) LPR for at least 3 years, the shortened period for spouses of U.S. citizens; (2) continuous residence for 3 years, with no absence of more than 6 months (presumed to break residence) and none of 1 year or more; (3) physical presence of at least 18 months out of the 3 years; (4) good moral character for the statutory period, because certain criminal offenses can affect this; (5) basic English reading, writing, and speaking; (6) passing the 2025 civics test (128-question bank, 12 of 20 correct); (7) willingness to take the Oath of Allegiance; (8) at least 18 years old at application. Process: eligibility assessment, then Form N-400 with the required fee, then biometrics appointment, then interview and civics test, then oath ceremony. Note: citizenship is optional for LPRs.",
         "rubric": [
           "Applies the three-year rule for spouses of U.S. citizens rather than five years",
           "Includes continuous residence, including the six-month trip caution",
@@ -430,11 +763,11 @@
       "options": [
         "She must file Form I-130 within two years, and the fee is listed in the G-1055",
         "She must apply from outside the U.S. through USRAP",
-        "She must file Form I-589 within one year of arrival, and there is no application fee",
+        "She must file Form I-589 within one year of arrival and pay the $100 asylum filing fee required since July 2025",
         "She must first obtain an EAD on Form I-765"
       ],
       "answer": 2,
-      "explanation": "Asylum applicants file Form I-589 within one year of arrival, and there is no application fee. With about two months left, this deadline should be flagged to the attorney right away. Applying from outside the U.S. describes refugees, not asylum seekers.",
+      "explanation": "Asylum applicants file Form I-589 within one year of arrival. With about two months left, flag the deadline to the attorney right away. The slide says there is no fee, but since July 22, 2025 (H.R. 1) there is a $100 filing fee, plus an annual fee while the case is pending. Applying from outside the U.S. describes refugees, not asylum seekers.",
       "slideRef": 32
     },
     {
@@ -482,7 +815,7 @@
         "The client must first file a PERM labor certification"
       ],
       "answer": 2,
-      "explanation": "The training states that diversity visa winners must adjust their status by September 30 of the respective fiscal year, as the visas cannot roll over to the next year.",
+      "explanation": "Diversity visas must be issued or adjusted by September 30 of the fiscal year, because they cannot roll over. Also flag that the DV program is in litigation (issuance was paused in December 2025), so the attorney should confirm the client's current options.",
       "slideRef": 33
     },
     {
@@ -494,7 +827,7 @@
         "English language proficiency"
       ],
       "answer": 0,
-      "explanation": "Trips abroad of six months or longer without a valid reason could disrupt continuous residence, which must be maintained for at least five years (three if married to a U.S. citizen).",
+      "explanation": "Continuous residence must be kept for five years (three if married to a U.S. citizen). An absence of more than 6 months raises a rebuttable presumption that continuous residence was broken, and 1 year or more breaks it.",
       "slideRef": 62
     },
     {
@@ -520,6 +853,239 @@
       "answer": 1,
       "explanation": "Form G-1145 requests an electronic notification when USCIS accepts the application at a Lockbox and is clipped to the first page of the package. USCIS still mails an I-797C receipt notice.",
       "slideRef": 50
+    }
+  ],
+  "updates": [
+    {
+      "slides": [
+        5,
+        31
+      ],
+      "kind": "Outdated",
+      "title": "Refugee admissions have been cut sharply",
+      "text": "Refugee admissions were suspended by executive order on January 20, 2025. The FY2025 ceiling of 125,000 was never reached. The FY2026 ceiling was set at 7,500, the lowest in USRAP history, then raised to 17,500 by an emergency determination in May 2026, mostly for Afrikaners from South Africa.",
+      "sources": [
+        {
+          "label": "Federal Register: FY2026 emergency refugee determination",
+          "url": "https://www.federalregister.gov/documents/2026/05/27/2026-10598/emergency-presidential-determination-on-refugee-admissions-for-fiscal-year-2026"
+        }
+      ]
+    },
+    {
+      "slides": [
+        17
+      ],
+      "kind": "Outdated",
+      "title": "DACA: no new grants",
+      "text": "USCIS still accepts initial DACA requests but does not process them, because of the Texas court order. Renewals continue. Check the USCIS DACA page for the current position.",
+      "sources": [
+        {
+          "label": "USCIS: DACA (Form I-821D)",
+          "url": "https://www.uscis.gov/i-821d"
+        }
+      ]
+    },
+    {
+      "slides": [
+        23
+      ],
+      "kind": "Slide error",
+      "title": "Heading and EB-1 wording",
+      "text": "This slide shows the employment-based preference table, not the family-based one. EB-1 covers people of extraordinary ability, outstanding professors and researchers, and multinational executives and managers.",
+      "sources": [
+        {
+          "label": "8 U.S.C. 1153 (INA 203)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1153"
+        }
+      ]
+    },
+    {
+      "slides": [
+        24
+      ],
+      "kind": "Slide error",
+      "title": "EB-2 spillover is wrong on the slide",
+      "text": "EB-2 receives unused EB-1 numbers, not unused 4th and 5th preference numbers. Only EB-1 receives the unused EB-4 and EB-5 numbers.",
+      "sources": [
+        {
+          "label": "8 U.S.C. 1153 (INA 203)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1153"
+        }
+      ]
+    },
+    {
+      "slides": [
+        27,
+        34
+      ],
+      "kind": "Outdated",
+      "title": "EB-5 investment amounts",
+      "text": "Under the EB-5 Reform and Integrity Act of 2022, the minimum investment is $1,050,000, or $800,000 in a targeted employment area or for an infrastructure project. Regional-center investors file Form I-526E; standalone investors file Form I-526. By statute the amounts adjust for inflation on January 1, 2027. As of December 2, 2026, USCIS had not published the new figures, so check before advising any investor who files in 2027.",
+      "sources": [
+        {
+          "label": "USCIS: EB-5 Immigrant Investor Program",
+          "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/eb-5-immigrant-investor-program"
+        },
+        {
+          "label": "IIUSA: the EB-5 investment amount in 2027",
+          "url": "https://iiusa.org/the-eb-5-investment-amount-in-2027-rcbj-spotlight/"
+        }
+      ]
+    },
+    {
+      "slides": [
+        29,
+        30
+      ],
+      "kind": "Outdated",
+      "title": "Concurrent I-765 and I-131 now carry fees",
+      "text": "Fees in effect as of December 2026, per the April 1, 2024 fee schedule: I-485 $1,440 ($950 under age 14 filing with a parent); I-130 $675 on paper or $625 online; I-765 filed with a pending I-485 $260; I-131 advance parole $630. The old fee-free I-765/I-131 bundle with the I-485 no longer exists. Since October 28, 2025, USCIS accepts payment only by ACH debit (Form G-1650) or credit card (Form G-1450), not paper checks or money orders. Always confirm in the current G-1055.",
+      "sources": [
+        {
+          "label": "USCIS: Form G-1055 fee schedule",
+          "url": "https://www.uscis.gov/g-1055"
+        },
+        {
+          "label": "USCIS: transition to electronic fee payments",
+          "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/3f03b91"
+        }
+      ]
+    },
+    {
+      "slides": [
+        32,
+        61
+      ],
+      "kind": "Outdated",
+      "title": "Asylum is no longer fee-free",
+      "text": "Since July 22, 2025 (H.R. 1), Form I-589 carries a $100 asylum filing fee, and there is an annual fee for each calendar year an application stays pending ($102 for FY2026). USCIS paused annual-fee notices after a federal court order. It then codified the fee in a rule effective May 29, 2026, which allows rejection if the fee goes unpaid. Check the current status before advising. These H.R. 1 fees cannot be waived.",
+      "sources": [
+        {
+          "label": "Federal Register: USCIS fees required by H.R. 1",
+          "url": "https://www.federalregister.gov/documents/2025/07/22/2025-13738/uscis-immigration-fees-required-by-hr-1-reconciliation-bill"
+        },
+        {
+          "label": "Federal Register: FY2026 inflation adjustment to H.R. 1 fees",
+          "url": "https://www.federalregister.gov/documents/2025/11/21/2025-20622/inflation-adjustment-to-hr-1-immigration-fees"
+        },
+        {
+          "label": "Federal Register: H.R. 1 fee procedures (annual asylum fee)",
+          "url": "https://www.federalregister.gov/documents/2026/04/29/2026-08333/uscis-immigration-fees-and-related-procedures-required-by-hr1-reconciliation-bill"
+        }
+      ]
+    },
+    {
+      "slides": [
+        33,
+        36
+      ],
+      "kind": "Outdated",
+      "title": "Diversity Visa Program status",
+      "text": "As of December 2026, the program is in litigation. The State Department paused diversity visa issuance in December 2025. Courts lifted that pause for DV-2026 in August 2026. DV-2027 registration never opened: a court order to open it was stayed by the Ninth Circuit on October 29, 2026. The statutory rules on this slide (up to 50,000 visas; must be issued or adjusted by September 30) still apply.",
+      "sources": [
+        {
+          "label": "National Law Review: 2027 DV lottery on hold",
+          "url": "https://natlawreview.com/article/2027-diversity-visa-lottery-remains-hold-after-ninth-circuit-stay"
+        },
+        {
+          "label": "State Department: Diversity Visa Program",
+          "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry.html"
+        }
+      ]
+    },
+    {
+      "slides": [
+        37,
+        38
+      ],
+      "kind": "Slide error",
+      "title": "These are temporary visas",
+      "text": "The heading says 'Types of Permanent Visas', but L-1, P, R-1, H, O and E are all temporary (nonimmigrant) classifications.",
+      "sources": [
+        {
+          "label": "USCIS: H-1B specialty occupations",
+          "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations"
+        }
+      ]
+    },
+    {
+      "slides": [
+        48
+      ],
+      "kind": "Clarification",
+      "title": "Current Form I-9 layout",
+      "text": "The current Form I-9 fits Sections 1 and 2 on a single page and adds Supplement A (preparer/translator) and Supplement B (reverification). Always download the current edition from uscis.gov/i-9.",
+      "sources": [
+        {
+          "label": "USCIS: Form I-9",
+          "url": "https://www.uscis.gov/i-9"
+        }
+      ]
+    },
+    {
+      "slides": [
+        49
+      ],
+      "kind": "Outdated",
+      "title": "Fee schedule and payment methods",
+      "text": "Fees in effect as of December 2026, per the April 1, 2024 fee schedule: I-485 $1,440 ($950 under age 14 filing with a parent); I-130 $675 on paper or $625 online; I-765 filed with a pending I-485 $260; I-131 advance parole $630. The old fee-free I-765/I-131 bundle with the I-485 no longer exists. Since October 28, 2025, USCIS accepts payment only by ACH debit (Form G-1650) or credit card (Form G-1450), not paper checks or money orders. Always confirm in the current G-1055. H.R. 1 added further humanitarian fees (asylum, parole, TPS EADs) that are adjusted for inflation each year.",
+      "sources": [
+        {
+          "label": "USCIS: Form G-1055 fee schedule",
+          "url": "https://www.uscis.gov/g-1055"
+        },
+        {
+          "label": "Federal Register: FY2026 inflation adjustment to H.R. 1 fees",
+          "url": "https://www.federalregister.gov/documents/2025/11/21/2025-20622/inflation-adjustment-to-hr-1-immigration-fees"
+        },
+        {
+          "label": "USCIS: transition to electronic fee payments",
+          "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/3f03b91"
+        }
+      ]
+    },
+    {
+      "slides": [
+        59
+      ],
+      "kind": "Slide error",
+      "title": "Adjustment vs. consular processing",
+      "text": "The slide lists Form I-485 under 'Consular Processing'. Filing Form I-485 inside the U.S. is adjustment of status. Consular processing abroad uses Form DS-260.",
+      "sources": [
+        {
+          "label": "USCIS: Form I-485",
+          "url": "https://www.uscis.gov/i-485"
+        }
+      ]
+    },
+    {
+      "slides": [
+        60,
+        64
+      ],
+      "kind": "Outdated",
+      "title": "New civics test",
+      "text": "Applicants who file Form N-400 on or after October 20, 2025 take the 2025 civics test. They study a bank of 128 questions, are asked up to 20, and must answer 12 correctly to pass. The English test is unchanged.",
+      "sources": [
+        {
+          "label": "Federal Register: 2025 naturalization civics test",
+          "url": "https://www.federalregister.gov/documents/2025/09/18/2025-18050/notice-of-implementation-of-2025-naturalization-civics-test"
+        }
+      ]
+    },
+    {
+      "slides": [
+        62
+      ],
+      "kind": "Clarification",
+      "title": "Trips abroad and continuous residence",
+      "text": "More precisely, an absence of more than 6 months but less than 1 year is presumed to break continuous residence, and the applicant can rebut that presumption. An absence of 1 year or more breaks it, unless an approved Form N-470 preserves residence for certain work abroad.",
+      "sources": [
+        {
+          "label": "USCIS Policy Manual: continuous residence",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3"
+        }
+      ]
     }
   ]
 }

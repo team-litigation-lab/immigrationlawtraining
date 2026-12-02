@@ -21,13 +21,23 @@ Each day's content is stored in `content/dayN.json`. That covers slide text, sec
 
 The script validates slide counts and answer indexes, then writes `data/course.js`.
 
-## Known deck issues (flagged during content extraction)
-- Day 1, slides 23-24: the heading says "Family-Based" but the slides show employment preferences.
-- Day 1 slides 37-38 and Day 4 slide 45: the heading says "Types of Permanent Visas" but the slides list temporary work visas.
-- Day 2, slide 15: says "Form I-140" where I-485 is meant.
-- Day 3, slide 26: says "I-130" where I-140 seems meant.
-- Day 3, slides 47-49: asylum content appears under a "PERM" header.
-- Day 3, slide 73: mostly blank.
-- Day 3, slide 8: the EB-5 amounts may be outdated.
-- Day 4, slide 60: the screenshot shows unrelated software (Ultimaker Cura).
-- Fees and form editions should be checked against the current USCIS fee schedule.
+## Legal review and updates (as of December 2, 2026)
+The slide images are kept as delivered. Each `content/dayN.json` has an `updates` list. Each entry names the slides it affects and its type (Outdated, Slide error, Clarification), gives the corrected rule, and links official sources. The portal uses these entries in three places:
+- a notice under each affected slide, plus an update count in the section index;
+- an "Updates to this deck" panel on each day's Key points tab;
+- a course-wide page at `#updates`, linked from the overview.
+
+Summaries, lab answers and quiz questions follow the current rule, not the outdated slide. Major items:
+- Asylum fees under H.R. 1.
+- Form I-693 must be filed with the I-485.
+- The 09/18/26 edition of Form I-485 and the public charge rescission.
+- Electronic-only fee payment.
+- The 2025 civics test.
+- 2026 poverty guidelines.
+- EB-5 amounts, with an adjustment due January 1, 2027.
+- H-1B weighted selection and the $100,000 payment litigation.
+- Refugee ceilings, the Diversity Visa freeze and DACA.
+- PERM processing times.
+- Slide errors: wrong headings, wrong form numbers, and EB-2 spillover.
+
+Re-check the linked sources before each new cohort. Several items are in active litigation, and EB-5 amounts change on January 1, 2027.

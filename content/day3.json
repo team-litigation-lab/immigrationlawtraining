@@ -32,7 +32,7 @@
         "EB-1 (priority workers: EB-1A, EB-1B, EB-1C) is filed on Form I-140 and needs no labor certification.",
         "EB-3 (skilled workers, professionals, other workers) requires labor certification and Form I-140.",
         "EB-4 special immigrants (religious workers, certain former U.S. government employees, juveniles, Afghan/Iraqi translators) file Form I-360.",
-        "EB-5 investors file Form I-526 for a conditional green card and Form I-829 to remove conditions after two years."
+        "EB-5 investors file Form I-526 (standalone) or I-526E (regional center) for a conditional green card, then Form I-829 to remove conditions. Update: the current minimum is $1,050,000, or $800,000 in a TEA, not the $1M/$500K on the slide."
       ]
     },
     {
@@ -58,7 +58,7 @@
         "Supplement J is required unless filing with the I-140, adjusting on a National Interest Waiver, or as an individual of extraordinary ability.",
         "Core evidence: two passport-style photos, photo ID, birth certificate, proof of lawful status (or INA 245(k) exemption), passport pages and I-94.",
         "Form I-864 is required only if a relative (or an entity 5% or more owned by a relative) filed the I-140.",
-        "Form I-693 may be filed with the I-485 or later when USCIS requests it.",
+        "Form I-693 must be filed with the I-485 for applicants who need it (required since December 2, 2024). The slide's 'or later' option is outdated.",
         "Provide certified police and court records for any arrest, charge, or conviction regardless of disposition.",
         "Fees apply to forms such as the I-485; check the USCIS Fee Schedule or fee waiver eligibility."
       ]
@@ -73,7 +73,7 @@
         "The client must currently be the spouse or child of the principal.",
         "An immigrant visa must be immediately available both at filing and at final decision; check the Visa Bulletin and filing charts.",
         "Per the slide: general I-485 fee $1,440; $950 for applicants under 14 filing with a parent's I-485.",
-        "Use the Direct Filing Addresses page and the current form edition (08/28/24 edition required from Oct. 28, 2024)."
+        "Use the Direct Filing Addresses page and the current form edition. Update: only the 09/18/26 edition of Form I-485 has been accepted since September 18, 2026."
       ]
     },
     {
@@ -118,7 +118,7 @@
       "keyPoints": [
         "H-1B covers specialty occupations typically requiring a bachelor's degree or higher, and the worker must hold that degree or its equivalent.",
         "The employer obtains an LCA from DOL (prevailing wage) and files Form I-129 with USCIS.",
-        "Annual cap: 65,000 plus 20,000 for U.S. advanced degree holders; a lottery is used when demand exceeds the cap.",
+        "Annual cap: 65,000 plus 20,000 for holders of U.S. advanced degrees. When registrations exceed the cap, USCIS runs a selection that has been weighted by wage level since 2026.",
         "Initial period up to three years, extendable to a maximum of six.",
         "Dual intent: H-1B holders may pursue a green card while in status.",
         "Spouses and children under 21 may hold H-4 status."
@@ -135,7 +135,8 @@
         "Recruitment means posting the job (newspapers, online boards) and documenting all efforts and responses.",
         "ETA Form 9089 is filed electronically with DOL after recruitment.",
         "After PERM approval the employer files Form I-140; after I-140 approval and visa availability, the worker pursues AOS or consular processing.",
-        "Denials can be appealed or re-filed; employers must maintain recruitment and wage compliance."
+        "Denials can be appealed or re-filed; employers must maintain recruitment and wage compliance.",
+        "Update: DOL analyst review averaged about 300 to 360 days in fall 2026, not 'several months'. Check the DOL FLAG processing-times page."
       ]
     },
     {
@@ -146,8 +147,9 @@
       "keyPoints": [
         "Asylum protects people in the U.S. or seeking entry who suffered or fear persecution based on race, religion, nationality, political opinion, or membership in a particular social group.",
         "File Form I-589, generally within one year of arrival (exceptions exist).",
+        "Update: since July 2025, Form I-589 requires a $100 filing fee plus an annual fee while it is pending.",
         "Cases go to an asylum officer interview or, if referred, a hearing before an immigration judge.",
-        "The (c)(8) EAD (Form I-765) may be filed 150 days after the asylum filing; eligibility generally arises at 180 days pending, absent applicant-caused delays.",
+        "The (c)(8) EAD (Form I-765) may be filed 150 days after the asylum filing; eligibility generally arises at 180 days pending, absent applicant-caused delays. A proposal to extend this to 365 days was not final as of December 2026.",
         "Missing biometrics, rescheduling, or late evidence dumps count as applicant-caused delays.",
         "Asylees may file Form I-730 for a spouse and unmarried children under 21 within two years, with no fee.",
         "Asylees may file Form I-485 one year after the asylum grant."
@@ -175,7 +177,7 @@
         "Deportation defense uses legal strategies to prevent removal; an immigration attorney is crucial.",
         "Form I-862 (Notice to Appear) is issued by the government; it is not an application.",
         "Form I-589 seeks asylum and withholding of removal; Form I-130 establishes a family relationship.",
-        "Relief options: asylum, cancellation of removal, adjustment of status, and waivers."
+        "Relief options: asylum; cancellation of removal (non-LPRs must show exceptional and extremely unusual hardship to a U.S. citizen or LPR spouse, parent or child); adjustment of status; and waivers."
       ]
     },
     {
@@ -185,7 +187,7 @@
       "summary": "Defines naturalization and lists its eligibility requirements, notes the application process slide, and explains waivers including the I-601 and I-601A provisional waiver.",
       "keyPoints": [
         "Naturalization is how a foreign national becomes a U.S. citizen.",
-        "Requirements: LPR status for 5 years (3 if married to a U.S. citizen), continuous residence, good moral character, and passing English and civics tests.",
+        "Requirements: LPR status for 5 years (3 if married to a U.S. citizen), continuous residence, good moral character, and passing the English test and the 2025 civics test (12 of 20 correct).",
         "Thorough documentation and awareness of deadlines are essential.",
         "Form I-601 waives certain inadmissibility grounds such as unlawful presence or criminal convictions.",
         "Form I-601A lets certain individuals seek an unlawful presence waiver before departing for consular processing."
@@ -233,7 +235,7 @@
     },
     {
       "term": "Form I-693",
-      "definition": "Medical examination report; may be submitted with the I-485 or later when USCIS requests it."
+      "definition": "Medical examination report. Since December 2, 2024 it must be filed with the I-485 for applicants who need it."
     },
     {
       "term": "H-1B",
@@ -829,13 +831,13 @@
     {
       "q": "A non-LPR client in removal proceedings has lived in the U.S. for many years and has a U.S. citizen child with serious medical needs. Which relief option from the course most directly addresses this situation?",
       "options": [
-        "Cancellation of Removal, based on exceptional hardship to a U.S. citizen or LPR family member",
+        "Cancellation of removal for non-LPRs, which requires showing exceptional and extremely unusual hardship to a U.S. citizen or LPR spouse, parent or child",
         "An H-4 visa",
         "A D visa",
         "EB-5 investment"
       ],
       "answer": 0,
-      "explanation": "Cancellation of Removal is available to certain LPRs or non-LPRs who can show exceptional hardship to a U.S. citizen or LPR family member.",
+      "explanation": "Non-LPR cancellation of removal requires 10 years of continuous physical presence, good moral character, and exceptional and extremely unusual hardship to a qualifying U.S. citizen or LPR relative, such as this child. The slide says only 'exceptional hardship', but the statutory standard is higher.",
       "slideRef": 70
     },
     {
@@ -856,10 +858,10 @@
         "U.S. master's degree holders are fully exempt from any cap",
         "The cap is unlimited for IT workers",
         "H-1B visas are issued first-come, first-served with no lottery",
-        "There is an additional allocation of 20,000 for U.S. advanced degree holders, but if applications exceed the cap, a lottery selects petitions"
+        "There is an additional allocation of 20,000 for U.S. advanced degree holders, but if registrations exceed the cap, USCIS runs a (wage-weighted) selection"
       ],
       "answer": 3,
-      "explanation": "The annual cap is 65,000 plus an additional 20,000 for advanced degrees from U.S. institutions. When applications exceed the cap, a lottery selects petitions, so selection is not guaranteed.",
+      "explanation": "The annual cap is 65,000 plus 20,000 for advanced degrees from U.S. institutions. When registrations exceed the cap, USCIS selects among them, so selection is not guaranteed. Since 2026 that selection is weighted by wage level.",
       "slideRef": 34
     },
     {
@@ -909,6 +911,246 @@
       "answer": 3,
       "explanation": "Asylees may file Form I-730 for a spouse and unmarried children under 21, within two years of the asylum grant (unless humanitarian reasons justify an extension). There is no filing fee.",
       "slideRef": 54
+    }
+  ],
+  "updates": [
+    {
+      "slides": [
+        8
+      ],
+      "kind": "Outdated",
+      "title": "EB-5 amounts and forms",
+      "text": "Under the EB-5 Reform and Integrity Act of 2022, the minimum investment is $1,050,000, or $800,000 in a targeted employment area or for an infrastructure project. Regional-center investors file Form I-526E; standalone investors file Form I-526. By statute the amounts adjust for inflation on January 1, 2027. As of December 2, 2026, USCIS had not published the new figures, so check before advising any investor who files in 2027. Form I-829 is filed in the 90 days before the second anniversary of conditional residence.",
+      "sources": [
+        {
+          "label": "USCIS: EB-5 Immigrant Investor Program",
+          "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/eb-5-immigrant-investor-program"
+        },
+        {
+          "label": "IIUSA: the EB-5 investment amount in 2027",
+          "url": "https://iiusa.org/the-eb-5-investment-amount-in-2027-rcbj-spotlight/"
+        }
+      ]
+    },
+    {
+      "slides": [
+        19
+      ],
+      "kind": "Outdated",
+      "title": "Form I-693 must now be filed with the I-485",
+      "text": "Since December 2, 2024, applicants who need a medical exam must submit Form I-693 with Form I-485. USCIS may reject an I-485 filed without it. An I-693 signed on or after Nov. 1, 2023 stays valid only while the application it was filed with is pending.",
+      "sources": [
+        {
+          "label": "USCIS: Form I-693",
+          "url": "https://www.uscis.gov/i-693"
+        },
+        {
+          "label": "AILA: I-693 must be submitted with I-485",
+          "url": "https://www.aila.org/library/uscis-announces-requirement-of-form-i-693-to-be-submitted-with-form-i-485-for-certain-applicants"
+        }
+      ]
+    },
+    {
+      "slides": [
+        21,
+        24
+      ],
+      "kind": "Outdated",
+      "title": "Current I-485 edition, fees and payment",
+      "text": "As of September 18, 2026, USCIS accepts only the 09/18/26 edition of Form I-485, with no grace period; the 08/28/24 edition named on the slide is obsolete. Fees in effect as of December 2026, per the April 1, 2024 fee schedule: I-485 $1,440 ($950 under age 14 filing with a parent); I-130 $675 on paper or $625 online; I-765 filed with a pending I-485 $260; I-131 advance parole $630. The old fee-free I-765/I-131 bundle with the I-485 no longer exists. Since October 28, 2025, USCIS accepts payment only by ACH debit (Form G-1650) or credit card (Form G-1450), not paper checks or money orders. Always confirm in the current G-1055.",
+      "sources": [
+        {
+          "label": "USCIS: Form I-485",
+          "url": "https://www.uscis.gov/i-485"
+        },
+        {
+          "label": "National Law Review: revised Form I-485 takes effect Sept. 18",
+          "url": "https://natlawreview.com/article/revised-form-i-485-takes-effect-sept-18"
+        },
+        {
+          "label": "USCIS: Form G-1055 fee schedule",
+          "url": "https://www.uscis.gov/g-1055"
+        },
+        {
+          "label": "USCIS: transition to electronic fee payments",
+          "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/3f03b91"
+        }
+      ]
+    },
+    {
+      "slides": [
+        25,
+        72
+      ],
+      "kind": "Outdated",
+      "title": "Naturalization: civics test and absences",
+      "text": "Applicants who file Form N-400 on or after October 20, 2025 take the 2025 civics test. They study a bank of 128 questions, are asked up to 20, and must answer 12 correctly to pass. The English test is unchanged. More precisely, an absence of more than 6 months but less than 1 year is presumed to break continuous residence, and the applicant can rebut that presumption. An absence of 1 year or more breaks it, unless an approved Form N-470 preserves residence for certain work abroad.",
+      "sources": [
+        {
+          "label": "Federal Register: 2025 naturalization civics test",
+          "url": "https://www.federalregister.gov/documents/2025/09/18/2025-18050/notice-of-implementation-of-2025-naturalization-civics-test"
+        },
+        {
+          "label": "USCIS Policy Manual: continuous residence",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3"
+        }
+      ]
+    },
+    {
+      "slides": [
+        26
+      ],
+      "kind": "Slide error",
+      "title": "Wrong form number",
+      "text": "For an employment-based I-485, the receipt or approval notice needed is for the Form I-140, not the Form I-130.",
+      "sources": [
+        {
+          "label": "USCIS: Form I-485",
+          "url": "https://www.uscis.gov/i-485"
+        }
+      ]
+    },
+    {
+      "slides": [
+        34
+      ],
+      "kind": "Outdated",
+      "title": "H-1B lottery and $100,000 payment",
+      "text": "The H-1B cap now runs through electronic registration. Since a DHS rule effective February 27, 2026, selection is weighted by wage level instead of being purely random; FY2027 was the first season run this way. A September 2025 presidential proclamation, extended to September 2027, requires a $100,000 payment for certain new H-1B petitions. Its enforcement has been blocked or vacated in federal court; the appeal is pending. Confirm the current status with the attorney before advising any employer.",
+      "sources": [
+        {
+          "label": "USCIS: H-1B specialty occupations",
+          "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations"
+        },
+        {
+          "label": "SHRM: $100,000 H-1B payment extended",
+          "url": "https://www.shrm.org/topics-tools/news/100k-h-1b-fee-extended-through-2027"
+        }
+      ]
+    },
+    {
+      "slides": [
+        42,
+        46
+      ],
+      "kind": "Outdated",
+      "title": "PERM processing times",
+      "text": "PERM is no longer a matter of 'several months'. DOL analyst review averaged about 300 to 360 days in fall 2026, and audits (roughly 1 in 4 cases) add more. Check the live DOL FLAG processing-times page.",
+      "sources": [
+        {
+          "label": "DOL FLAG: processing times",
+          "url": "https://flag.dol.gov/processingtimes"
+        }
+      ]
+    },
+    {
+      "slides": [
+        47,
+        48,
+        49,
+        60
+      ],
+      "kind": "Slide error",
+      "title": "Wrong heading",
+      "text": "These are asylum slides under a 'PERM Labor Certification' (or 'Work Authorization') heading. The content belongs to the Asylum section.",
+      "sources": [
+        {
+          "label": "Federal Register: proposed asylum EAD reform",
+          "url": "https://www.federalregister.gov/documents/2026/02/23/2026-03595/employment-authorization-reform-for-asylum-applicants"
+        }
+      ]
+    },
+    {
+      "slides": [
+        49,
+        56
+      ],
+      "kind": "Outdated",
+      "title": "Asylum EAD rules and fees",
+      "text": "The 150-day and 180-day rule is still current. DHS proposed on February 23, 2026 to extend the wait to 365 days, but the rule was not final as of December 2026. Under H.R. 1, the initial asylum-based EAD now costs $560 and a renewal $280 (FY2026 amounts), and neither can be waived.",
+      "sources": [
+        {
+          "label": "Federal Register: proposed asylum EAD reform",
+          "url": "https://www.federalregister.gov/documents/2026/02/23/2026-03595/employment-authorization-reform-for-asylum-applicants"
+        },
+        {
+          "label": "Federal Register: FY2026 inflation adjustment to H.R. 1 fees",
+          "url": "https://www.federalregister.gov/documents/2025/11/21/2025-20622/inflation-adjustment-to-hr-1-immigration-fees"
+        }
+      ]
+    },
+    {
+      "slides": [
+        57
+      ],
+      "kind": "Outdated",
+      "title": "Asylum filing fee",
+      "text": "Since July 22, 2025 (H.R. 1), Form I-589 carries a $100 asylum filing fee, and there is an annual fee for each calendar year an application stays pending ($102 for FY2026). USCIS paused annual-fee notices after a federal court order. It then codified the fee in a rule effective May 29, 2026, which allows rejection if the fee goes unpaid. Check the current status before advising. These H.R. 1 fees cannot be waived.",
+      "sources": [
+        {
+          "label": "Federal Register: USCIS fees required by H.R. 1",
+          "url": "https://www.federalregister.gov/documents/2025/07/22/2025-13738/uscis-immigration-fees-required-by-hr-1-reconciliation-bill"
+        },
+        {
+          "label": "Federal Register: FY2026 inflation adjustment to H.R. 1 fees",
+          "url": "https://www.federalregister.gov/documents/2025/11/21/2025-20622/inflation-adjustment-to-hr-1-immigration-fees"
+        },
+        {
+          "label": "Federal Register: H.R. 1 fee procedures (annual asylum fee)",
+          "url": "https://www.federalregister.gov/documents/2026/04/29/2026-08333/uscis-immigration-fees-and-related-procedures-required-by-hr1-reconciliation-bill"
+        }
+      ]
+    },
+    {
+      "slides": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "kind": "Outdated",
+      "title": "Refugee program sharply limited",
+      "text": "Refugee admissions were suspended by executive order on January 20, 2025. The FY2025 ceiling of 125,000 was never reached. The FY2026 ceiling was set at 7,500, the lowest in USRAP history, then raised to 17,500 by an emergency determination in May 2026, mostly for Afrikaners from South Africa.",
+      "sources": [
+        {
+          "label": "Federal Register: FY2026 emergency refugee determination",
+          "url": "https://www.federalregister.gov/documents/2026/05/27/2026-10598/emergency-presidential-determination-on-refugee-admissions-for-fiscal-year-2026"
+        }
+      ]
+    },
+    {
+      "slides": [
+        70
+      ],
+      "kind": "Clarification",
+      "title": "Cancellation of removal standards",
+      "text": "Cancellation for LPRs requires 5 years as an LPR, 7 years of continuous residence and no aggravated felony; it requires no hardship showing. Cancellation for non-LPRs requires 10 years of continuous physical presence, good moral character, and 'exceptional and extremely unusual hardship' to a U.S. citizen or LPR spouse, parent or child.",
+      "sources": [
+        {
+          "label": "8 U.S.C. 1229b (INA 240A)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229b"
+        }
+      ]
+    },
+    {
+      "slides": [
+        73
+      ],
+      "kind": "Slide error",
+      "title": "Missing slide content",
+      "text": "This slide is cut off. It covered filing Form N-400 (Application for Naturalization), online or on paper ($710 online, $760 on paper), and Form N-648 (Medical Certification for Disability Exceptions) where applicable.",
+      "sources": [
+        {
+          "label": "USCIS: Form N-400",
+          "url": "https://www.uscis.gov/n-400"
+        },
+        {
+          "label": "USCIS: Form G-1055 fee schedule",
+          "url": "https://www.uscis.gov/g-1055"
+        }
+      ]
     }
   ]
 }

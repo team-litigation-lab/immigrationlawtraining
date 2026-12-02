@@ -12,9 +12,12 @@ for f in sorted((root / "content").glob("day*.json"), key=lambda p: int(p.stem[3
         ans = q["answer"] if isinstance(q["answer"], list) else [q["answer"]]
         if any(a >= len(q["options"]) for a in ans):
             errors.append(f"day{n}: answer out of range in {q.get('q') or q.get('prompt')}")
+    for u in d.get("updates", []):
+        if any(not 1 <= s <= len(d["slides"]) for s in u["slides"]):
+            errors.append(f"day{n}: update '{u['title']}' points at a missing slide")
     days.append(d)
 if errors:
     sys.exit("\n".join(errors))
-out = "window.COURSE = " + json.dumps({"days": days}, ensure_ascii=False, separators=(",", ":")) + ";\n"
+out = "window.COURSE = " + json.dumps({"reviewedOn": "December 2, 2026", "days": days}, ensure_ascii=False, separators=(",", ":")) + ";\n"
 (root / "data/course.js").write_text(out, encoding="utf-8")
 print(f"wrote data/course.js: {len(days)} days, {sum(len(d['slides']) for d in days)} slides")

@@ -76,7 +76,7 @@
         "Build a document checklist covering identity/civil, legal status, relationship, financial, immigration-specific, background, medical, and special-case documents.",
         "Complete forms accurately and consistently with supporting documents, using the most recent form version from the USCIS website.",
         "Conduct an internal review and a client review, and obtain all signatures (client, co-applicants, sponsors) with correct dates.",
-        "Assemble the package in logical order, consider a cover letter, file electronically or by mail to the correct USCIS address, retain copies, and use confirmation emails or certified mail.",
+        "Assemble the package in logical order and consider a cover letter. File online or by mail to the correct USCIS address. Pay by Form G-1650 (ACH) or G-1450 (card), since checks are no longer accepted. Keep copies and track delivery.",
         "Track status with the USCIS receipt number, monitor for RFEs, inform the client, and prepare them for interviews."
       ]
     },
@@ -118,8 +118,8 @@
         "LawLogix: specialized for immigration; tailored to immigration forms; document assembly; e-filing; compliance tracking and reporting.",
         "MyCase: user-friendly; secure document storage; built-in billing; client communication; calendar with reminders.",
         "Filevine: collaboration focus; document automation; customizable workflows and templates; client portal.",
-        "CaseGuard: designed for immigration law; client tracking; secure documents; billing; customizable reports.",
-        "Cura: immigration and family law focus; customizable workflows; built-in time tracking and billing.",
+        "CaseGuard (as presented on the slide): client tracking, secure documents, billing and reports. Its fit for immigration practice could not be verified, so confirm with the vendor.",
+        "Cura (as presented on the slide): workflows, time tracking and billing. It could not be verified as an immigration product, and the slide's screenshot shows unrelated software.",
         "Docketwise: immigration-specific with form automation; client portal; e-filing; team collaboration."
       ]
     },
@@ -192,7 +192,7 @@
     },
     {
       "term": "Form I-693",
-      "definition": "The medical examination form required when applying for a green card."
+      "definition": "The medical examination form required for a green card application. Since December 2, 2024 it must be filed with the I-485."
     },
     {
       "term": "Immediate Relative Immigrant Visa",
@@ -920,6 +920,51 @@
       "answer": 0,
       "explanation": "Under setting up client billing, the deck calls for invoices that itemize billable hours with dates, descriptions, and rates, and for telling clients upfront what counts as billable hours to avoid misunderstandings.",
       "slideRef": 66
+    }
+  ],
+  "updates": [
+    {
+      "slides": [
+        39,
+        40
+      ],
+      "kind": "Outdated",
+      "title": "Filing and payment changes",
+      "text": "Many forms can now be filed online through a USCIS online account. For paper filings, USCIS has accepted only ACH debit (Form G-1650) or credit card (Form G-1450) since October 28, 2025; checks and money orders are rejected. Confirm the current form edition before filing; the I-485 changed on September 18, 2026.",
+      "sources": [
+        {
+          "label": "USCIS: transition to electronic fee payments",
+          "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/3f03b91"
+        },
+        {
+          "label": "National Law Review: revised Form I-485 takes effect Sept. 18",
+          "url": "https://natlawreview.com/article/revised-form-i-485-takes-effect-sept-18"
+        }
+      ]
+    },
+    {
+      "slides": [
+        45
+      ],
+      "kind": "Slide error",
+      "title": "These are temporary visas",
+      "text": "The heading says 'Types of Permanent Visas', but L-1, P and R-1 are temporary (nonimmigrant) classifications.",
+      "sources": [
+        {
+          "label": "USCIS: H-1B specialty occupations",
+          "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations"
+        }
+      ]
+    },
+    {
+      "slides": [
+        59,
+        60
+      ],
+      "kind": "Clarification",
+      "title": "Verify these products",
+      "text": "We could not confirm that CaseGuard or Cura is an immigration case management system. CaseGuard is best known as redaction software, and the screenshot on slide 60 shows Ultimaker Cura, a 3D-printing program. Confirm with the vendor before recommending either. The immigration-specific tools on these slides include Docketwise and LawLogix.",
+      "sources": []
     }
   ]
 }

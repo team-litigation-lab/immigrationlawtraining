@@ -139,81 +139,359 @@
     }
   ],
   "glossary": [
-    { "term": "Unauthorized Practice of Law (UPL)", "definition": "Providing legal services or advice without the appropriate legal credentials or licensing, such as giving legal advice, preparing legal documents, representing clients, or guiding clients on legal rights and obligations." },
-    { "term": "Attorney-Client Privilege", "definition": "A legal principle that protects communications between attorneys and their clients from disclosure, so clients can share sensitive information without fear of it being used against them." },
-    { "term": "ABA Model Rules of Professional Conduct", "definition": "Rules from the American Bar Association that, among other things, require legal professionals to keep client information confidential; breaches can lead to disciplinary action." },
-    { "term": "File Audit", "definition": "A structured review of client files that verifies required documents against a checklist, assesses accuracy, checks compliance, reports findings, and drives corrective action and follow-up." },
-    { "term": "Document Gaps", "definition": "Missing documents or incomplete information identified in an audit that could hinder case processing." },
-    { "term": "Document Audit Results", "definition": "A report summarizing audit findings, including issues identified, corrective actions needed, and recommendations for improving file management." },
-    { "term": "Milestones", "definition": "Smaller, manageable parts of a larger project, each with a specific deadline, used to track progress." },
-    { "term": "Time Blocking", "definition": "Allocating specific blocks of time in the day to particular tasks or categories of work to improve focus and efficiency." },
-    { "term": "Pomodoro Technique", "definition": "Working in focused bursts (typically 25 minutes) followed by short breaks to enhance concentration and reduce burnout." },
-    { "term": "Access Control", "definition": "Limiting access to confidential information to authorized personnel only, with clear policies on who can view and handle client data." },
-    { "term": "Informed Consent", "definition": "Clients being informed about legal processes, potential risks and options; also, client permission obtained before their information is shared with third parties." },
-    { "term": "Conflict of Interest", "definition": "A relationship or interest that could impair an attorney's ability to represent a client effectively; it must be identified, managed and disclosed." },
-    { "term": "Disciplinary Actions", "definition": "Consequences imposed by bar associations for violating legal or ethical standards, including reprimands, suspension or disbarment." },
-    { "term": "Communication Protocols (Escalation)", "definition": "Understanding when a VA must escalate issues or questions to an attorney so the VA does not overstep their boundaries." }
+    {
+      "term": "Unauthorized Practice of Law (UPL)",
+      "definition": "Providing legal services or advice without the appropriate legal credentials or licensing, such as giving legal advice, preparing legal documents, representing clients, or guiding clients on legal rights and obligations."
+    },
+    {
+      "term": "Attorney-Client Privilege",
+      "definition": "A legal principle that protects communications between attorneys and their clients from disclosure, so clients can share sensitive information without fear of it being used against them."
+    },
+    {
+      "term": "ABA Model Rules of Professional Conduct",
+      "definition": "Rules from the American Bar Association that, among other things, require legal professionals to keep client information confidential; breaches can lead to disciplinary action."
+    },
+    {
+      "term": "File Audit",
+      "definition": "A structured review of client files that verifies required documents against a checklist, assesses accuracy, checks compliance, reports findings, and drives corrective action and follow-up."
+    },
+    {
+      "term": "Document Gaps",
+      "definition": "Missing documents or incomplete information identified in an audit that could hinder case processing."
+    },
+    {
+      "term": "Document Audit Results",
+      "definition": "A report summarizing audit findings, including issues identified, corrective actions needed, and recommendations for improving file management."
+    },
+    {
+      "term": "Milestones",
+      "definition": "Smaller, manageable parts of a larger project, each with a specific deadline, used to track progress."
+    },
+    {
+      "term": "Time Blocking",
+      "definition": "Allocating specific blocks of time in the day to particular tasks or categories of work to improve focus and efficiency."
+    },
+    {
+      "term": "Pomodoro Technique",
+      "definition": "Working in focused bursts (typically 25 minutes) followed by short breaks to enhance concentration and reduce burnout."
+    },
+    {
+      "term": "Access Control",
+      "definition": "Limiting access to confidential information to authorized personnel only, with clear policies on who can view and handle client data."
+    },
+    {
+      "term": "Informed Consent",
+      "definition": "Clients being informed about legal processes, potential risks and options; also, client permission obtained before their information is shared with third parties."
+    },
+    {
+      "term": "Conflict of Interest",
+      "definition": "A relationship or interest that could impair an attorney's ability to represent a client effectively; it must be identified, managed and disclosed."
+    },
+    {
+      "term": "Disciplinary Actions",
+      "definition": "Consequences imposed by bar associations for violating legal or ethical standards, including reprimands, suspension or disbarment."
+    },
+    {
+      "term": "Communication Protocols (Escalation)",
+      "definition": "Understanding when a VA must escalate issues or questions to an attorney so the VA does not overstep their boundaries."
+    }
   ],
   "slides": [
-    { "n": 1, "title": "Immigration Law - Training Day 5", "text": "Title slide: Immigration Law, Training Day 5, with the Legal Support Help logo over an image of a US flag and wooden letters spelling VISA." },
-    { "n": 2, "title": "Objective", "text": "Objective: Cultivate expertise in handling intricate immigration cases while ensuring streamlined workflows. Image of a passport, visa approval and US flag." },
-    { "n": 3, "title": "Training Agenda", "text": "Agenda: Complexities of the Role; Task Management; File Audits; Confidentiality; Legal Ethics; Understanding unauthorized practice of law; Distinction Between Tasks for VAs and Attorneys." },
-    { "n": 4, "title": "Overview", "text": "Legal assistants play a vital role in enhancing law firm productivity, allowing attorneys to focus on legal services while operational tasks are handled effectively. The complexities of the role demand a blend of legal knowledge, strong organizational skills, effective communication and ethical awareness, making it a challenging yet rewarding position. Reference: Article - Immigration System." },
-    { "n": 5, "title": "Task Management in Legal Context", "text": "Effective task management in the legal field enhances individual productivity and contributes to the firm's overall success. With structured strategies and appropriate tools, legal professionals can meet client needs promptly while maintaining high standards of quality and service." },
-    { "n": 6, "title": "Complexities of VA Role: Legal Knowledge and Expertise", "text": "Legal assistants must have a solid understanding of legal terminology, procedures and documentation specific to various areas of law, including immigration. This requires ongoing education and training to stay updated on changes in laws and regulations." },
-    { "n": 7, "title": "Complexities of VA Role: Case Management Challenges", "text": "Managing multiple cases simultaneously can be overwhelming. Legal assistants must prioritize tasks, track deadlines and ensure all necessary documentation is organized and accessible, which requires strong organizational skills and attention to detail." },
-    { "n": 8, "title": "Complexities of VA Role: Client Relations", "text": "Serving as the primary point of contact for clients can be challenging, especially with sensitive issues. Legal assistants must navigate client concerns with empathy while providing clear and accurate information, balancing professionalism with compassion." },
-    { "n": 9, "title": "Complexities of VA Role: Research Demands", "text": "Thorough legal research is time-consuming and complex. Legal assistants must be proficient with legal research tools and databases and must critically analyze and synthesize information to support attorneys effectively." },
-    { "n": 10, "title": "Complexities of VA Role: Document Preparation and Review", "text": "Preparing legal documents requires precision and a comprehensive understanding of legal standards. Legal assistants must diligently proofread and review documents for accuracy, which is especially complex in cases with intricate legal issues or multiple jurisdictions." },
-    { "n": 11, "title": "Complexities of VA Role: Ethical and Legal Boundaries", "text": "Legal assistants must navigate the fine line between providing support and engaging in the unauthorized practice of law. They must be well-versed in legal ethics and aware of their limitations, ensuring compliance with professional standards." },
-    { "n": 12, "title": "Complexities of VA Role: Technological Proficiency", "text": "With increasing reliance on technology, legal assistants must be adept at case management software, e-filing systems and other legal technology tools. Keeping up with technological advancements is a continuous challenge." },
-    { "n": 13, "title": "Complexities of VA Role: Confidentiality and Data Security", "text": "Handling sensitive client information requires strict adherence to confidentiality protocols. Legal assistants must ensure client data is stored securely and shared only with authorized personnel, requiring a strong understanding of data protection practices." },
-    { "n": 14, "title": "Complexities of VA Role: Cultural Competence", "text": "In immigration law, legal assistants often work with clients from diverse backgrounds. Understanding cultural nuances and communication styles is crucial for effective client interaction and building trust." },
-    { "n": 15, "title": "Complexities of VA Role: Adaptability", "text": "The legal environment can be dynamic, with unexpected changes in regulations, court rulings or client needs. Legal assistants must be flexible and adaptable, ready to pivot as situations evolve." },
-    { "n": 16, "title": "Task Management: Setting Deadlines", "text": "Realistic Timelines: establish clear deadlines for each task based on its complexity and urgency; this helps manage client expectations and ensures timely case progression. Milestones: break larger projects into smaller, manageable milestones with specific deadlines to track progress more effectively." },
-    { "n": 17, "title": "Task Management: Tracking Progress", "text": "Task Management Tools: use software like Trello, Asana or Clio to create visual representations of tasks and their statuses, allowing easy updates and keeping teams aligned. Checklists: implementing checklists for specific tasks ensures nothing is overlooked and provides a sense of accomplishment as items are completed." },
-    { "n": 18, "title": "Task Management: Time Management Techniques", "text": "Time Blocking: allocate specific blocks of time in the day for particular tasks or categories of work to improve focus and efficiency. Pomodoro Technique: work in focused bursts (typically 25 minutes) followed by short breaks, enhancing concentration and reducing burnout." },
-    { "n": 19, "title": "Task Management: Collaboration Tools", "text": "Communication Platforms: use tools like Slack or Microsoft Teams for real-time communication among team members, enabling quick updates and discussions about ongoing tasks. Shared Calendars: track deadlines, appointments and team meetings so everyone is aware of important dates." },
-    { "n": 20, "title": "Task Management: Delegation", "text": "Effective Delegation: assign tasks based on team members' strengths and capacities; clear delegation distributes workloads evenly and empowers ownership. Flexibility: be prepared to adjust task management strategies as needed, especially in response to changes in client needs, deadlines or legal requirements." },
-    { "n": 21, "title": "File Audits: Conducting the Audit", "text": "Document Verification: check each file against the audit checklist for application forms (e.g., I-130, I-485), supporting documentation (e.g., birth certificates, financial records) and correspondence with immigration authorities. Accuracy Assessment: information consistent across documents, dates correct and deadlines adhered to, signatures and required endorsements present. Compliance Check: documents comply with current immigration laws and firm policies, noting regulatory changes." },
-    { "n": 22, "title": "File Audits: Identifying Issues and Reporting Findings", "text": "Document Gaps: note missing documents or incomplete information that could hinder case processing. Errors and Discrepancies: highlight inaccuracies or inconsistencies such as typographical errors or incorrect information. Document Audit Results: prepare a report summarizing findings, issues, corrective actions and recommendations. Communicate with Team: share findings with attorneys and support staff to discuss follow-up actions." },
-    { "n": 23, "title": "File Audits: Corrective Actions and Follow-Up", "text": "Address Gaps: implement corrective actions such as obtaining missing documents or correcting inaccuracies. Develop Action Plans: address systemic issues, such as improving document collection processes or enhancing compliance training. Reassessment: schedule follow-up audits to confirm corrective actions worked. Continuous Improvement: regularly update the audit process based on feedback and changes in immigration law." },
-    { "n": 24, "title": "File Audits: Documentation, Record-Keeping and Summary", "text": "Maintain Records: keep detailed records of all audits conducted, findings and actions taken; this supports compliance and serves as a reference for future audits. Summary: the file auditing process is essential for ensuring the accuracy and completeness of client files, facilitating effective case management, and maintaining compliance with legal standards." },
-    { "n": 25, "title": "Confidentiality", "text": "Confidentiality is a cornerstone of effective legal practice in immigration law. Through best practices and adherence to legal and ethical standards, firms protect sensitive client information, build trust and meet professional obligations. Confidentiality safeguards clients and enhances the firm's integrity and reputation." },
-    { "n": 26, "title": "Confidentiality: Importance", "text": "Client Trust: confidentiality fosters trust; clients must feel secure sharing personal and sensitive information. Legal Obligations: attorneys and legal assistants are bound by ethical obligations to protect confidentiality, as outlined by bar associations and legal standards. Preventing Harm: breaches can expose clients to legal risks, discrimination or jeopardized immigration status." },
-    { "n": 27, "title": "Confidentiality: Key Considerations", "text": "Types of Sensitive Information: personal identification details (e.g., Social Security numbers, immigration status), financial information and personal histories. Data Storage and Access: physical files and electronic records must be secured against unauthorized access. Communication Channels: email, phone calls and in-person meetings each have their own security considerations." },
-    { "n": 28, "title": "Confidentiality: Best Practices", "text": "Access Control: limit access to confidential information to authorized personnel only, with clear policies on who can view and handle client data. Client Communication and Consent: use secure methods such as encrypted email or secure client portals; obtain informed consent before sharing client information with third parties, including other professionals or agencies involved in their cases." },
-    { "n": 29, "title": "Confidentiality: Legal and Ethical Standards", "text": "Confidentiality Rules: familiarize staff with relevant confidentiality rules and regulations, such as those of the American Bar Association (ABA) and state bar associations. Client Privilege: understand the scope of attorney-client privilege and how it protects attorney-client communications from disclosure." },
-    { "n": 30, "title": "Confidentiality: Best Practices (continued)", "text": "Repeats the best practices: Access Control limits confidential information to authorized personnel with clear policies; Client Communication and Consent calls for secure methods such as encrypted email or secure portals, and informed consent before sharing information with third parties such as other professionals or agencies." },
-    { "n": 31, "title": "Legal and Ethical Standard: Attorney-Client Privilege", "text": "Legal Standards - Attorney-Client Privilege: this legal principle protects communications between attorneys and their clients from disclosure. It encourages open and honest communication, allowing clients to share sensitive information without fear of it being used against them." },
-    { "n": 32, "title": "Legal and Ethical Standard: Confidentiality Rules", "text": "Legal Standards - Confidentiality Rules: legal professionals are required to keep client information confidential, as mandated by the American Bar Association (ABA) Model Rules of Professional Conduct. Breaches of confidentiality can lead to disciplinary action." },
-    { "n": 33, "title": "Legal and Ethical Standard: Competence", "text": "Ethical Standards - Competence: attorneys are ethically obligated to provide competent representation, including staying informed about changes in immigration law and best practices, so clients receive accurate advice and effective representation." },
-    { "n": 34, "title": "Legal and Ethical Standard: Diligence", "text": "Ethical Standards - Diligence: legal professionals must act with diligence and promptness in representing clients, including timely filing of documents, responding to inquiries and keeping clients informed about their cases." },
-    { "n": 35, "title": "Legal and Ethical Standard: Integrity and Honesty", "text": "Ethical Standards - Integrity and Honesty: attorneys must be honest in all communications, both with clients and in dealings with immigration authorities. Misrepresentation or deceit can have serious legal consequences." },
-    { "n": 36, "title": "Legal and Ethical Standard: Avoiding Conflicts of Interest", "text": "Ethical Standards - Avoiding Conflicts of Interest: attorneys must identify and manage potential conflicts of interest that could impair their ability to represent clients effectively, including disclosing any relationships or interests that may affect their impartiality." },
-    { "n": 37, "title": "Legal and Ethical Standard: Respect for Diversity", "text": "Ethical Standards - Respect for Diversity: legal professionals should be sensitive to cultural differences and treat all clients with respect and dignity, recognizing the diverse backgrounds and experiences of individuals seeking immigration assistance." },
-    { "n": 38, "title": "Legal and Ethical Standard: Informed Consent", "text": "Professional Conduct - Informed Consent: clients should be informed about the legal processes, potential risks and options available to them. Obtaining informed consent is essential for transparency and ethical representation." },
-    { "n": 39, "title": "Legal and Ethical Standard: Communication", "text": "Professional Conduct - Communication: regular and clear communication with clients is crucial. Attorneys should provide updates on case progress and promptly respond to client inquiries, fostering a collaborative relationship." },
-    { "n": 40, "title": "Legal and Ethical Standard: Reporting Misconduct", "text": "Professional Conduct - Reporting Misconduct: legal professionals have an ethical duty to report misconduct by colleagues that could harm clients or the legal profession, ensuring accountability and maintaining the integrity of the field." },
-    { "n": 41, "title": "Legal and Ethical Standard: Disciplinary Actions", "text": "Professional Conduct - Disciplinary Actions, Consequences of Violations: violating legal or ethical standards can lead to disciplinary actions by bar associations, including reprimands, suspension or disbarment. Violations can also result in legal liability or damage to the firm's reputation." },
-    { "n": 42, "title": "Unauthorized Practice of Law: Definition", "text": "The unauthorized practice of law (UPL) refers to individuals or entities providing legal services or advice without the appropriate legal credentials or licensing. The concept ensures legal representation is conducted by qualified professionals, protecting clients and the integrity of the legal system." },
-    { "n": 43, "title": "Unauthorized Practice of Law: Why It Matters", "text": "Understanding UPL is crucial for all legal professionals, particularly in specialized areas such as immigration law. By delineating the boundaries of legal practice, communicating effectively and adhering to legal standards, attorneys and support staff safeguard clients and uphold the legal system. Education and vigilance are fundamental to preventing UPL." },
-    { "n": 44, "title": "Unauthorized Practice of Law: What It Involves", "text": "UPL typically involves providing legal advice, preparing legal documents, representing clients in legal matters, or offering guidance on legal rights and obligations. Only individuals licensed to practice law in a specific jurisdiction (usually through passing a bar exam and meeting other criteria) are authorized to perform these tasks." },
-    { "n": 45, "title": "Unauthorized Practice of Law: Examples", "text": "Non-Lawyers Offering Legal Advice: unlicensed individuals may mistakenly give legal advice, causing potential harm. Document Preparation Services: some companies or individuals prepare legal documents for a fee without authorization, resulting in incomplete or incorrect filings. Misrepresentation: individuals may falsely present themselves as attorneys through misleading advertising or titles implying licensure." },
-    { "n": 46, "title": "Unauthorized Practice of Law: Implications", "text": "Client Risks: poor legal representation can lead to adverse outcomes, especially in complex areas like immigration law. Legal Consequences: practicing law without a license can result in criminal charges, civil penalties and bar disciplinary actions. Impact on the Legal Profession: UPL undermines the credibility of licensed attorneys and erodes public trust in the legal system." },
-    { "n": 47, "title": "Unauthorized Practice of Law: How to Avoid UPL", "text": "Understand Your Role: legal assistants, paralegals and other support staff can assist attorneys but must not provide legal advice or represent clients. Clear Communication: always clarify the roles and qualifications of those involved so clients understand who provides legal representation. Training and Policies: firms should set clear policies and train staff on role limits to prevent UPL." },
-    { "n": 48, "title": "Task Distinction: Legal Advice vs Administrative Support", "text": "Tasks for Attorneys - Legal Advice: attorneys are qualified to provide legal advice, interpret laws, and guide clients on their rights and options. Tasks for VAs - Administrative Support: VAs handle administrative tasks such as scheduling appointments, managing calendars and organizing files." },
-    { "n": 49, "title": "Task Distinction: Representation vs Document Management", "text": "Tasks for Attorneys - Representation: only licensed attorneys can represent clients in legal proceedings, including court appearances, negotiations and administrative hearings. Tasks for VAs - Document Management: VAs can assist in preparing and organizing documents for attorney review, ensuring all necessary paperwork is in order." },
-    { "n": 50, "title": "Task Distinction: Document Preparation vs Client Communication", "text": "Tasks for Attorneys - Document Preparation: attorneys may delegate some document preparation but are ultimately responsible for ensuring legal documents comply with applicable laws and regulations. Tasks for VAs - Client Communication: VAs may communicate with clients for administrative purposes, such as confirming appointments or gathering information, but must refrain from providing legal advice." },
-    { "n": 51, "title": "Task Distinction: Client Consultation vs Research Assistance", "text": "Tasks for Attorneys - Client Consultation: attorneys conduct initial consultations to assess clients' legal needs and develop case strategies. Tasks for VAs - Research Assistance: VAs can perform preliminary research or gather information, such as looking up deadlines, but must not interpret legal information or advise clients on findings." },
-    { "n": 52, "title": "Task Distinction: Case Strategy vs Billing and Invoicing", "text": "Tasks for Attorneys - Case Strategy Development: attorneys create and implement legal strategies based on the specific circumstances of each case. Tasks for VAs - Billing and Invoicing: VAs can manage billing processes, track hours worked and prepare invoices for clients." },
-    { "n": 53, "title": "Task Distinction: Signing Legal Documents vs Data Entry", "text": "Tasks for Attorneys - Signing Legal Documents: only attorneys can sign certain legal documents, such as court filings or contracts, which require an attorney's signature for validity. Tasks for VAs - Data Entry: VAs can handle data entry in case management systems, ensuring client information is accurately recorded." },
-    { "n": 54, "title": "Collaborative Work: Supportive Role", "text": "Supportive Role: VAs play a crucial supportive role by freeing up attorneys to focus on legal work. They handle routine tasks, allowing attorneys to dedicate more time to complex legal matters." },
-    { "n": 55, "title": "Collaborative Work: Communication Protocols", "text": "Communication Protocols: it is essential for VAs to understand when to escalate issues or questions to attorneys, ensuring they do not overstep their boundaries." },
-    { "n": 56, "title": "Conclusion", "text": "Legal assistants can improve client relationships and communication by mastering effective strategies. Task management helps prioritize workloads and maintain organization in a busy legal setting. Understanding confidentiality and ethical standards in immigration law ensures compliance and client protection. Recognizing the differences between VA and attorney tasks streamlines workflow and enhances collaboration." },
-    { "n": 57, "title": "Questions?", "text": "Questions? slide with the Legal Support Help logo and a photo of three people wrapped in a US flag." },
-    { "n": 58, "title": "Thank You!!", "text": "Thank You!! closing slide with the Legal Support Help logo and a photo of a smiling woman holding a US flag." },
-    { "n": 59, "title": "Legal Support Help", "text": "Closing slide showing the Legal Support Help logo." }
+    {
+      "n": 1,
+      "title": "Immigration Law - Training Day 5",
+      "text": "Title slide: Immigration Law, Training Day 5, with the Legal Support Help logo over an image of a US flag and wooden letters spelling VISA."
+    },
+    {
+      "n": 2,
+      "title": "Objective",
+      "text": "Objective: Cultivate expertise in handling intricate immigration cases while ensuring streamlined workflows. Image of a passport, visa approval and US flag."
+    },
+    {
+      "n": 3,
+      "title": "Training Agenda",
+      "text": "Agenda: Complexities of the Role; Task Management; File Audits; Confidentiality; Legal Ethics; Understanding unauthorized practice of law; Distinction Between Tasks for VAs and Attorneys."
+    },
+    {
+      "n": 4,
+      "title": "Overview",
+      "text": "Legal assistants play a vital role in enhancing law firm productivity, allowing attorneys to focus on legal services while operational tasks are handled effectively. The complexities of the role demand a blend of legal knowledge, strong organizational skills, effective communication and ethical awareness, making it a challenging yet rewarding position. Reference: Article - Immigration System."
+    },
+    {
+      "n": 5,
+      "title": "Task Management in Legal Context",
+      "text": "Effective task management in the legal field enhances individual productivity and contributes to the firm's overall success. With structured strategies and appropriate tools, legal professionals can meet client needs promptly while maintaining high standards of quality and service."
+    },
+    {
+      "n": 6,
+      "title": "Complexities of VA Role: Legal Knowledge and Expertise",
+      "text": "Legal assistants must have a solid understanding of legal terminology, procedures and documentation specific to various areas of law, including immigration. This requires ongoing education and training to stay updated on changes in laws and regulations."
+    },
+    {
+      "n": 7,
+      "title": "Complexities of VA Role: Case Management Challenges",
+      "text": "Managing multiple cases simultaneously can be overwhelming. Legal assistants must prioritize tasks, track deadlines and ensure all necessary documentation is organized and accessible, which requires strong organizational skills and attention to detail."
+    },
+    {
+      "n": 8,
+      "title": "Complexities of VA Role: Client Relations",
+      "text": "Serving as the primary point of contact for clients can be challenging, especially with sensitive issues. Legal assistants must navigate client concerns with empathy while providing clear and accurate information, balancing professionalism with compassion."
+    },
+    {
+      "n": 9,
+      "title": "Complexities of VA Role: Research Demands",
+      "text": "Thorough legal research is time-consuming and complex. Legal assistants must be proficient with legal research tools and databases and must critically analyze and synthesize information to support attorneys effectively."
+    },
+    {
+      "n": 10,
+      "title": "Complexities of VA Role: Document Preparation and Review",
+      "text": "Preparing legal documents requires precision and a comprehensive understanding of legal standards. Legal assistants must diligently proofread and review documents for accuracy, which is especially complex in cases with intricate legal issues or multiple jurisdictions."
+    },
+    {
+      "n": 11,
+      "title": "Complexities of VA Role: Ethical and Legal Boundaries",
+      "text": "Legal assistants must navigate the fine line between providing support and engaging in the unauthorized practice of law. They must be well-versed in legal ethics and aware of their limitations, ensuring compliance with professional standards."
+    },
+    {
+      "n": 12,
+      "title": "Complexities of VA Role: Technological Proficiency",
+      "text": "With increasing reliance on technology, legal assistants must be adept at case management software, e-filing systems and other legal technology tools. Keeping up with technological advancements is a continuous challenge."
+    },
+    {
+      "n": 13,
+      "title": "Complexities of VA Role: Confidentiality and Data Security",
+      "text": "Handling sensitive client information requires strict adherence to confidentiality protocols. Legal assistants must ensure client data is stored securely and shared only with authorized personnel, requiring a strong understanding of data protection practices."
+    },
+    {
+      "n": 14,
+      "title": "Complexities of VA Role: Cultural Competence",
+      "text": "In immigration law, legal assistants often work with clients from diverse backgrounds. Understanding cultural nuances and communication styles is crucial for effective client interaction and building trust."
+    },
+    {
+      "n": 15,
+      "title": "Complexities of VA Role: Adaptability",
+      "text": "The legal environment can be dynamic, with unexpected changes in regulations, court rulings or client needs. Legal assistants must be flexible and adaptable, ready to pivot as situations evolve."
+    },
+    {
+      "n": 16,
+      "title": "Task Management: Setting Deadlines",
+      "text": "Realistic Timelines: establish clear deadlines for each task based on its complexity and urgency; this helps manage client expectations and ensures timely case progression. Milestones: break larger projects into smaller, manageable milestones with specific deadlines to track progress more effectively."
+    },
+    {
+      "n": 17,
+      "title": "Task Management: Tracking Progress",
+      "text": "Task Management Tools: use software like Trello, Asana or Clio to create visual representations of tasks and their statuses, allowing easy updates and keeping teams aligned. Checklists: implementing checklists for specific tasks ensures nothing is overlooked and provides a sense of accomplishment as items are completed."
+    },
+    {
+      "n": 18,
+      "title": "Task Management: Time Management Techniques",
+      "text": "Time Blocking: allocate specific blocks of time in the day for particular tasks or categories of work to improve focus and efficiency. Pomodoro Technique: work in focused bursts (typically 25 minutes) followed by short breaks, enhancing concentration and reducing burnout."
+    },
+    {
+      "n": 19,
+      "title": "Task Management: Collaboration Tools",
+      "text": "Communication Platforms: use tools like Slack or Microsoft Teams for real-time communication among team members, enabling quick updates and discussions about ongoing tasks. Shared Calendars: track deadlines, appointments and team meetings so everyone is aware of important dates."
+    },
+    {
+      "n": 20,
+      "title": "Task Management: Delegation",
+      "text": "Effective Delegation: assign tasks based on team members' strengths and capacities; clear delegation distributes workloads evenly and empowers ownership. Flexibility: be prepared to adjust task management strategies as needed, especially in response to changes in client needs, deadlines or legal requirements."
+    },
+    {
+      "n": 21,
+      "title": "File Audits: Conducting the Audit",
+      "text": "Document Verification: check each file against the audit checklist for application forms (e.g., I-130, I-485), supporting documentation (e.g., birth certificates, financial records) and correspondence with immigration authorities. Accuracy Assessment: information consistent across documents, dates correct and deadlines adhered to, signatures and required endorsements present. Compliance Check: documents comply with current immigration laws and firm policies, noting regulatory changes."
+    },
+    {
+      "n": 22,
+      "title": "File Audits: Identifying Issues and Reporting Findings",
+      "text": "Document Gaps: note missing documents or incomplete information that could hinder case processing. Errors and Discrepancies: highlight inaccuracies or inconsistencies such as typographical errors or incorrect information. Document Audit Results: prepare a report summarizing findings, issues, corrective actions and recommendations. Communicate with Team: share findings with attorneys and support staff to discuss follow-up actions."
+    },
+    {
+      "n": 23,
+      "title": "File Audits: Corrective Actions and Follow-Up",
+      "text": "Address Gaps: implement corrective actions such as obtaining missing documents or correcting inaccuracies. Develop Action Plans: address systemic issues, such as improving document collection processes or enhancing compliance training. Reassessment: schedule follow-up audits to confirm corrective actions worked. Continuous Improvement: regularly update the audit process based on feedback and changes in immigration law."
+    },
+    {
+      "n": 24,
+      "title": "File Audits: Documentation, Record-Keeping and Summary",
+      "text": "Maintain Records: keep detailed records of all audits conducted, findings and actions taken; this supports compliance and serves as a reference for future audits. Summary: the file auditing process is essential for ensuring the accuracy and completeness of client files, facilitating effective case management, and maintaining compliance with legal standards."
+    },
+    {
+      "n": 25,
+      "title": "Confidentiality",
+      "text": "Confidentiality is a cornerstone of effective legal practice in immigration law. Through best practices and adherence to legal and ethical standards, firms protect sensitive client information, build trust and meet professional obligations. Confidentiality safeguards clients and enhances the firm's integrity and reputation."
+    },
+    {
+      "n": 26,
+      "title": "Confidentiality: Importance",
+      "text": "Client Trust: confidentiality fosters trust; clients must feel secure sharing personal and sensitive information. Legal Obligations: attorneys and legal assistants are bound by ethical obligations to protect confidentiality, as outlined by bar associations and legal standards. Preventing Harm: breaches can expose clients to legal risks, discrimination or jeopardized immigration status."
+    },
+    {
+      "n": 27,
+      "title": "Confidentiality: Key Considerations",
+      "text": "Types of Sensitive Information: personal identification details (e.g., Social Security numbers, immigration status), financial information and personal histories. Data Storage and Access: physical files and electronic records must be secured against unauthorized access. Communication Channels: email, phone calls and in-person meetings each have their own security considerations."
+    },
+    {
+      "n": 28,
+      "title": "Confidentiality: Best Practices",
+      "text": "Access Control: limit access to confidential information to authorized personnel only, with clear policies on who can view and handle client data. Client Communication and Consent: use secure methods such as encrypted email or secure client portals; obtain informed consent before sharing client information with third parties, including other professionals or agencies involved in their cases."
+    },
+    {
+      "n": 29,
+      "title": "Confidentiality: Legal and Ethical Standards",
+      "text": "Confidentiality Rules: familiarize staff with relevant confidentiality rules and regulations, such as those of the American Bar Association (ABA) and state bar associations. Client Privilege: understand the scope of attorney-client privilege and how it protects attorney-client communications from disclosure."
+    },
+    {
+      "n": 30,
+      "title": "Confidentiality: Best Practices (continued)",
+      "text": "Repeats the best practices: Access Control limits confidential information to authorized personnel with clear policies; Client Communication and Consent calls for secure methods such as encrypted email or secure portals, and informed consent before sharing information with third parties such as other professionals or agencies."
+    },
+    {
+      "n": 31,
+      "title": "Legal and Ethical Standard: Attorney-Client Privilege",
+      "text": "Legal Standards - Attorney-Client Privilege: this legal principle protects communications between attorneys and their clients from disclosure. It encourages open and honest communication, allowing clients to share sensitive information without fear of it being used against them."
+    },
+    {
+      "n": 32,
+      "title": "Legal and Ethical Standard: Confidentiality Rules",
+      "text": "Legal Standards - Confidentiality Rules: legal professionals are required to keep client information confidential, as mandated by the American Bar Association (ABA) Model Rules of Professional Conduct. Breaches of confidentiality can lead to disciplinary action."
+    },
+    {
+      "n": 33,
+      "title": "Legal and Ethical Standard: Competence",
+      "text": "Ethical Standards - Competence: attorneys are ethically obligated to provide competent representation, including staying informed about changes in immigration law and best practices, so clients receive accurate advice and effective representation."
+    },
+    {
+      "n": 34,
+      "title": "Legal and Ethical Standard: Diligence",
+      "text": "Ethical Standards - Diligence: legal professionals must act with diligence and promptness in representing clients, including timely filing of documents, responding to inquiries and keeping clients informed about their cases."
+    },
+    {
+      "n": 35,
+      "title": "Legal and Ethical Standard: Integrity and Honesty",
+      "text": "Ethical Standards - Integrity and Honesty: attorneys must be honest in all communications, both with clients and in dealings with immigration authorities. Misrepresentation or deceit can have serious legal consequences."
+    },
+    {
+      "n": 36,
+      "title": "Legal and Ethical Standard: Avoiding Conflicts of Interest",
+      "text": "Ethical Standards - Avoiding Conflicts of Interest: attorneys must identify and manage potential conflicts of interest that could impair their ability to represent clients effectively, including disclosing any relationships or interests that may affect their impartiality."
+    },
+    {
+      "n": 37,
+      "title": "Legal and Ethical Standard: Respect for Diversity",
+      "text": "Ethical Standards - Respect for Diversity: legal professionals should be sensitive to cultural differences and treat all clients with respect and dignity, recognizing the diverse backgrounds and experiences of individuals seeking immigration assistance."
+    },
+    {
+      "n": 38,
+      "title": "Legal and Ethical Standard: Informed Consent",
+      "text": "Professional Conduct - Informed Consent: clients should be informed about the legal processes, potential risks and options available to them. Obtaining informed consent is essential for transparency and ethical representation."
+    },
+    {
+      "n": 39,
+      "title": "Legal and Ethical Standard: Communication",
+      "text": "Professional Conduct - Communication: regular and clear communication with clients is crucial. Attorneys should provide updates on case progress and promptly respond to client inquiries, fostering a collaborative relationship."
+    },
+    {
+      "n": 40,
+      "title": "Legal and Ethical Standard: Reporting Misconduct",
+      "text": "Professional Conduct - Reporting Misconduct: legal professionals have an ethical duty to report misconduct by colleagues that could harm clients or the legal profession, ensuring accountability and maintaining the integrity of the field."
+    },
+    {
+      "n": 41,
+      "title": "Legal and Ethical Standard: Disciplinary Actions",
+      "text": "Professional Conduct - Disciplinary Actions, Consequences of Violations: violating legal or ethical standards can lead to disciplinary actions by bar associations, including reprimands, suspension or disbarment. Violations can also result in legal liability or damage to the firm's reputation."
+    },
+    {
+      "n": 42,
+      "title": "Unauthorized Practice of Law: Definition",
+      "text": "The unauthorized practice of law (UPL) refers to individuals or entities providing legal services or advice without the appropriate legal credentials or licensing. The concept ensures legal representation is conducted by qualified professionals, protecting clients and the integrity of the legal system."
+    },
+    {
+      "n": 43,
+      "title": "Unauthorized Practice of Law: Why It Matters",
+      "text": "Understanding UPL is crucial for all legal professionals, particularly in specialized areas such as immigration law. By delineating the boundaries of legal practice, communicating effectively and adhering to legal standards, attorneys and support staff safeguard clients and uphold the legal system. Education and vigilance are fundamental to preventing UPL."
+    },
+    {
+      "n": 44,
+      "title": "Unauthorized Practice of Law: What It Involves",
+      "text": "UPL typically involves providing legal advice, preparing legal documents, representing clients in legal matters, or offering guidance on legal rights and obligations. Only individuals licensed to practice law in a specific jurisdiction (usually through passing a bar exam and meeting other criteria) are authorized to perform these tasks."
+    },
+    {
+      "n": 45,
+      "title": "Unauthorized Practice of Law: Examples",
+      "text": "Non-Lawyers Offering Legal Advice: unlicensed individuals may mistakenly give legal advice, causing potential harm. Document Preparation Services: some companies or individuals prepare legal documents for a fee without authorization, resulting in incomplete or incorrect filings. Misrepresentation: individuals may falsely present themselves as attorneys through misleading advertising or titles implying licensure."
+    },
+    {
+      "n": 46,
+      "title": "Unauthorized Practice of Law: Implications",
+      "text": "Client Risks: poor legal representation can lead to adverse outcomes, especially in complex areas like immigration law. Legal Consequences: practicing law without a license can result in criminal charges, civil penalties and bar disciplinary actions. Impact on the Legal Profession: UPL undermines the credibility of licensed attorneys and erodes public trust in the legal system."
+    },
+    {
+      "n": 47,
+      "title": "Unauthorized Practice of Law: How to Avoid UPL",
+      "text": "Understand Your Role: legal assistants, paralegals and other support staff can assist attorneys but must not provide legal advice or represent clients. Clear Communication: always clarify the roles and qualifications of those involved so clients understand who provides legal representation. Training and Policies: firms should set clear policies and train staff on role limits to prevent UPL."
+    },
+    {
+      "n": 48,
+      "title": "Task Distinction: Legal Advice vs Administrative Support",
+      "text": "Tasks for Attorneys - Legal Advice: attorneys are qualified to provide legal advice, interpret laws, and guide clients on their rights and options. Tasks for VAs - Administrative Support: VAs handle administrative tasks such as scheduling appointments, managing calendars and organizing files."
+    },
+    {
+      "n": 49,
+      "title": "Task Distinction: Representation vs Document Management",
+      "text": "Tasks for Attorneys - Representation: only licensed attorneys can represent clients in legal proceedings, including court appearances, negotiations and administrative hearings. Tasks for VAs - Document Management: VAs can assist in preparing and organizing documents for attorney review, ensuring all necessary paperwork is in order."
+    },
+    {
+      "n": 50,
+      "title": "Task Distinction: Document Preparation vs Client Communication",
+      "text": "Tasks for Attorneys - Document Preparation: attorneys may delegate some document preparation but are ultimately responsible for ensuring legal documents comply with applicable laws and regulations. Tasks for VAs - Client Communication: VAs may communicate with clients for administrative purposes, such as confirming appointments or gathering information, but must refrain from providing legal advice."
+    },
+    {
+      "n": 51,
+      "title": "Task Distinction: Client Consultation vs Research Assistance",
+      "text": "Tasks for Attorneys - Client Consultation: attorneys conduct initial consultations to assess clients' legal needs and develop case strategies. Tasks for VAs - Research Assistance: VAs can perform preliminary research or gather information, such as looking up deadlines, but must not interpret legal information or advise clients on findings."
+    },
+    {
+      "n": 52,
+      "title": "Task Distinction: Case Strategy vs Billing and Invoicing",
+      "text": "Tasks for Attorneys - Case Strategy Development: attorneys create and implement legal strategies based on the specific circumstances of each case. Tasks for VAs - Billing and Invoicing: VAs can manage billing processes, track hours worked and prepare invoices for clients."
+    },
+    {
+      "n": 53,
+      "title": "Task Distinction: Signing Legal Documents vs Data Entry",
+      "text": "Tasks for Attorneys - Signing Legal Documents: only attorneys can sign certain legal documents, such as court filings or contracts, which require an attorney's signature for validity. Tasks for VAs - Data Entry: VAs can handle data entry in case management systems, ensuring client information is accurately recorded."
+    },
+    {
+      "n": 54,
+      "title": "Collaborative Work: Supportive Role",
+      "text": "Supportive Role: VAs play a crucial supportive role by freeing up attorneys to focus on legal work. They handle routine tasks, allowing attorneys to dedicate more time to complex legal matters."
+    },
+    {
+      "n": 55,
+      "title": "Collaborative Work: Communication Protocols",
+      "text": "Communication Protocols: it is essential for VAs to understand when to escalate issues or questions to attorneys, ensuring they do not overstep their boundaries."
+    },
+    {
+      "n": 56,
+      "title": "Conclusion",
+      "text": "Legal assistants can improve client relationships and communication by mastering effective strategies. Task management helps prioritize workloads and maintain organization in a busy legal setting. Understanding confidentiality and ethical standards in immigration law ensures compliance and client protection. Recognizing the differences between VA and attorney tasks streamlines workflow and enhances collaboration."
+    },
+    {
+      "n": 57,
+      "title": "Questions?",
+      "text": "Questions? slide with the Legal Support Help logo and a photo of three people wrapped in a US flag."
+    },
+    {
+      "n": 58,
+      "title": "Thank You!!",
+      "text": "Thank You!! closing slide with the Legal Support Help logo and a photo of a smiling woman holding a US flag."
+    },
+    {
+      "n": 59,
+      "title": "Legal Support Help",
+      "text": "Closing slide showing the Legal Support Help logo."
+    }
   ],
   "lab": {
     "title": "Practice Lab: Pre-Filing File Audit and Boundary Check",
@@ -258,7 +536,12 @@
           "File is stored in Clio with a physical copy in a locked cabinet",
           "Prior agency notice is present in the file"
         ],
-        "answer": [0, 1, 2, 3],
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
         "explanation": "The accuracy assessment checks that signatures are present and that information and dates are consistent. Missing documents are document gaps, and typos are errors and discrepancies. Secure storage and the correspondence that is present are not issues.",
         "slideRef": 22
       },
@@ -325,7 +608,12 @@
           "Prepare the monthly invoice for the Ruiz matter",
           "Represent Tomas at his upcoming interview"
         ],
-        "answer": [0, 1, 3, 4],
+        "answer": [
+          0,
+          1,
+          3,
+          4
+        ],
         "explanation": "VAs handle scheduling, data entry, preliminary research such as looking up deadlines, and billing. Legal advice, representation, and signing legal documents are attorney-only tasks.",
         "slideRef": 51
       },
@@ -488,6 +776,23 @@
       "answer": 3,
       "explanation": "Larger projects should be broken into smaller, manageable milestones with specific deadlines, tracked in tools such as Trello, Asana or Clio.",
       "slideRef": 16
+    }
+  ],
+  "updates": [
+    {
+      "slides": [
+        47,
+        49
+      ],
+      "kind": "Clarification",
+      "title": "Who may represent immigration clients",
+      "text": "Before USCIS and the immigration courts, only licensed attorneys and DOJ-accredited representatives of recognized organizations may represent clients. 'Notarios' and immigration consultants may not.",
+      "sources": [
+        {
+          "label": "DOJ EOIR: Recognition and Accreditation Program",
+          "url": "https://www.justice.gov/eoir/recognition-and-accreditation-program"
+        }
+      ]
     }
   ]
 }
