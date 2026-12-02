@@ -530,7 +530,7 @@
     {
       "n": 61,
       "title": "Immigration Procedures: Refugee and Asylum Procedures",
-      "text": "Application: file Form I-589 (Application for Asylum and for Withholding of Removal) within one year of arriving in the U.S. and pay the $100 asylum filing fee. Interview: attend an interview with an asylum officer, or appear before an immigration judge if your case is referred. Decision: if granted asylum, you may apply for a green card after one year."
+      "text": "Application: file Form I-589 (Application for Asylum and for Withholding of Removal) within one year of arriving in the U.S. and pay the $100 asylum filing fee. Interview: attend an interview with an asylum officer, or appear before a judge if referred; USCIS may now refer some cases without an interview. Decision: if granted asylum, you may apply for a green card after one year."
     },
     {
       "n": 62,
@@ -1082,6 +1082,20 @@
         {
           "label": "USCIS Policy Manual: continuous residence",
           "url": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3"
+        }
+      ]
+    },
+    {
+      "slides": [
+        61
+      ],
+      "kind": "Outdated",
+      "title": "Asylum referrals without an interview",
+      "text": "Since July 28, 2026, an interim final rule lets USCIS refer some affirmative asylum cases to immigration court without an interview, based on the record. Interviews are still offered before a grant or denial.",
+      "sources": [
+        {
+          "label": "AILA: USCIS interim final rule, Affirmative Asylum Referrals Without Interview (91 FR 47101, July 28, 2026)",
+          "url": "https://www.aila.org/library/uscis-91-fr-47101-7-28-26"
         }
       ]
     }

@@ -119,7 +119,7 @@
         "MyCase: user-friendly; secure document storage; built-in billing; client communication; calendar with reminders.",
         "Filevine: collaboration focus; document automation; customizable workflows and templates; client portal.",
         "INSZoom (Mitratech): built for immigration practices; case management, a USCIS form library with auto-fill, client questionnaires and portal, and deadline and compliance reporting.",
-        "eImmigration (Cerenade): immigration-specific case management, USCIS form preparation with auto-fill, a client portal, document management, and case status tracking.",
+        "eImmigration (Cerenade): immigration-specific case management, USCIS form preparation with auto-fill, a multilingual client portal, e-filing and AI-assisted intake, document management, and case status tracking.",
         "Docketwise: immigration-specific with form automation; client portal; e-filing; team collaboration."
       ]
     },
@@ -510,7 +510,7 @@
     {
       "n": 60,
       "title": "Case Management Systems - Common Platforms: eImmigration (Cerenade)",
-      "text": "eImmigration (Cerenade) features: immigration-specific case management; USCIS form preparation with auto-fill; client portal and online questionnaires; document management; case status and deadline tracking."
+      "text": "eImmigration (Cerenade) features: case, client and practice management; 300+ USCIS, DOL and DOS forms; e-filing directly with the agencies; multilingual client portal (13 languages); AI-assisted intake and data extraction; case status and Visa Bulletin tracking."
     },
     {
       "n": 61,
@@ -962,8 +962,13 @@
       ],
       "kind": "Slide error",
       "title": "Case management products replaced",
-      "text": "CaseGuard (mainly redaction software) and Cura (the slide showed Ultimaker Cura, a 3D-printing program) could not be verified as immigration case management systems. The slides now present INSZoom (Mitratech) and eImmigration (Cerenade), both immigration-specific platforms, without product screenshots.",
-      "sources": []
+      "text": "CaseGuard (mainly redaction software) and Cura (the slide showed Ultimaker Cura, a 3D-printing program) could not be verified as immigration case management systems. The slides now present INSZoom (Mitratech) and eImmigration (Cerenade), both immigration-specific platforms, without product screenshots. The eImmigration feature list reflects Cerenade's current (2026) product description.",
+      "sources": [
+        {
+          "label": "Cerenade: eImmigration immigration law software",
+          "url": "https://cerenade.com/eimmigration"
+        }
+      ]
     }
   ]
 }

@@ -309,6 +309,15 @@
      "bg": "#f8fafa",
      "style": "background:linear-gradient(172deg,#fbfdfd 0%,#f9fbfb 40%,#f2f4f5 75%,#eef0f2 100%);font-size:38px;font-weight:600;letter-spacing:.025em;line-height:1.17;text-align:center",
      "html": "<div>File Form I-589 (Application for Asylum and for Withholding of Removal) within one year of arriving in the U.S. and pay the $100 asylum filing fee.</div>"
+    },
+    {
+     "x": 745,
+     "y": 295,
+     "w": 420,
+     "h": 370,
+     "bg": "#f8fafa",
+     "style": "background:linear-gradient(172deg,#fbfdfd 0%,#f9fbfb 40%,#f2f4f5 75%,#eef0f2 100%);font-size:36px;font-weight:600;letter-spacing:.02em;line-height:1.15;text-align:center",
+     "html": "<div>Attend an interview with an asylum officer, or appear before a judge if referred. USCIS may now refer some cases without an interview.</div>"
     }
    ]
   },

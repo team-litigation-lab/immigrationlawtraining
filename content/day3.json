@@ -500,7 +500,7 @@
     {
       "n": 47,
       "title": "Asylum - Interview or Hearing",
-      "text": "Applicants typically undergo an interview with an asylum officer or, if referred to immigration court, a hearing before an immigration judge."
+      "text": "Applicants typically undergo an interview with an asylum officer or, if referred to immigration court, a hearing before an immigration judge. Since July 28, 2026, USCIS may refer some affirmative cases to court without an interview, based on the record."
     },
     {
       "n": 48,
@@ -555,12 +555,12 @@
     {
       "n": 58,
       "title": "Asylum - Interview or Hearing",
-      "text": "Applicants typically undergo an interview with an asylum officer or, if referred to immigration court, a hearing before an immigration judge."
+      "text": "Applicants typically undergo an interview with an asylum officer or, if referred to immigration court, a hearing before an immigration judge. Since July 28, 2026, USCIS may refer some affirmative cases to court without an interview, based on the record."
     },
     {
       "n": 59,
       "title": "Asylum - Green Card Eligibility",
-      "text": "Refugees can apply for permanent residency (green card) one year after entering the U.S."
+      "text": "Asylees can apply for permanent residency (green card) one year after being granted asylum."
     },
     {
       "n": 60,
@@ -600,7 +600,7 @@
     {
       "n": 67,
       "title": "Important Considerations for Both Processes",
-      "text": "Legal assistance: given the complexity of asylum and refugee cases, seek help from an immigration attorney or recognized organization. Country conditions: applicants often need evidence of country conditions and personal experiences, such as affidavits, news articles, and expert testimony. Possible denials: both can be denied; applicants may appeal, but the process can be lengthy and complex. Time frame: receipt of the client's EAD card may vary depending on delivery times."
+      "text": "Legal assistance: given the complexity of asylum and refugee cases, seek help from an immigration attorney or recognized organization. Country conditions: applicants often need evidence of country conditions and personal experiences, such as affidavits, news articles, and expert testimony. Possible denials: both can be denied; applicants may appeal, but the process can be lengthy and complex. Time frame: time to receive the client's EAD card may vary, depending on delivery times. Processing can pause: USCIS held asylum decisions from Nov. 2025; confirm current status."
     },
     {
       "n": 68,
@@ -1144,6 +1144,53 @@
         {
           "label": "USCIS: Form G-1055 fee schedule",
           "url": "https://www.uscis.gov/g-1055"
+        }
+      ]
+    },
+    {
+      "slides": [
+        47,
+        58
+      ],
+      "kind": "Outdated",
+      "title": "Asylum referrals without an interview",
+      "text": "An interim final rule effective July 28, 2026 (new 8 CFR 208.9(a)(2)) lets an asylum officer refer an affirmative Form I-589 to an immigration judge without an interview, based on the record, when the applicant appears barred, ineligible, or not deserving of a discretionary grant. It applies to some pending cases. Interviews are still offered before a grant or denial. A legal challenge has been filed; check its status.",
+      "sources": [
+        {
+          "label": "AILA: USCIS interim final rule, Affirmative Asylum Referrals Without Interview (91 FR 47101, July 28, 2026)",
+          "url": "https://www.aila.org/library/uscis-91-fr-47101-7-28-26"
+        }
+      ]
+    },
+    {
+      "slides": [
+        59
+      ],
+      "kind": "Slide error",
+      "title": "Asylee green card timing",
+      "text": "This asylum slide described refugees. Asylees may apply for a green card one year after being granted asylum (refugees: one year after admission, covered on slide 64).",
+      "sources": [
+        {
+          "label": "USCIS: Green Card for Asylees",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees"
+        }
+      ]
+    },
+    {
+      "slides": [
+        67
+      ],
+      "kind": "Outdated",
+      "title": "Asylum processing holds",
+      "text": "USCIS paused all asylum decisions on November 28, 2025, and in late March 2026 lifted the hold for applicants not from travel-ban countries. On June 5, 2026 a federal court in Rhode Island vacated the nationwide asylum hold (Dorcas v. USCIS); on August 14, 2026 the First Circuit let only the separate re-review policy take effect pending appeal. Confirm the current processing status before quoting timelines to clients.",
+      "sources": [
+        {
+          "label": "Nixon Peabody: Rhode Island federal court vacates USCIS benefit freeze policies (June 2026)",
+          "url": "https://www.nixonpeabody.com/insights/alerts/2026/06/08/rhode-island-federal-court-vacates-uscis-immigration-benefit-freeze-policies"
+        },
+        {
+          "label": "First Circuit, Dorcas Int'l Inst. of R.I. v. USCIS, No. 26-1703 (Aug. 14, 2026)",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/ca1/26-1703/26-1703-2026-08-14-0.html"
         }
       ]
     }
