@@ -160,7 +160,7 @@
      "w": 1100,
      "h": 175,
      "bg": "#ffffff",
-     "style": "font-size:44px;font-weight:500;letter-spacing:.012em;line-height:1.12;justify-content:flex-start;padding-left:6px",
+     "style": "font-size:44px;font-weight:550;letter-spacing:0;line-height:1.12;justify-content:flex-start;padding-left:6px",
      "html": "<div>Asylum in the United States page. A $100 filing fee applies (since July 2025), plus an annual fee while the application is pending.</div>"
     }
    ]
@@ -185,14 +185,14 @@
    "n": 37,
    "patches": [
     {
-     "x": 830,
+     "x": 828,
      "y": 0,
-     "w": 700,
-     "h": 132,
+     "w": 1090,
+     "h": 126,
      "bg": "#ffffff",
      "cls": "title",
-     "style": "font-size:128px;justify-content:flex-end;padding-bottom:20px",
-     "html": "<div>Temporary</div>"
+     "style": "font-size:128px;line-height:1;justify-content:flex-end;padding-bottom:6px;padding-left:12px;letter-spacing:.005em;word-spacing:6px;-webkit-text-stroke:3px #d4762c;paint-order:normal",
+     "html": "<div>Temporary Visas</div>"
     }
    ]
   },
@@ -201,14 +201,14 @@
    "n": 38,
    "patches": [
     {
-     "x": 830,
+     "x": 828,
      "y": 0,
-     "w": 720,
-     "h": 132,
+     "w": 1090,
+     "h": 126,
      "bg": "#ffffff",
      "cls": "title",
-     "style": "font-size:128px;justify-content:flex-end;padding-bottom:20px",
-     "html": "<div>Temporary</div>"
+     "style": "font-size:128px;line-height:1;justify-content:flex-end;padding-bottom:6px;padding-left:12px;letter-spacing:.005em;word-spacing:6px;-webkit-text-stroke:3px #d4762c;paint-order:normal",
+     "html": "<div>Temporary Visas</div>"
     }
    ]
   },
@@ -222,7 +222,7 @@
      "w": 560,
      "h": 128,
      "bg": "#ffffff",
-     "style": "font-size:36px;color:#d4762c;text-align:right;line-height:1.1",
+     "style": "font-size:38px;color:#d4762c;text-align:right;line-height:1.1;padding-right:8px",
      "html": "<div>*** (Sections 1 and 2 on one page, plus Supplements A and B)</div>"
     }
    ]
@@ -232,13 +232,13 @@
    "n": 49,
    "patches": [
     {
-     "x": 1380,
+     "x": 1370,
      "y": 555,
-     "w": 500,
+     "w": 520,
      "h": 140,
      "bg": "#ffffff",
-     "style": "font-size:30px;text-align:center;line-height:1.15",
-     "html": "<div>Fees are paid by Form G-1650 (ACH) or G-1450 (card); USCIS stopped accepting checks on Oct. 28, 2025.</div>"
+     "style": "font-size:32px;text-align:center;line-height:1.15",
+     "html": "<div>Fees are paid by Form <span style=\"white-space:nowrap\">G-1650</span> (ACH) or <span style=\"white-space:nowrap\">G-1450</span> (card); USCIS stopped accepting checks on Oct. 28, 2025.</div>"
     }
    ]
   },
@@ -247,13 +247,38 @@
    "n": 59,
    "patches": [
     {
-     "x": 1150,
+     "x": 1140,
      "y": 168,
-     "w": 460,
-     "h": 60,
+     "w": 376,
+     "h": 90,
      "bg": "#ffffff",
-     "style": "font-size:25px;font-weight:700;text-align:center;line-height:1.05;-webkit-text-stroke:1px #d4762c;paint-order:stroke fill;letter-spacing:.02em",
-     "html": "<div>ADJUSTMENT OF STATUS OR<br>CONSULAR PROCESSING</div>"
+     "style": "",
+     "html": ""
+    },
+    {
+     "x": 1327,
+     "y": 165,
+     "w": 3,
+     "h": 40,
+     "bg": "#787876",
+     "style": "background:linear-gradient(90deg,#c5c5c3 0 1px,#787876 1px 2px,#a9a9a7 2px 3px)",
+     "html": ""
+    },
+    {
+     "x": 1280,
+     "y": 224,
+     "w": 96,
+     "h": 34,
+     "style": "",
+     "html": "<img src=\"data:image/png;base64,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\" style=\"display:block;width:96px;height:34px\">"
+    },
+    {
+     "x": 1110,
+     "y": 166,
+     "w": 436,
+     "h": 88,
+     "style": "font-size:26px;font-weight:700;text-align:center;line-height:1.08;-webkit-text-stroke:1px #d4762c;paint-order:stroke fill;letter-spacing:.02em",
+     "html": "<div>ADJUSTMENT OF<br>STATUS OR CONSULAR<br>PROCESSING</div>"
     }
    ]
   },
