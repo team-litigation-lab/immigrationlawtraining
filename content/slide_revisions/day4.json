@@ -1,4 +1,104 @@
 {
-  "day": 4,
-  "slides": []
+ "day": 4,
+ "slides": [
+  {
+   "day": 4,
+   "n": 39,
+   "patches": [
+    {
+     "x": 60,
+     "y": 420,
+     "w": 1000,
+     "h": 640,
+     "bg": "#dd8c4c",
+     "style": "font-size:48px;font-weight:500;padding-left:20px;justify-content:center;gap:34px",
+     "html": "<div>Electronic Filing: If applicable, file forms online using the USCIS e-filing system, following the prompts for each application type.</div><div>Paper Filing: If filing by mail, ensure that forms are sent to the correct address based on the instructions provided by USCIS.</div><div>Fees: Pay by Form G-1650 (ACH) or G-1450 (credit card); paper checks are no longer accepted.</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 45,
+   "patches": [
+    {
+     "x": 15,
+     "y": 0,
+     "w": 825,
+     "h": 398,
+     "bg": "#ffffff",
+     "cls": "title",
+     "style": "font-family:Coustard,serif;font-weight:400;font-size:132px;line-height:126px;justify-content:flex-start;padding-left:30px;-webkit-text-stroke-width:9px",
+     "html": "<div>Types of</div><div>Temporary</div><div>Visas</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 59,
+   "patches": [
+    {
+     "x": 262,
+     "y": 203,
+     "w": 502,
+     "h": 104,
+     "bg": "#2b2f42",
+     "style": "color:#fff;align-items:center;text-align:center;line-height:1",
+     "html": "<div style='font-size:60px;font-weight:500'>INSZOOM</div><div style='font-size:30px;letter-spacing:2px'>(MITRATECH)</div>"
+    },
+    {
+     "x": 90,
+     "y": 322,
+     "w": 832,
+     "h": 444,
+     "bg": "#da782e",
+     "style": "color:#fff;font-size:40px;padding-left:16px",
+     "html": "<div>Features:</div><ul style='padding-left:1.6em'><li>Built for immigration practices</li><li>Case management for petitions and applications</li><li>USCIS form library with auto-fill</li><li>Client questionnaires and portal</li><li>Deadline and compliance reporting</li></ul>"
+    },
+    {
+     "x": 927,
+     "y": 171,
+     "w": 993,
+     "h": 604,
+     "bg": "#2b2f42",
+     "cls": "title",
+     "style": "color:#fff;align-items:center;text-align:center",
+     "html": "<div style='font-size:150px'>INSZoom</div><div style='font-size:70px;margin-top:24px;-webkit-text-stroke-width:4px'>Mitratech</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 60,
+   "patches": [
+    {
+     "x": 262,
+     "y": 203,
+     "w": 502,
+     "h": 100,
+     "bg": "#2b2f42",
+     "style": "color:#fff;align-items:center;text-align:center;line-height:1",
+     "html": "<div style='font-size:56px;font-weight:500'>EIMMIGRATION</div><div style='font-size:30px;letter-spacing:2px'>(CERENADE)</div>"
+    },
+    {
+     "x": 95,
+     "y": 318,
+     "w": 828,
+     "h": 450,
+     "bg": "#da782e",
+     "style": "color:#fff;font-size:42px;padding-left:14px",
+     "html": "<div>Features:</div><ul style='padding-left:1.6em'><li>Immigration-specific case management</li><li>USCIS form preparation with auto-fill</li><li>Client portal and online questionnaires</li><li>Document management</li><li>Case status and deadline tracking</li></ul>"
+    },
+    {
+     "x": 928,
+     "y": 190,
+     "w": 992,
+     "h": 585,
+     "bg": "#2b2f42",
+     "cls": "title",
+     "style": "color:#fff;align-items:center;text-align:center",
+     "html": "<div style='font-size:140px'>eImmigration</div><div style='font-size:70px;margin-top:24px;-webkit-text-stroke-width:4px'>Cerenade</div>"
+    }
+   ]
+  }
+ ]
 }
