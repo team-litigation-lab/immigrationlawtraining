@@ -1,8 +1,20 @@
 {
-  "day": 5,
-  "slides": [
-    {"day":5,"n":47,"patches":[
-      {"x":572,"y":432,"w":1308,"h":570,"bg":"#da782e","style":"font-size:37px;line-height:1.35;text-align:justify;gap:16px","html":"<div><b style='color:#fff;font-weight:500'>Understand Your Role:</b> Legal assistants, paralegals, and other support staff should be aware of the boundaries of their roles. They can assist attorneys but must not provide legal advice or represent clients in legal matters. Only licensed attorneys and DOJ-accredited representatives may represent clients before USCIS and the immigration courts.</div><div><b style='color:#fff;font-weight:500'>Clear Communication:</b> When interacting with clients, always clarify the roles and qualifications of those involved in their case. Clients should understand who is providing legal representation.</div><div><b style='color:#fff;font-weight:500'>Training and Policies:</b> Firms should establish clear policies and provide training to staff regarding the limits of their roles to prevent UPL.</div>"}
-    ]}
-  ]
+ "day": 5,
+ "slides": [
+  {
+   "day": 5,
+   "n": 47,
+   "patches": [
+    {
+     "x": 578,
+     "y": 428,
+     "w": 1294,
+     "h": 576,
+     "bg": "#da782e",
+     "style": "font-size:37px;font-weight:600;letter-spacing:0.4px;line-height:1.32;text-align:justify;gap:14px;padding-left:4px",
+     "html": "<div><b style='color:#fff;font-weight:600'>Understand Your Role:</b> Legal assistants, paralegals, and other support staff should be aware of the boundaries of their roles. They can assist attorneys but must not provide legal advice or represent clients in legal matters. Only licensed attorneys and DOJ-accredited representatives may represent clients before USCIS and the immigration courts.</div><div><b style='color:#fff;font-weight:600'>Clear Communication:</b> When interacting with clients, always clarify the roles and qualifications of those involved in their case. Clients should understand who is providing legal representation.</div><div><b style='color:#fff;font-weight:600'>Training and Policies:</b> Firms should establish clear policies and provide training to staff regarding the limits of their roles to prevent UPL.</div>"
+    }
+   ]
+  }
+ ]
 }

@@ -7,11 +7,11 @@
    "patches": [
     {
      "x": 60,
-     "y": 420,
-     "w": 1000,
-     "h": 640,
+     "y": 405,
+     "w": 1005,
+     "h": 660,
      "bg": "#dd8c4c",
-     "style": "font-size:48px;font-weight:500;padding-left:20px;justify-content:center;gap:34px",
+     "style": "font-size:48px;font-weight:600;padding-left:20px;line-height:1.15;gap:32px;color:#2b2d3e",
      "html": "<div>Electronic Filing: If applicable, file forms online using the USCIS e-filing system, following the prompts for each application type.</div><div>Paper Filing: If filing by mail, ensure that forms are sent to the correct address based on the instructions provided by USCIS.</div><div>Fees: Pay by Form G-1650 (ACH) or G-1450 (credit card); paper checks are no longer accepted.</div>"
     }
    ]
@@ -27,8 +27,17 @@
      "h": 398,
      "bg": "#ffffff",
      "cls": "title",
-     "style": "font-family:Coustard,serif;font-weight:400;font-size:132px;line-height:126px;justify-content:flex-start;padding-left:30px;-webkit-text-stroke-width:9px",
-     "html": "<div>Types of</div><div>Temporary</div><div>Visas</div>"
+     "style": "font-family:Gelasio,serif;font-weight:500;font-size:148px;line-height:128px;justify-content:flex-start;padding-left:28px;color:#1b1e2e;-webkit-text-stroke-width:10px",
+     "html": "<link href='https://fonts.googleapis.com/css2?family=Gelasio:wght@400;500;600&display=block' rel='stylesheet'><div style='margin-top:2px'>Types of</div><div>Temporary</div><div>Visas</div>"
+    },
+    {
+     "x": 15,
+     "y": 0,
+     "w": 825,
+     "h": 398,
+     "cls": "title",
+     "style": "font-family:Gelasio,serif;font-weight:500;font-size:148px;line-height:128px;justify-content:flex-start;padding-left:28px;color:#1b1e2e;-webkit-text-stroke-width:4px;paint-order:normal",
+     "html": "<div style='margin-top:2px'>Types of</div><div>Temporary</div><div>Visas</div>"
     }
    ]
   },
@@ -42,8 +51,8 @@
      "w": 502,
      "h": 104,
      "bg": "#2b2f42",
-     "style": "color:#fff;align-items:center;text-align:center;line-height:1",
-     "html": "<div style='font-size:60px;font-weight:500'>INSZOOM</div><div style='font-size:30px;letter-spacing:2px'>(MITRATECH)</div>"
+     "style": "color:#fff;align-items:center;text-align:center;line-height:1;font-weight:600",
+     "html": "<div style='font-size:60px;font-weight:600'>INSZOOM</div><div style='font-size:30px;letter-spacing:2px'>(MITRATECH)</div>"
     },
     {
      "x": 90,
@@ -51,8 +60,8 @@
      "w": 832,
      "h": 444,
      "bg": "#da782e",
-     "style": "color:#fff;font-size:40px;padding-left:16px",
-     "html": "<div>Features:</div><ul style='padding-left:1.6em'><li>Built for immigration practices</li><li>Case management for petitions and applications</li><li>USCIS form library with auto-fill</li><li>Client questionnaires and portal</li><li>Deadline and compliance reporting</li></ul>"
+     "style": "color:#fff;font-size:41px;font-weight:500;letter-spacing:0.8px;padding-left:16px;line-height:1.12;justify-content:flex-start;padding-top:20px",
+     "html": "<div>Features:</div><ul style='padding-left:1.6em'><li style='margin:0'>Built for immigration practices</li><li style='margin:0'>Case management for petitions and applications</li><li style='margin:0'>USCIS form library with auto-fill</li><li style='margin:0'>Client questionnaires and portal</li><li style='margin:0'>Deadline and compliance reporting</li></ul>"
     },
     {
      "x": 927,
@@ -76,8 +85,8 @@
      "w": 502,
      "h": 100,
      "bg": "#2b2f42",
-     "style": "color:#fff;align-items:center;text-align:center;line-height:1",
-     "html": "<div style='font-size:56px;font-weight:500'>EIMMIGRATION</div><div style='font-size:30px;letter-spacing:2px'>(CERENADE)</div>"
+     "style": "color:#fff;align-items:center;text-align:center;line-height:1;font-weight:600",
+     "html": "<div style='font-size:56px;font-weight:600'>eIMMIGRATION</div><div style='font-size:30px;letter-spacing:2px'>(CERENADE)</div>"
     },
     {
      "x": 95,
@@ -85,8 +94,8 @@
      "w": 828,
      "h": 450,
      "bg": "#da782e",
-     "style": "color:#fff;font-size:42px;padding-left:14px",
-     "html": "<div>Features:</div><ul style='padding-left:1.6em'><li>Immigration-specific case management</li><li>USCIS form preparation with auto-fill</li><li>Client portal and online questionnaires</li><li>Document management</li><li>Case status and deadline tracking</li></ul>"
+     "style": "color:#fff;font-size:44px;font-weight:500;letter-spacing:0.8px;padding-left:16px;line-height:1.12;justify-content:flex-start;padding-top:16px",
+     "html": "<div>Features:</div><ul style='padding-left:1.6em'><li style='margin:0'>Immigration-specific case management</li><li style='margin:0'>USCIS form preparation with auto-fill</li><li style='margin:0'>Client portal and online questionnaires</li><li style='margin:0'>Document management</li><li style='margin:0'>Case status and deadline tracking</li></ul>"
     },
     {
      "x": 928,

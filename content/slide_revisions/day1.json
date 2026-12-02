@@ -1,4 +1,321 @@
 {
-  "day": 1,
-  "slides": []
+ "day": 1,
+ "slides": [
+  {
+   "day": 1,
+   "n": 5,
+   "patches": [
+    {
+     "x": 790,
+     "y": 570,
+     "w": 1125,
+     "h": 500,
+     "bg": "#ffffff",
+     "style": "font-size:55px;font-weight:500;letter-spacing:-0.045em;line-height:1.15;padding-left:15px",
+     "html": "<div>The <u>U.S. Refugee Admissions Program (USRAP</u>)<br>provides safety for individuals fleeing persecution<br>and violence, showcasing the nation's<br>commitment to humanitarian values and offering<br>a fresh start in the United States. For FY 2026<br>the ceiling is 17,500, the lowest in the<br>program's history.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 17,
+   "patches": [
+    {
+     "x": 495,
+     "y": 838,
+     "w": 912,
+     "h": 180,
+     "bg": "#2b2f42",
+     "style": "font-size:38px;color:#fff;line-height:1.1;padding-left:20px;padding-right:4px",
+     "html": "<div>A policy that allows certain undocumented individuals who were brought to the U.S. as children to receive temporary protection from deportation. New initial requests are not currently being processed; renewals continue.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 23,
+   "patches": [
+    {
+     "x": 690,
+     "y": 12,
+     "w": 1225,
+     "h": 178,
+     "bg": "#ffffff",
+     "cls": "title",
+     "style": "font-size:70px;font-weight:700;text-align:center;line-height:1;letter-spacing:0.012em;word-spacing:6px;-webkit-text-stroke:4px #d4762c",
+     "html": "<div>Employment-Based Immigration<br>Preference System</div>"
+    },
+    {
+     "x": 1143,
+     "y": 300,
+     "w": 311,
+     "h": 608,
+     "bg": "#ffffff",
+     "style": "font-size:36px;font-weight:600;letter-spacing:.035em;line-height:1.17;padding-left:12px",
+     "html": "<div>Individuals with extraordinary ability in the arts, sciences, education, business, or athletics; outstanding professors and researchers; and multinational executives and managers.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 24,
+   "patches": [
+    {
+     "x": 690,
+     "y": 12,
+     "w": 1225,
+     "h": 178,
+     "bg": "#ffffff",
+     "cls": "title",
+     "style": "font-size:70px;font-weight:700;text-align:center;line-height:1;letter-spacing:0.012em;word-spacing:6px;-webkit-text-stroke:4px #d4762c",
+     "html": "<div>Employment-Based Immigration<br>Preference System</div>"
+    },
+    {
+     "x": 1693,
+     "y": 580,
+     "w": 70,
+     "h": 30,
+     "bg": "#ffffff",
+     "style": "font-size:60px;font-weight:700;font-family:'Liberation Serif';line-height:30px;letter-spacing:-0.02em;padding-top:12px",
+     "html": "<div>**</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 27,
+   "patches": [
+    {
+     "x": 1143,
+     "y": 308,
+     "w": 311,
+     "h": 600,
+     "bg": "#ffffff",
+     "style": "font-size:31px;font-weight:600;letter-spacing:.03em;line-height:1.15;padding-left:12px;padding-right:6px",
+     "html": "<div>Individuals who invest the minimum required amount in a job-creating enterprise that employs at least 10 full-time U.S. workers and remain invested for two years. Currently $1,050,000, or $800,000 in a targeted employment area (to be adjusted for inflation on Jan. 1, 2027).</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 29,
+   "patches": [
+    {
+     "x": 605,
+     "y": 855,
+     "w": 1215,
+     "h": 55,
+     "bg": "#da782e",
+     "style": "font-size:36px;font-weight:500;letter-spacing:.025em;padding-left:6px",
+     "html": "<div>When filed with Form I-485, it now has its own $260 fee.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 30,
+   "patches": [
+    {
+     "x": 605,
+     "y": 662,
+     "w": 1300,
+     "h": 55,
+     "bg": "#da782e",
+     "style": "font-size:36px;font-weight:500;letter-spacing:.025em;padding-left:10px",
+     "html": "<div>When filed with Form I-485, it now has its own $260 fee.</div>"
+    },
+    {
+     "x": 605,
+     "y": 790,
+     "w": 1310,
+     "h": 230,
+     "bg": "#da782e",
+     "style": "font-size:36px;font-weight:500;letter-spacing:.025em;line-height:1.27;padding-left:21px;padding-right:8px;text-align:justify",
+     "html": "<div><u style=\"color:#fff;font-weight:400\">Form I-131 (Application for Travel Document)</u><br>This can be filed for advance parole, allowing the applicant to travel while their adjustment application is pending. When filed with Form I-485, it now has its own $630 fee.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 31,
+   "patches": [
+    {
+     "x": 20,
+     "y": 700,
+     "w": 1370,
+     "h": 375,
+     "bg": "#da782e",
+     "style": "font-size:44px;font-weight:500;letter-spacing:.01em;line-height:1.12;text-align:center;padding:0 45px",
+     "html": "<div>The U.S. President sets the annual refugee admissions ceiling with Congress. Post-9/11, admissions fell due to security measures but rebounded under Obama. The ceiling was cut from 110,000 (FY 2017) to 18,000 (FY 2020), raised to 125,000 for FY 2022-2025; admissions were suspended in January 2025 and the FY 2026 ceiling is 17,500.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 32,
+   "patches": [
+    {
+     "x": 22,
+     "y": 487,
+     "w": 1100,
+     "h": 175,
+     "bg": "#ffffff",
+     "style": "font-size:44px;font-weight:500;letter-spacing:.012em;line-height:1.12;justify-content:flex-start;padding-left:6px",
+     "html": "<div>Asylum in the United States page. A $100 filing fee applies (since July 2025), plus an annual fee while the application is pending.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 33,
+   "patches": [
+    {
+     "x": 15,
+     "y": 700,
+     "w": 1380,
+     "h": 375,
+     "bg": "#da782e",
+     "style": "font-size:47px;font-weight:500;letter-spacing:.01em;line-height:1.12;text-align:center;padding:0 40px",
+     "html": "<div>Most lottery winners reside outside the U.S. and enter through consular processing with an immigrant visa. Winners of diversity visas must adjust their status by September 30 of the respective fiscal year, as visas cannot roll over to the next year.</div><div style=\"font-size:35px;margin-top:14px\">Note: as of Dec. 2026, DV-2027 registration has not opened because of litigation.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 37,
+   "patches": [
+    {
+     "x": 830,
+     "y": 0,
+     "w": 700,
+     "h": 132,
+     "bg": "#ffffff",
+     "cls": "title",
+     "style": "font-size:128px;justify-content:flex-end;padding-bottom:20px",
+     "html": "<div>Temporary</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 38,
+   "patches": [
+    {
+     "x": 830,
+     "y": 0,
+     "w": 720,
+     "h": 132,
+     "bg": "#ffffff",
+     "cls": "title",
+     "style": "font-size:128px;justify-content:flex-end;padding-bottom:20px",
+     "html": "<div>Temporary</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 48,
+   "patches": [
+    {
+     "x": 1345,
+     "y": 640,
+     "w": 560,
+     "h": 128,
+     "bg": "#ffffff",
+     "style": "font-size:36px;color:#d4762c;text-align:right;line-height:1.1",
+     "html": "<div>*** (Sections 1 and 2 on one page, plus Supplements A and B)</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 49,
+   "patches": [
+    {
+     "x": 1380,
+     "y": 555,
+     "w": 500,
+     "h": 140,
+     "bg": "#ffffff",
+     "style": "font-size:30px;text-align:center;line-height:1.15",
+     "html": "<div>Fees are paid by Form G-1650 (ACH) or G-1450 (card); USCIS stopped accepting checks on Oct. 28, 2025.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 59,
+   "patches": [
+    {
+     "x": 1150,
+     "y": 168,
+     "w": 460,
+     "h": 60,
+     "bg": "#ffffff",
+     "style": "font-size:25px;font-weight:700;text-align:center;line-height:1.05;-webkit-text-stroke:1px #d4762c;paint-order:stroke fill;letter-spacing:.02em",
+     "html": "<div>ADJUSTMENT OF STATUS OR<br>CONSULAR PROCESSING</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 60,
+   "patches": [
+    {
+     "x": 1160,
+     "y": 340,
+     "w": 330,
+     "h": 340,
+     "bg": "#52bbc8",
+     "style": "font-size:36px;font-weight:500;letter-spacing:.03em;line-height:1.13;text-align:center;justify-content:flex-start",
+     "html": "<div>Participate in an interview where you will answer questions about your application and take the 2025 civics test (12 of 20 correct to pass).</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 61,
+   "patches": [
+    {
+     "x": 168,
+     "y": 296,
+     "w": 410,
+     "h": 360,
+     "bg": "#f8fafa",
+     "style": "background:linear-gradient(172deg,#fbfdfd 0%,#f9fbfb 40%,#f2f4f5 75%,#eef0f2 100%);font-size:37px;font-weight:500;letter-spacing:.03em;line-height:1.15;text-align:center",
+     "html": "<div>File Form I-589 (Application for Asylum and for Withholding of Removal) within one year of arriving in the U.S. and pay the $100 asylum filing fee.</div>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 62,
+   "patches": [
+    {
+     "x": 1090,
+     "y": 888,
+     "w": 820,
+     "h": 145,
+     "bg": "#2b2f42",
+     "style": "font-size:38px;color:#fff;line-height:1.2;justify-content:flex-start",
+     "html": "<ul style=\"padding-left:38px\"><li style=\"margin:0\">An absence of more than six months is presumed to break continuous residence; an absence of one year or more breaks it.</li></ul>"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "n": 64,
+   "patches": [
+    {
+     "x": 1010,
+     "y": 86,
+     "w": 895,
+     "h": 100,
+     "bg": "#da782e",
+     "style": "font-family:'Open Sans',sans-serif;font-stretch:80%;font-size:33px;text-align:center;line-height:1.38",
+     "html": "<link href=\"https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,300..800&display=block\" rel=\"stylesheet\"><div>Must pass the 2025 civics test: up to 20 questions from a 128-question bank; 12 correct to pass.</div>"
+    }
+   ]
+  }
+ ]
 }

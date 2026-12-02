@@ -405,7 +405,7 @@
     {
       "n": 39,
       "title": "Filing Forms: Choose Filing Method",
-      "text": "Electronic filing: if applicable, file forms online using the USCIS e-filing system, following the prompts for each application type. Paper filing: if filing by mail, ensure forms are sent to the correct address based on the instructions provided by USCIS."
+      "text": "Electronic filing: if applicable, file forms online using the USCIS e-filing system, following the prompts for each application type. Paper filing: if filing by mail, ensure forms are sent to the correct address based on the instructions provided by USCIS. Fees: pay by Form G-1650 (ACH) or G-1450 (credit card); paper checks are no longer accepted."
     },
     {
       "n": 40,
@@ -434,8 +434,8 @@
     },
     {
       "n": 45,
-      "title": "Types of Permanent Visas (cont.)",
-      "text": "L-1 visas: intracompany transferee executive/manager; intracompany transferee specialized knowledge. P visas: athlete; member of an internationally recognized entertainment group. R-1 visas: ministers and non-ministers for temporary religious work in the U.S. (Note: shown under the 'Types of Permanent Visas' heading on the slide.)"
+      "title": "Types of Temporary Visas (cont.)",
+      "text": "L-1 visas: intracompany transferee executive/manager; intracompany transferee specialized knowledge. P visas: athlete; member of an internationally recognized entertainment group. R-1 visas: ministers and non-ministers for temporary religious work in the U.S."
     },
     {
       "n": 46,
@@ -504,13 +504,13 @@
     },
     {
       "n": 59,
-      "title": "Case Management Systems - Common Platforms: CaseGuard",
-      "text": "CaseGuard features: designed specifically for immigration law; case management and client tracking; document management with secure access; billing and invoicing features; customizable reports for tracking case metrics."
+      "title": "Case Management Systems - Common Platforms: INSZoom (Mitratech)",
+      "text": "INSZoom (Mitratech) features: built for immigration practices; case management for petitions and applications; USCIS form library with auto-fill; client questionnaires and portal; deadline and compliance reporting."
     },
     {
       "n": 60,
-      "title": "Case Management Systems - Common Platforms: Cura",
-      "text": "Cura features: focused on immigration and family law; customizable workflows for different case types; secure client communication and document sharing; built-in time tracking and billing; reporting tools for case management. The screenshot shown appears to be unrelated software (Ultimaker Cura)."
+      "title": "Case Management Systems - Common Platforms: eImmigration (Cerenade)",
+      "text": "eImmigration (Cerenade) features: immigration-specific case management; USCIS form preparation with auto-fill; client portal and online questionnaires; document management; case status and deadline tracking."
     },
     {
       "n": 61,
