@@ -653,266 +653,6 @@
       "text": "Final slide showing only the Legal Support Help logo."
     }
   ],
-  "lab": {
-    "title": "Practice Lab: Assembling an Employment-Based Adjustment of Status Package",
-    "role": "Legal assistant at an immigration law firm supporting the attorney on employment-based green card filings",
-    "scenario": "Your firm represents Brightline Analytics LLC and its employee, Daniel Okafor, a software engineer who has worked in the U.S. in H-1B status for four years. Brightline completed recruitment and its PERM labor certification was approved. The firm then filed an EB-3 (Professional) Form I-140, which USCIS has now approved. Daniel entered the U.S. with an H-1B visa and was inspected and admitted at the airport. His wife Amara is in H-4 status, and their son Tobi is 12 years old. The attorney plans to file Form I-485 for Daniel and derivative I-485s for Amara and Tobi as soon as a visa is available in Daniel's category. Brightline is owned by two unrelated U.S. investors. During intake, Daniel disclosed a 2019 arrest for disorderly conduct that was later dismissed. Your supervising attorney has asked you to review the file, identify the required documents, flag issues, and draft client communications. Use only the requirements covered in the Day 3 materials.",
-    "exhibits": [
-      {
-        "label": "Exhibit A - Client intake notes",
-        "content": "Client: Daniel Okafor (principal)\nEmployer/Petitioner: Brightline Analytics LLC (owners: two unrelated U.S. investors)\nCurrent status: H-1B, admitted at airport; electronic I-94\nPERM: approved\nI-140 (EB-3 Professional): APPROVED - I-797 approval notice on file\nSpouse: Amara Okafor - H-4\nChild: Tobi Okafor - age 12\nCriminal history: 2019 arrest, disorderly conduct - dismissed\nPrior J-1/J-2 status: none\nNotes: client asks whether he can switch to a similar engineering role at another company after filing."
-      },
-      {
-        "label": "Exhibit B - Attorney task memo",
-        "content": "To: Legal Assistant\nRe: Okafor AOS filings\n1. Confirm the I-485 document list for Daniel.\n2. Confirm the filing fees for Amara and Tobi using the course fee chart, and note that fees must be verified against the current USCIS Fee Schedule before filing.\n3. Draft the client email about the 2019 arrest.\n4. Explain to me whether all three can file now and what must be checked first."
-      }
-    ],
-    "tasks": [
-      {
-        "type": "mc",
-        "prompt": "Before Brightline could file Daniel's EB-3 Form I-140, which step had to be completed?",
-        "options": [
-          "An approved PERM labor certification, filed on ETA Form 9089 after recruitment",
-          "An approved Form I-129 H-1B extension",
-          "An approved Form I-360",
-          "No prior step; EB-3 petitions never require labor certification"
-        ],
-        "answer": 0,
-        "explanation": "EB-3 requires labor certification before the I-140 is filed. Under PERM, the employer recruits, files ETA Form 9089 with DOL, and files the I-140 after approval.",
-        "slideRef": 43
-      },
-      {
-        "type": "multi",
-        "prompt": "Select ALL that apply: Which items belong in Daniel's principal I-485 package, given that his I-140 is already approved and Brightline has no family ownership?",
-        "options": [
-          "A copy of the Form I-797 approval notice for the I-140",
-          "Form I-485 Supplement J",
-          "Form I-864, Affidavit of Support",
-          "Two recent passport-style photographs",
-          "Form I-730, Refugee/Asylee Relative Petition",
-          "A copy of his Form I-94 (printable from the CBP website)"
-        ],
-        "answer": [
-          0,
-          1,
-          3,
-          5
-        ],
-        "explanation": "Because the I-140 was approved before the I-485 is filed, include the I-797 and Supplement J (Daniel is not filing concurrently, is not on a National Interest Waiver, and is not an extraordinary ability applicant). Photos and the I-94 are standard. Form I-864 is required only when a relative, or an entity 5% or more owned by a relative, filed the I-140. Form I-730 is an asylee/refugee family petition.",
-        "slideRef": 16
-      },
-      {
-        "type": "mc",
-        "prompt": "Daniel's 2019 disorderly conduct arrest was dismissed. What should the package include regarding this arrest?",
-        "options": [
-          "Nothing, because the charge was dismissed",
-          "Only a signed personal statement explaining the arrest",
-          "Certified police and court records of the arrest, regardless of its final disposition",
-          "A Form I-212 application"
-        ],
-        "answer": 2,
-        "explanation": "If applicable, the applicant must provide certified police and court records of any criminal charges, arrests, or convictions, regardless of final disposition. A dismissal does not remove the need for records.",
-        "slideRef": 19
-      },
-      {
-        "type": "open",
-        "prompt": "Draft a short, professional email to Daniel explaining what you need from him about the 2019 arrest and why.",
-        "modelAnswer": "Dear Mr. Okafor,\n\nThank you for telling us about your 2019 arrest for disorderly conduct. Although the charge was dismissed, USCIS requires certified police and court records for any arrest, charge, or conviction, regardless of the final outcome. Please request (1) a certified arrest record from the arresting police department and (2) a certified court disposition showing the dismissal from the court that handled the case, and send us the originals or certified copies. Including these records with your Form I-485 helps avoid delays and requests for evidence. Please contact us if you have trouble getting either document, and the attorney will advise you.\n\nBest regards,\nLegal Assistant, on behalf of [Attorney]",
-        "rubric": [
-          "States that records are required even though the charge was dismissed",
-          "Asks for certified police (arrest) records and certified court disposition records",
-          "Explains the purpose (complete I-485 filing; avoids delays)",
-          "Professional tone, refers legal questions to the attorney, and gives no legal advice beyond the stated requirement"
-        ],
-        "slideRef": 19
-      },
-      {
-        "type": "mc",
-        "prompt": "Using the course fee chart for derivative applicants, what I-485 fees apply to Amara and to 12-year-old Tobi, who will file with his father's I-485?",
-        "options": [
-          "$1,440 for each",
-          "$1,440 for Amara and $950 for Tobi",
-          "$950 for each",
-          "No fee for derivatives"
-        ],
-        "answer": 1,
-        "explanation": "The slide lists a general I-485 fee of $1,440 and a reduced $950 fee for applicants under 14 filing with a parent's I-485. Note: fees change, so always confirm against the current USCIS Fee Schedule before filing.",
-        "slideRef": 24
-      },
-      {
-        "type": "mc",
-        "prompt": "Daniel asks whether he can move to a similar engineering role at another company after filing. Under INA 204(j), when can his approved I-140 remain valid for the new job?",
-        "options": [
-          "Immediately after the I-485 is filed, for any job",
-          "Only if the new employer files a new PERM first, in every case",
-          "When his I-485 has been pending 180 days or more and the new job is in the same or similar occupational classification, among the other listed conditions",
-          "Never; an I-140 is tied to the original employer"
-        ],
-        "answer": 2,
-        "explanation": "Section 204(j) keeps an approved I-140 valid for adjustment if the new job is in the same or similar occupational classification, the I-485 has been pending 180 days or more, no bars apply, the applicant is admissible or waiver-eligible, and they merit favorable discretion. The attorney should advise on any specific job change.",
-        "slideRef": 11
-      },
-      {
-        "type": "open",
-        "prompt": "Write a brief internal note to the attorney explaining what must be confirmed before Daniel, Amara, and Tobi can file their I-485s, and list the derivative eligibility points you checked.",
-        "modelAnswer": "Before filing, I need to confirm visa availability. An immigrant visa must be immediately available in Daniel's EB-3 category both when the I-485s are filed and when USCIS makes its final decision, so I will check his priority date against the current Department of State Visa Bulletin and the USCIS Adjustment of Status Filing Charts. Applicants cannot file until a visa is available. For Amara and Tobi as derivatives: both are currently Daniel's spouse and child; both were inspected and admitted (H-4); they can file together with Daniel's I-485; I see no bars to adjustment in the file; admissibility and discretion appear favorable pending your review. I will also confirm the correct filing address on the Direct Filing Addresses page and use the current form edition.",
-        "rubric": [
-          "Identifies visa availability (priority date, Visa Bulletin, filing charts) as the threshold check",
-          "Notes that availability is needed both at filing and at final decision",
-          "Confirms the qualifying relationship (current spouse or child) and inspection/admission for derivatives",
-          "Mentions filing with the principal, no bars, and admissibility or discretion",
-          "Mentions logistics: filing address and current form edition"
-        ],
-        "slideRef": 23
-      }
-    ]
-  },
-  "quiz": [
-    {
-      "q": "A university professor with international recognition for outstanding research wants a green card without going through labor certification. Which category and filing fit best?",
-      "options": [
-        "EB-3 Professional; PERM and then Form I-140",
-        "EB-1B Outstanding Professor/Researcher; Form I-140 with supporting evidence",
-        "EB-4 Special Immigrant; Form I-360",
-        "EB-5 Investor; Form I-526"
-      ],
-      "answer": 1,
-      "explanation": "EB-1B covers outstanding professors and researchers. EB-1 petitions are filed on Form I-140 with evidence, and no labor certification is required.",
-      "slideRef": 5
-    },
-    {
-      "q": "An employer wants to sponsor a warehouse laborer for a position that requires less than two years of experience. How is this case classified and processed?",
-      "options": [
-        "EB-1C; Form I-140 with no labor certification",
-        "EB-4; Form I-360",
-        "H-1B; Form I-129",
-        "EB-3 Other Workers; labor certification is required, then Form I-140"
-      ],
-      "answer": 3,
-      "explanation": "EB-3 'Other Workers' covers unskilled labor requiring less than two years of experience. EB-3 requires labor certification and a Form I-140.",
-      "slideRef": 6
-    },
-    {
-      "q": "A former Afghan translator who worked with U.S. forces asks which petition the firm will prepare. What is the correct form?",
-      "options": [
-        "Form I-360 (EB-4 Special Immigrant)",
-        "Form I-140 (EB-1)",
-        "Form I-526 (EB-5)",
-        "Form I-730"
-      ],
-      "answer": 0,
-      "explanation": "EB-4 special immigrants, including Afghan and Iraqi translators, file Form I-360.",
-      "slideRef": 7
-    },
-    {
-      "q": "A green card holder has been an LPR for three years and married to a U.S. citizen for that whole time. Last year she spent seven months abroad caring for a friend, without another documented reason. What should you flag for the attorney?",
-      "options": [
-        "Nothing; only trips over two years matter",
-        "She must wait the full five years regardless of marriage",
-        "The seven-month trip could disrupt continuous residence, which she must show for naturalization",
-        "She should file Form I-601A"
-      ],
-      "answer": 2,
-      "explanation": "The three-year rule applies to LPRs married to U.S. citizens, but trips abroad of six months or longer without a valid reason could disrupt continuous residence.",
-      "slideRef": 25
-    },
-    {
-      "q": "A new client hands you a Form I-862 he received in the mail and asks you to 'fill it out.' How should you explain the document?",
-      "options": [
-        "It is his asylum application and is due within one year",
-        "It is a Notice to Appear initiated by the government, not an application form, so the attorney must review it promptly",
-        "It is a petition to bring relatives to the U.S.",
-        "It is his work permit application"
-      ],
-      "answer": 1,
-      "explanation": "Form I-862 is the Notice to Appear. It is initiated by the government and is not an application. It signals removal proceedings, where legal representation is crucial.",
-      "slideRef": 69
-    },
-    {
-      "q": "A non-LPR client in removal proceedings has lived in the U.S. for many years and has a U.S. citizen child with serious medical needs. Which relief option from the course most directly addresses this situation?",
-      "options": [
-        "Cancellation of removal for non-LPRs, which requires showing exceptional and extremely unusual hardship to a U.S. citizen or LPR spouse, parent or child",
-        "An H-4 visa",
-        "A D visa",
-        "EB-5 investment"
-      ],
-      "answer": 0,
-      "explanation": "Non-LPR cancellation of removal requires 10 years of continuous physical presence, good moral character, and exceptional and extremely unusual hardship to a qualifying U.S. citizen or LPR relative, such as this child.",
-      "slideRef": 70
-    },
-    {
-      "q": "A tech company wants to hire a foreign software engineer in H-1B status. What is the correct order of the employer's filings?",
-      "options": [
-        "File Form I-140, then ETA Form 9089",
-        "File Form I-485, then Form I-129",
-        "Obtain a Labor Condition Application from DOL, then file Form I-129 with the LCA at USCIS",
-        "File Form I-129 first, then request the LCA after approval"
-      ],
-      "answer": 2,
-      "explanation": "The employer must obtain an LCA from the Department of Labor confirming it will pay the prevailing wage, then submit Form I-129 with the LCA and other documents to USCIS.",
-      "slideRef": 33
-    },
-    {
-      "q": "An H-1B client holds a master's degree from a U.S. university. A colleague says she is 'guaranteed' a visa because she falls outside the regular cap. What is accurate?",
-      "options": [
-        "U.S. master's degree holders are fully exempt from any cap",
-        "The cap is unlimited for IT workers",
-        "H-1B visas are issued first-come, first-served with no lottery",
-        "There is an additional allocation of 20,000 for U.S. advanced degree holders, but if registrations exceed the cap, USCIS runs a (wage-weighted) selection"
-      ],
-      "answer": 3,
-      "explanation": "The annual cap is 65,000 plus 20,000 for advanced degrees from U.S. institutions. When registrations exceed the cap, USCIS selects among them, so selection is not guaranteed. Since 2026 that selection is weighted by wage level.",
-      "slideRef": 34
-    },
-    {
-      "q": "During PERM recruitment, the employer ran newspaper and online job board ads and received five applications, none of them qualified. What is the correct next step?",
-      "options": [
-        "Discard the applications and file Form I-140 directly",
-        "Keep documentation of all recruitment efforts and responses, then file ETA Form 9089 electronically with DOL",
-        "File Form I-129 with USCIS",
-        "Start the recruitment over, because any applicants at all bar PERM"
-      ],
-      "answer": 1,
-      "explanation": "Employers must document all recruitment efforts and responses. If no qualified U.S. candidates apply, they can proceed by filing ETA Form 9089 electronically with DOL.",
-      "slideRef": 40
-    },
-    {
-      "q": "A client arrived in the U.S. eight months ago and fears persecution because of her political opinion. What should the team prioritize?",
-      "options": [
-        "Preparing Form I-589 promptly, since applicants generally must file within one year of arrival",
-        "Filing Form I-730 first",
-        "Waiting until she has been in the U.S. one year, then filing Form I-485",
-        "Applying for refugee status through a U.S. embassy from inside the U.S."
-      ],
-      "answer": 0,
-      "explanation": "Asylum is requested on Form I-589, and applicants generally must file within one year of arriving in the U.S., although exceptions exist. With eight months elapsed, timing is urgent.",
-      "slideRef": 57
-    },
-    {
-      "q": "An asylum applicant missed his biometrics appointment and later asked to reschedule his interview. He now asks why his work authorization timing is affected. What explains this?",
-      "options": [
-        "Asylum applicants can never get work authorization",
-        "Work authorization requires an approved I-140",
-        "Missing biometrics and rescheduling are applicant-caused delays, and the work authorization timeline assumes no delays caused by the applicant",
-        "Only refugees, not asylum seekers, may apply for work authorization"
-      ],
-      "answer": 2,
-      "explanation": "Asylum seekers may seek work authorization after 150 days if they cause no delays. Missing a biometrics appointment and rescheduling an interview are listed as applicant-caused delays.",
-      "slideRef": 52
-    },
-    {
-      "q": "Eighteen months after being granted asylum, a client wants to bring his wife and his 19-year-old unmarried daughter to the U.S. What should you tell the attorney?",
-      "options": [
-        "They are ineligible because the daughter is over 18",
-        "He must wait until he naturalizes",
-        "He must file Form I-130 and pay the filing fee",
-        "Form I-730 can be filed for both, because it is within two years of the asylum grant, the daughter is unmarried and under 21, and there is no filing fee"
-      ],
-      "answer": 3,
-      "explanation": "Asylees may file Form I-730 for a spouse and unmarried children under 21, within two years of the asylum grant (unless humanitarian reasons justify an extension). There is no filing fee.",
-      "slideRef": 54
-    }
-  ],
   "updates": [
     {
       "slides": [
@@ -1193,6 +933,701 @@
           "url": "https://law.justia.com/cases/federal/appellate-courts/ca1/26-1703/26-1703-2026-08-14-0.html"
         }
       ]
+    }
+  ],
+  "practiceLab": {
+    "title": "Practice Lab: The Okafor Family File",
+    "role": "Immigration legal assistant at Alvarez Immigration Law",
+    "caseFile": {
+      "client": "Daniel Okafor (principal), Amara Okafor (spouse), Tobi Okafor (son, age 12), and Chidi Okafor (Daniel's brother)",
+      "matter": "EB-3 adjustment of status with derivatives; related asylum and removal matter for a family member; naturalization planning",
+      "summary": "Alvarez Immigration Law represents Brightline Analytics LLC and its software engineer Daniel Okafor, who has spent four years in H-1B status. Brightline's PERM labor certification was approved and its EB-3 (Professional) Form I-140 for Daniel is now approved. Atty. Maya Alvarez plans to file Form I-485 for Daniel and derivative I-485s for his wife Amara (H-4) and son Tobi once a visa is available. On December 1, 2026 the firm also took on Daniel's brother Chidi, who filed his own asylum application in August and has just received a USCIS referral to immigration court. Today you confirm the employment path, assemble the I-485 packages, review Chidi's asylum file, prepare the court referral for the attorney, and answer Daniel's question about citizenship. Legal advice and strategy stay with Atty. Alvarez."
+    },
+    "activities": [
+      {
+        "id": "d3a1",
+        "title": "Confirming the Employment Path from PERM to I-140",
+        "minutes": 10,
+        "slideRefs": [
+          6,
+          35,
+          39,
+          40,
+          41,
+          43,
+          45
+        ],
+        "brief": "Atty. Alvarez wants a one-page summary of how Daniel's case reached this point before the I-485 packages go out. Review the file timeline, confirm the order of the PERM and I-140 steps, confirm why labor certification was needed for his category, and note what his H-1B status means for the green card filing.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - File timeline (Okafor / Brightline)",
+            "content": "Beneficiary: Daniel Okafor, software engineer\nPetitioner: Brightline Analytics LLC (owners: two unrelated U.S. investors)\nNonimmigrant status: H-1B, 4 years to date; inspected and admitted at airport; electronic I-94\nRecruitment: job posted in newspaper and online job boards; all responses documented; no qualified U.S. applicants\nETA Form 9089: filed electronically with DOL\nPERM: approved\nForm I-140 (EB-3 Professional): APPROVED - I-797 approval notice on file\nNext: I-485 for Daniel, Amara (H-4) and Tobi (12) when a visa is available"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "order",
+            "prompt": "Put these steps in the correct order for Daniel's employment-based green card case.",
+            "items": [
+              "Brightline recruits to test the U.S. labor market and documents all efforts and responses",
+              "Brightline files ETA Form 9089 electronically with the Department of Labor",
+              "The Department of Labor approves the PERM labor certification",
+              "Brightline files Form I-140, Immigrant Petition for Alien Worker, with USCIS",
+              "Once the I-140 is approved and a visa number is available, Daniel applies for adjustment of status"
+            ],
+            "explanation": "The employer recruits first, files ETA Form 9089 after recruitment, and files the I-140 only after PERM approval. Adjustment of status follows I-140 approval when a visa number is available.",
+            "slideRef": 43
+          },
+          {
+            "type": "mc",
+            "prompt": "A colleague asks why Daniel's case needed PERM when another client's EB-1A case did not. What is the correct explanation?",
+            "options": [
+              "PERM is needed only when the worker is in H-1B status",
+              "EB-3 cases (skilled workers, professionals, other workers) require labor certification; EB-1 cases are filed on Form I-140 without labor certification",
+              "EB-1A cases use Form I-360 instead of Form I-140, so PERM does not apply",
+              "Labor certification is required for every employment-based category, but EB-1A applicants receive it automatically"
+            ],
+            "answer": 1,
+            "explanation": "The EB-3 category requires labor certification and then Form I-140. EB-1 petitions are filed on Form I-140 with supporting evidence and need no labor certification.",
+            "slideRef": 6
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which of these are employer obligations in the PERM process, as covered in the Day 3 materials?",
+            "options": [
+              "Show the job opportunity is genuine and meets DOL requirements",
+              "Document all recruitment efforts and the responses received",
+              "Maintain compliance with recruitment and wage requirements throughout the process",
+              "Show that the worker has extraordinary ability in the sciences",
+              "File Form I-360 for the worker before recruiting"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "The employer must show a genuine job that meets DOL requirements, document all recruitment efforts and responses, and stay compliant with recruitment and wage requirements throughout. Extraordinary ability is an EB-1A criterion, and Form I-360 is used by EB-4 special immigrants.",
+            "slideRef": 40
+          },
+          {
+            "type": "mc",
+            "prompt": "Daniel has been in H-1B status for four years. Which statement about his H-1B status is accurate for your summary?",
+            "options": [
+              "He had to leave H-1B status before Brightline could start the green card process",
+              "H-1B is granted for up to six years initially, with one extension to nine years",
+              "H-1B is granted for up to three years initially, extendable to a maximum of six years, and he may apply for a green card while in H-1B status",
+              "H-1B holders cannot apply for a green card until they change to H-4 status"
+            ],
+            "answer": 2,
+            "explanation": "The initial H-1B period is up to three years, with possible extension to a maximum of six years. H-1B holders can apply for a green card while in H-1B status.",
+            "slideRef": 35
+          }
+        ]
+      },
+      {
+        "id": "d3a2",
+        "title": "Assembling the I-485 Packages for the Family",
+        "minutes": 10,
+        "slideRefs": [
+          16,
+          17,
+          18,
+          19,
+          21,
+          22,
+          24
+        ],
+        "brief": "Atty. Alvarez has asked you to prepare the document and fee checklist for the three I-485 packages. Daniel's I-140 is already approved, so his I-485 will not be filed concurrently. Use the attorney memo and the intake notes to confirm which documents go in, how the medical exam and the dismissed 2019 arrest are handled, and the correct fees, form edition and payment method.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Intake notes (excerpt)",
+            "content": "Principal: Daniel Okafor - H-1B; electronic I-94\nI-140: approved (I-797 on file)\nPetitioner ownership: two unrelated U.S. investors (no family ownership)\nCriminal history: 2019 arrest, disorderly conduct - dismissed\nPrior J-1/J-2: none\nDerivatives: Amara Okafor (spouse, H-4); Tobi Okafor (son, age 12), filing with Daniel's I-485\nMedical exams: civil surgeon appointments not yet booked"
+          },
+          {
+            "label": "Exhibit 2 - Note from Brightline HR",
+            "content": "Hi team - we found blank I-485 forms on our shared drive (edition 08/28/24) and would like to fill those in to save time. We will mail one company check to cover all three filings. Let us know if that works. - Brightline HR"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which items belong in Daniel's principal I-485 package, given that his I-140 is already approved and Brightline has no family ownership?",
+            "options": [
+              "A copy of the Form I-797 approval notice for the I-140",
+              "Form I-485 Supplement J",
+              "Form I-864, Affidavit of Support",
+              "Two recent passport-style photographs",
+              "Form I-730, Refugee/Asylee Relative Petition",
+              "A copy of his Form I-94 (printable from the CBP website)"
+            ],
+            "answer": [
+              0,
+              1,
+              3,
+              5
+            ],
+            "explanation": "Because the I-140 was approved before the I-485 is filed, include the I-797 and Supplement J. Photos and the I-94 are standard. Form I-864 is required only when a relative, or an entity 5% or more owned by a relative, filed the I-140. Form I-730 is an asylee/refugee family petition.",
+            "slideRef": 16
+          },
+          {
+            "type": "mc",
+            "prompt": "Daniel asks whether the family can file the I-485s now and send the medical exams later. What does the checklist say about Form I-693?",
+            "options": [
+              "Form I-693 must be submitted with Form I-485; USCIS may reject an I-485 filed without it",
+              "Form I-693 is sent only after USCIS issues a request for evidence",
+              "Form I-693 is brought to the green card interview",
+              "Form I-693 is needed only for the principal applicant, not for derivatives"
+            ],
+            "answer": 0,
+            "explanation": "Since December 2, 2024, applicants who need a medical exam must submit Form I-693 with Form I-485, and USCIS may reject an I-485 filed without it.",
+            "slideRef": 19
+          },
+          {
+            "type": "mc",
+            "prompt": "Daniel's 2019 disorderly conduct arrest was dismissed. What should the package include regarding this arrest?",
+            "options": [
+              "Nothing, because the charge was dismissed",
+              "Only a signed personal statement explaining the arrest",
+              "Certified police and court records of the arrest, regardless of its final disposition",
+              "A Form I-212 application"
+            ],
+            "answer": 2,
+            "explanation": "If applicable, the applicant must provide certified police and court records of any criminal charges, arrests, or convictions, regardless of final disposition. Whether the arrest affects the case is a question for Atty. Alvarez.",
+            "slideRef": 19
+          },
+          {
+            "type": "mc",
+            "prompt": "Using the current fee chart, what I-485 fees apply to Amara and to 12-year-old Tobi, who will file with his father's I-485?",
+            "options": [
+              "$1,440 for each",
+              "$950 for each",
+              "No fee for derivatives",
+              "$1,440 for Amara and $950 for Tobi"
+            ],
+            "answer": 3,
+            "explanation": "The general I-485 fee is $1,440, with a reduced $950 fee for applicants under 14 filing with a parent's I-485. Always confirm fees in the current USCIS fee schedule before filing.",
+            "slideRef": 24
+          },
+          {
+            "type": "mc",
+            "prompt": "How should you respond to Brightline HR's note in Exhibit 2?",
+            "options": [
+              "Accept both; any I-485 edition and a company check are fine",
+              "Use only the 09/18/26 edition of Form I-485, and pay by ACH debit (Form G-1650) or credit card (Form G-1450) because checks are no longer accepted",
+              "Use the 08/28/24 edition, which is accepted during a grace period, but pay by credit card",
+              "Use the 09/18/26 edition, and send one money order instead of a check"
+            ],
+            "answer": 1,
+            "explanation": "Since September 18, 2026, USCIS accepts only the 09/18/26 edition of Form I-485, with no grace period. Payment is by Form G-1650 (ACH) or G-1450 (card); checks and money orders are not accepted.",
+            "slideRef": 24
+          }
+        ]
+      },
+      {
+        "id": "d3a3",
+        "title": "Reviewing Chidi's Asylum Filing and EAD Clock",
+        "minutes": 10,
+        "slideRefs": [
+          49,
+          51,
+          52,
+          56,
+          57
+        ],
+        "brief": "Daniel's brother Chidi filed Form I-589 on his own in August 2026, and the firm was retained on December 1, 2026. Atty. Alvarez asks you to review his filing for the one-year deadline and fees, calculate when he may file for an EAD, and flag anything in his history that could pause the EAD clock. Do not tell Chidi whether his claim is strong; that is for the attorney.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Asylum intake summary: Chidi Okafor",
+            "content": "Date of arrival in U.S.: February 14, 2026\nForm I-589 filed (affirmative, pro se): August 3, 2026\nI-589 asylum filing fee: $100 paid\nBasis stated on I-589: political opinion (opposition party organizer)\nHistory since filing:\n- Sept. 2026: moved from Houston to Dallas; asked USCIS to transfer his case to a new asylum office\n- Oct. 2026: missed his biometrics appointment (rescheduled)\n- Oct. 2026: USCIS receipt notice arrived three weeks after filing\nForm I-765: not yet filed\nClient question: 'Can I ask for a fee waiver for the work permit?'"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "Chidi arrived on February 14, 2026 and filed Form I-589 on August 3, 2026. How does this compare with the asylum filing deadline?",
+            "options": [
+              "He filed late; asylum must be filed within 90 days of arrival",
+              "He filed within the general one-year deadline from arrival",
+              "There is no filing deadline for affirmative asylum",
+              "He filed late; asylum must be filed within six months of arrival"
+            ],
+            "answer": 1,
+            "explanation": "Applicants generally must file Form I-589 within one year of arriving in the U.S., although exceptions exist. August 3, 2026 is within one year of February 14, 2026.",
+            "slideRef": 57
+          },
+          {
+            "type": "mc",
+            "prompt": "Under the rule in effect in December 2026, what is the earliest date Chidi may file Form I-765 under category (c)(8), assuming no applicant-caused delays?",
+            "options": [
+              "November 1, 2026",
+              "January 30, 2027",
+              "December 31, 2026 (150 days after filing)",
+              "August 3, 2027 (365 days after filing)"
+            ],
+            "answer": 2,
+            "explanation": "An applicant may file Form I-765 under (c)(8) 150 days after filing the asylum application, and is generally eligible for the EAD at 180 days. The DHS proposal to extend the wait to 365 days was not final as of December 2026.",
+            "slideRef": 56
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which events in Exhibit 1 are delays requested or caused by the applicant that you should flag for the attorney?",
+            "options": [
+              "Asking USCIS to transfer his case to a new asylum office after moving",
+              "Missing his biometrics appointment",
+              "The USCIS receipt notice arriving three weeks after filing",
+              "Filing Form I-589 within one year of arrival",
+              "Paying the $100 asylum filing fee"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Transferring a case to a new asylum office and missing a biometrics appointment are listed applicant-caused delays. A slow USCIS receipt notice is not caused by the applicant.",
+            "slideRef": 52
+          },
+          {
+            "type": "mc",
+            "prompt": "Chidi asks whether he can request a fee waiver for his first asylum-based work permit. What is the accurate information to pass along, with any follow-up questions routed to Atty. Alvarez?",
+            "options": [
+              "The initial asylum-based EAD fee is $560 and it cannot be waived",
+              "The initial asylum-based EAD is free",
+              "The initial EAD fee is $260 and can be waived on request",
+              "The initial EAD fee is $280 and can be waived for asylum applicants"
+            ],
+            "answer": 0,
+            "explanation": "Under H.R. 1, the initial asylum-based EAD costs $560 and a renewal $280, and neither can be waived.",
+            "slideRef": 56
+          },
+          {
+            "type": "mc",
+            "prompt": "Chidi's I-589 is based on political opinion. Which of these is NOT one of the five grounds for asylum?",
+            "options": [
+              "Religion",
+              "Membership in a particular social group",
+              "Nationality",
+              "Economic hardship in the home country"
+            ],
+            "answer": 3,
+            "explanation": "The five grounds are race, religion, nationality, membership in a particular social group, and political opinion. Economic hardship is not one of them.",
+            "slideRef": 51
+          }
+        ]
+      },
+      {
+        "id": "d3a4",
+        "title": "Preparing a Court Referral for Attorney Review",
+        "minutes": 10,
+        "slideRefs": [
+          58,
+          68,
+          69,
+          70
+        ],
+        "brief": "Chidi has brought in a USCIS notice referring his I-589 to immigration court without an interview, with a Form I-862 enclosed. He is anxious and asks what his options are. Prepare the referral for Atty. Alvarez: identify the documents correctly, pull the relief summary she asked for, and handle Chidi's questions without giving legal advice or predicting the outcome.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - USCIS referral notice (excerpt)",
+            "content": "Date: November 20, 2026\nApplicant: Chidi Okafor\nRe: Form I-589, Application for Asylum and for Withholding of Removal\nYour application has been referred to an immigration judge for adjudication in removal proceedings. This referral was made based on the record, without an interview.\nEnclosure: Form I-862, Notice to Appear"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "How should you log the Form I-862 enclosed with the referral?",
+            "options": [
+              "As an application Chidi must complete and return",
+              "As a Notice to Appear, a document initiated by the government that places him in proceedings",
+              "As a petition to establish a family relationship",
+              "As an approval of his asylum application"
+            ],
+            "answer": 1,
+            "explanation": "Form I-862 is the Notice to Appear. It is initiated by the government and is not an application form.",
+            "slideRef": 69
+          },
+          {
+            "type": "mc",
+            "prompt": "Chidi asks, 'How can they send me to court without interviewing me, and will I lose?' What is the best response?",
+            "options": [
+              "Tell him the referral is unlawful and will be cancelled",
+              "Tell him the referral means his case will be denied",
+              "Explain that since July 28, 2026 USCIS may refer some affirmative cases to court without an interview based on the record, and that Atty. Alvarez will discuss his options and chances with him",
+              "Tell him to refile Form I-589 with USCIS so he can get an interview"
+            ],
+            "answer": 2,
+            "explanation": "Since July 28, 2026, USCIS may refer some affirmative asylum cases to an immigration judge without an interview, based on the record. Predicting outcomes or choosing strategy is for the supervising attorney.",
+            "slideRef": 58
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Atty. Alvarez asks you to pull the course summary of defenses and relief in removal proceedings for her review. Which are listed?",
+            "options": [
+              "Asylum",
+              "Cancellation of removal",
+              "Adjustment of status through family or employment, if eligible",
+              "Waivers to overcome inadmissibility grounds",
+              "Refugee status through UNHCR",
+              "Form G-1593 remote telephone interview"
+            ],
+            "answer": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "The deportation defense options covered are asylum, cancellation of removal, adjustment of status, and waivers. Refugee status is applied for from outside the U.S., and Form G-1593 concerns remote asylum interviews.",
+            "slideRef": 70
+          },
+          {
+            "type": "mc",
+            "prompt": "For the relief summary, which requirements apply to cancellation of removal for a non-LPR?",
+            "options": [
+              "5 years as an LPR, 7 years of continuous residence and no aggravated felony",
+              "1 year of presence and a pending Form I-589",
+              "Proof of a U.S. job offer and an approved Form I-140",
+              "10 years of continuous physical presence, good moral character, and exceptional and extremely unusual hardship to a U.S. citizen or LPR spouse, parent or child"
+            ],
+            "answer": 3,
+            "explanation": "Non-LPR cancellation requires 10 years of continuous physical presence, good moral character, and exceptional and extremely unusual hardship to a qualifying relative. Whether any relief fits Chidi is the attorney's decision.",
+            "slideRef": 70
+          }
+        ]
+      },
+      {
+        "id": "d3a5",
+        "title": "Answering Daniel's Citizenship Question",
+        "minutes": 10,
+        "slideRefs": [
+          25,
+          72,
+          73
+        ],
+        "brief": "Daniel emails to ask how long after his green card he and Amara can become citizens, and whether a planned work assignment abroad could cause problems. Draft the factual points for Atty. Alvarez's reply: eligibility timing, how the absence is treated, what the tests involve, and the order of the naturalization process. Flag the travel question for the attorney.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Email from Daniel Okafor",
+            "content": "Hi team,\nOnce Amara and I get our green cards, how soon can we apply for citizenship? Brightline may send me to its London office for about 7 months in 2028. Would that affect anything? I also heard the civics test changed - what do I need to know?\nThanks,\nDaniel"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "Daniel and Amara will both be green card holders (neither is married to a U.S. citizen). How long must each be a lawful permanent resident before qualifying for naturalization?",
+            "options": [
+              "At least 5 years",
+              "At least 3 years",
+              "At least 1 year",
+              "At least 10 years"
+            ],
+            "answer": 0,
+            "explanation": "Applicants must be lawful permanent residents for at least 5 years, or 3 years if married to a U.S. citizen. Amara is married to an LPR, not a citizen, so the 5-year rule applies.",
+            "slideRef": 72
+          },
+          {
+            "type": "mc",
+            "prompt": "How is Daniel's planned 7-month absence treated for continuous residence?",
+            "options": [
+              "It has no effect because it is for work",
+              "It automatically breaks continuous residence and cannot be rebutted",
+              "It is presumed to break continuous residence, but the presumption can be rebutted; flag it for Atty. Alvarez",
+              "It breaks continuous residence only if it lasts more than 2 years"
+            ],
+            "answer": 2,
+            "explanation": "An absence of more than 6 months but less than 1 year is presumed to break continuous residence and can be rebutted. An absence of 1 year or more breaks it unless an approved Form N-470 preserves residence for certain work abroad.",
+            "slideRef": 25
+          },
+          {
+            "type": "mc",
+            "prompt": "Which description of the civics test is accurate for N-400s filed on or after October 20, 2025?",
+            "options": [
+              "10 questions asked; 6 correct to pass",
+              "Up to 20 questions asked from a bank of 128; 12 correct to pass",
+              "100 questions asked; 60 correct to pass",
+              "No civics test; only the English test"
+            ],
+            "answer": 1,
+            "explanation": "Applicants filing on or after October 20, 2025 take the 2025 civics test: up to 20 questions from a 128-question bank, with 12 correct needed to pass. The English test is unchanged.",
+            "slideRef": 72
+          },
+          {
+            "type": "order",
+            "prompt": "Put these steps in the correct order for Daniel's future naturalization.",
+            "items": [
+              "Hold LPR status for at least 5 years with continuous residence",
+              "File Form N-400 online ($710) or on paper ($760)",
+              "Attend the biometrics appointment",
+              "Attend the interview, including the English and civics tests"
+            ],
+            "explanation": "The applicant must first meet the permanent residency and continuous residence requirements, then file Form N-400, attend biometrics, and attend the interview with the English and civics tests.",
+            "slideRef": 73
+          }
+        ]
+      }
+    ]
+  },
+  "knowledgeCheck": [
+    {
+      "q": "A multinational company wants to transfer its senior executive from its overseas office to a permanent U.S. role. Which category and process fit best?",
+      "options": [
+        "EB-3 Skilled Worker; PERM, then Form I-140",
+        "EB-4 Special Immigrant; Form I-360",
+        "EB-1C Multinational Executive; Form I-140 with supporting evidence and no labor certification",
+        "EB-5 Investor; Form I-526"
+      ],
+      "answer": 2,
+      "explanation": "EB-1C covers multinational executives and managers. EB-1 is filed on Form I-140 with supporting evidence and needs no labor certification.",
+      "slideRef": 5
+    },
+    {
+      "q": "A religious worker coming to perform religious duties seeks a green card in the special immigrant category. Which form is filed?",
+      "options": [
+        "Form I-360",
+        "Form I-140",
+        "Form I-526E",
+        "Form I-129"
+      ],
+      "answer": 0,
+      "explanation": "EB-4 special immigrants, including religious workers, file Form I-360.",
+      "slideRef": 7
+    },
+    {
+      "q": "An investor plans to put money into a regional center project in a targeted employment area in 2026. Which minimum investment and form apply?",
+      "options": [
+        "$500,000; Form I-526",
+        "$1,050,000; Form I-829",
+        "$1,800,000; Form I-140",
+        "$800,000; Form I-526E"
+      ],
+      "answer": 3,
+      "explanation": "The minimum is $800,000 in a targeted employment area or infrastructure project ($1,050,000 otherwise), and regional-center investors file Form I-526E. Amounts adjust for inflation on January 1, 2027, so check before advising 2027 filers.",
+      "slideRef": 8
+    },
+    {
+      "q": "A client's I-485 has been pending 200 days and he has an offer for a similar job at a new company. Under INA 204(j), which condition is part of keeping his approved I-140 valid?",
+      "options": [
+        "The new employer must file a new PERM first",
+        "The new job must be in the same or similar occupational classification",
+        "The I-485 must have been pending at least one year",
+        "The client must return to his home country to consular process"
+      ],
+      "answer": 1,
+      "explanation": "Section 204(j) requires a same or similar occupational classification and an I-485 pending 180 days or more, plus no bars, admissibility or waiver eligibility, and favorable discretion.",
+      "slideRef": 11
+    },
+    {
+      "q": "An I-140 was filed by a company in which the beneficiary's uncle, a U.S. citizen, owns 10%. What does this mean for the I-485 package?",
+      "options": [
+        "Form I-485 Supplement A is required",
+        "No change; Form I-864 is never needed in employment cases",
+        "Form I-864, Affidavit of Support, is required",
+        "Form I-130 must be filed first"
+      ],
+      "answer": 2,
+      "explanation": "Form I-864 is required when the I-140 was filed by a U.S. citizen or LPR relative, or by a for-profit entity in which a relative holds 5% or more ownership.",
+      "slideRef": 18
+    },
+    {
+      "q": "A legal assistant is preparing an employment-based I-485 for a client who needs a medical exam. When must Form I-693 be submitted?",
+      "options": [
+        "With Form I-485; USCIS may reject an I-485 filed without it",
+        "At the green card interview",
+        "Only if USCIS issues a request for evidence",
+        "Within one year after filing the I-485"
+      ],
+      "answer": 0,
+      "explanation": "Since December 2, 2024, Form I-693 must be submitted with Form I-485, and USCIS may reject an I-485 filed without it.",
+      "slideRef": 19
+    },
+    {
+      "q": "In October 2026, a client hands you a completed I-485 on the 08/28/24 edition and a personal check for the fee. What should you tell the attorney?",
+      "options": [
+        "Both are acceptable through the end of 2026",
+        "The edition is fine, but the check must be a cashier's check",
+        "The check is fine, but the form must be re-signed",
+        "Only the 09/18/26 edition is accepted, and payment must be by Form G-1650 (ACH) or G-1450 (card)"
+      ],
+      "answer": 3,
+      "explanation": "Since September 18, 2026, USCIS accepts only the 09/18/26 edition of Form I-485 with no grace period, and checks are no longer accepted.",
+      "slideRef": 24
+    },
+    {
+      "q": "A client was the victim of a violent crime, suffered physical harm, and is helping police investigate. Which special visa is designed for this situation?",
+      "options": [
+        "R visa",
+        "U visa",
+        "D visa",
+        "P visa"
+      ],
+      "answer": 1,
+      "explanation": "The U visa protects victims of certain crimes who suffered mental or physical harm and will assist law enforcement.",
+      "slideRef": 29
+    },
+    {
+      "q": "An employer is preparing an H-1B petition. What must it obtain from the Department of Labor before filing Form I-129 with USCIS?",
+      "options": [
+        "A Labor Condition Application confirming it will pay the prevailing wage",
+        "An approved PERM labor certification",
+        "An approved Form I-140",
+        "A Form I-797 approval notice"
+      ],
+      "answer": 0,
+      "explanation": "The employer must obtain an LCA from DOL confirming it will pay the prevailing wage, then file Form I-129 with the LCA and other documentation.",
+      "slideRef": 33
+    },
+    {
+      "q": "An HR manager asks how H-1B cap selections are made now that registrations exceed the cap. What is accurate?",
+      "options": [
+        "Petitions are approved first-come, first-served until 65,000 is reached",
+        "Selection is purely random with no other factor",
+        "Selection is by lottery weighted by wage level, under a rule effective February 27, 2026",
+        "There is no annual cap for H-1B workers"
+      ],
+      "answer": 2,
+      "explanation": "The cap is 65,000 plus 20,000 for U.S. advanced degrees. Since the FY 2027 season, selection is weighted by wage level instead of purely random.",
+      "slideRef": 34
+    },
+    {
+      "q": "An employer client asks whether it must pay the $100,000 H-1B payment for a new petition. What should the legal assistant do?",
+      "options": [
+        "Confirm that every H-1B petition requires the payment",
+        "Confirm that the payment was permanently abolished",
+        "Tell the employer to include the payment to be safe",
+        "Explain that the payment is being challenged in court and route the question to the attorney to confirm current status before anyone advises the employer"
+      ],
+      "answer": 3,
+      "explanation": "The September 2025 proclamation's $100,000 payment has been blocked or vacated in federal court with an appeal pending. Its status must be confirmed with the attorney before advising.",
+      "slideRef": 37
+    },
+    {
+      "q": "An employer asks how long DOL review of its PERM application will take. What is the most accurate guidance for fall 2026?",
+      "options": [
+        "About two to three weeks",
+        "About 10 to 12 months, with audits adding more time; check the DOL FLAG processing-times page",
+        "Exactly 180 days in every case",
+        "A few days, because PERM is filed electronically"
+      ],
+      "answer": 1,
+      "explanation": "DOL analyst review averaged about 300 to 360 days in fall 2026, and audits add more. Check the live DOL FLAG processing-times page.",
+      "slideRef": 42
+    },
+    {
+      "q": "A client was granted asylum 18 months ago and wants to bring his wife and 17-year-old unmarried son to the U.S. What applies?",
+      "options": [
+        "He can file Form I-730 for both; it must be filed within two years of the asylum grant and has no filing fee",
+        "He must wait until he becomes a U.S. citizen",
+        "He files Form I-130 for $675",
+        "He can file Form I-730 only for his wife, because children are not eligible"
+      ],
+      "answer": 0,
+      "explanation": "Asylees can file Form I-730 for a spouse and unmarried children under 21, within two years of the grant unless humanitarian reasons justify an extension. There is no filing fee.",
+      "slideRef": 54
+    },
+    {
+      "q": "An asylum applicant filed Form I-589 120 days ago and has caused no delays. What can the legal assistant tell her about work authorization?",
+      "options": [
+        "She can file Form I-765 now for free",
+        "She must wait 365 days under the final DHS rule",
+        "She may file Form I-765 under (c)(8) at 150 days after filing; the initial fee is $560 and cannot be waived",
+        "Asylum applicants cannot receive work authorization until asylum is granted"
+      ],
+      "answer": 2,
+      "explanation": "An applicant may file Form I-765 150 days after filing and is generally eligible at 180 days. The 365-day proposal was not final as of December 2026, and the $560 initial fee cannot be waived.",
+      "slideRef": 56
+    },
+    {
+      "q": "A client filing Form I-589 in December 2026 asks what it will cost. What is accurate?",
+      "options": [
+        "There is no fee for asylum applications",
+        "A $560 fee, which can be waived",
+        "A one-time $1,440 fee",
+        "A $100 filing fee, plus an annual fee for each year the application stays pending; these fees cannot be waived"
+      ],
+      "answer": 3,
+      "explanation": "Since July 2025 Form I-589 carries a $100 filing fee plus an annual fee while pending ($102 for FY2026). These H.R. 1 fees cannot be waived; check the current status before advising.",
+      "slideRef": 57
+    },
+    {
+      "q": "A client's affirmative asylum case was referred to an immigration judge although she was never interviewed. What explains this?",
+      "options": [
+        "USCIS made a clerical error; the referral is void",
+        "Since July 28, 2026, USCIS may refer some affirmative cases to court without an interview, based on the record",
+        "All affirmative asylum cases now go to court without interviews",
+        "Her case was automatically denied"
+      ],
+      "answer": 1,
+      "explanation": "An interim final rule effective July 28, 2026 lets an asylum officer refer some cases without an interview when the applicant appears barred, ineligible, or not deserving of a discretionary grant. A legal challenge has been filed.",
+      "slideRef": 58
+    },
+    {
+      "q": "A client was granted asylum on March 1, 2026. When can she first apply for a green card?",
+      "options": [
+        "One year after the asylum grant, by filing Form I-485",
+        "Immediately upon the grant",
+        "Five years after the grant",
+        "One year after she first entered the U.S."
+      ],
+      "answer": 0,
+      "explanation": "Asylees may apply for a green card one year after being granted asylum. The one-year-after-admission rule applies to refugees.",
+      "slideRef": 59
+    },
+    {
+      "q": "A family living in a camp abroad asks how to seek refugee status in the U.S. What is accurate?",
+      "options": [
+        "They must enter the U.S. first and then file Form I-589",
+        "They file Form I-730 from abroad",
+        "They apply from outside the U.S. through UNHCR or a U.S. embassy; admissions are now limited, with an FY 2026 ceiling of 17,500",
+        "They file Form I-485 at a U.S. embassy"
+      ],
+      "answer": 2,
+      "explanation": "Refugees must be outside the U.S. and apply through UNHCR or a U.S. embassy. The FY 2026 refugee ceiling was raised to 17,500 in May 2026.",
+      "slideRef": 66
+    },
+    {
+      "q": "An LPR in removal proceedings has been an LPR for 6 years, has 8 years of continuous residence, and has no aggravated felony. For the attorney's review, which statement about LPR cancellation of removal is accurate?",
+      "options": [
+        "It requires 10 years of physical presence and extreme hardship to a relative",
+        "It is available only to non-LPRs",
+        "It requires an approved Form I-140",
+        "It requires 5 years as an LPR, 7 years of continuous residence and no aggravated felony, with no hardship showing"
+      ],
+      "answer": 3,
+      "explanation": "LPR cancellation requires 5 years as an LPR, 7 years of continuous residence, and no aggravated felony; no hardship showing is required. Whether to pursue it is the attorney's decision.",
+      "slideRef": 70
+    },
+    {
+      "q": "A green card holder married to a U.S. citizen for the last three years asks about naturalization. Which statement is accurate?",
+      "options": [
+        "She must wait 5 years as an LPR regardless of marriage",
+        "She may qualify after 3 years as an LPR, and must pass the English test and the 2025 civics test (12 of 20 correct)",
+        "She is exempt from the civics test because she is married to a citizen",
+        "She files Form N-648 as her naturalization application"
+      ],
+      "answer": 1,
+      "explanation": "The LPR period is 3 years if married to a U.S. citizen. Applicants must pass the English test and the 2025 civics test. Form N-400 is the application; N-648 is a disability exception certification.",
+      "slideRef": 72
+    }
+  ],
+  "takeaways": [
+    {
+      "prompt": "Chidi Okafor has received a Form I-862 after his asylum case was referred to immigration court, and he asks you which defense he should use. Explain how you respond and what you can do to support Atty. Alvarez.",
+      "modelAnswer": "I would tell Chidi that I cannot advise him on which defense to use or predict the outcome, and that Atty. Alvarez will discuss his options with him. Deportation defense involves legal strategy, and having an attorney in removal proceedings is crucial. I can support the attorney by logging the Form I-862 as the government's Notice to Appear, noting deadlines, and pulling the course summary of relief: asylum, cancellation of removal, adjustment of status, and waivers. I would also gather his documents, such as his I-589 and evidence of country conditions, for her review.",
+      "rubric": [
+        "States that the legal assistant does not give legal advice, choose strategy, or predict outcomes, and routes the question to Atty. Alvarez",
+        "Correctly identifies Form I-862 as the government-initiated Notice to Appear",
+        "Names at least two forms of relief covered (asylum, cancellation of removal, adjustment of status, waivers) as items for the attorney to evaluate",
+        "Describes concrete support tasks such as tracking deadlines or gathering documents and evidence"
+      ],
+      "slideRef": 68
+    },
+    {
+      "prompt": "A new colleague confuses asylees and refugees. Explain the key differences in where each applies, when each can work, and when each can apply for a green card.",
+      "modelAnswer": "Both asylees and refugees must show persecution or a well-founded fear of persecution based on race, religion, nationality, political opinion, or membership in a particular social group. An asylum seeker is already in the U.S. or seeking entry and files Form I-589, generally within one year of arrival. A refugee must be outside the U.S. and applies through UNHCR or a U.S. embassy. Refugees can work upon arrival, while asylum applicants may file for an EAD 150 days after filing. Asylees can apply for a green card one year after the grant; refugees one year after entering the U.S.",
+      "rubric": [
+        "Identifies location: asylum seekers are in the U.S. or at entry; refugees apply from outside the U.S. through UNHCR or a U.S. embassy",
+        "Distinguishes work authorization: refugees upon arrival; asylum applicants may file for an EAD at 150 days",
+        "States green card timing: asylees one year after the grant; refugees one year after entering the U.S.",
+        "Mentions the shared protected grounds or Form I-589 and its one-year filing deadline"
+      ],
+      "slideRef": 61
     }
   ]
 }
