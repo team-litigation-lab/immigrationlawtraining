@@ -41,7 +41,7 @@
      "w": 1200,
      "h": 142,
      "bg": "#da782e",
-     "style": "font-size:35px;font-weight:500;text-align:center;text-decoration:underline;text-decoration-thickness:2px;line-height:1.3;text-wrap:balance",
+     "style": "font-size:36px;font-weight:500;text-align:center;text-decoration:underline;text-decoration-thickness:2px;line-height:1.27;padding:0 40px",
      "html": "Form I-693, Report of Medical Examination and Vaccination Record, must be submitted with Form I-485 (required since Dec. 2, 2024); USCIS may reject an I-485 filed without it."
     }
    ]
@@ -82,12 +82,12 @@
    "patches": [
     {
      "x": 1136,
-     "y": 790,
-     "w": 26,
-     "h": 36,
+     "y": 788,
+     "w": 24,
+     "h": 38,
      "bg": "#2b2f42",
-     "style": "font-size:43px;font-weight:500;color:#fff;line-height:1;justify-content:flex-end;overflow:hidden;font-variant-numeric:lining-nums",
-     "html": "6"
+     "style": "display:block;padding:0",
+     "html": "<img src=\"data:image/png;base64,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\" style=\"display:block;margin-left:1px;width:22px;height:38px\">"
     }
    ]
   },
