@@ -1,0 +1,477 @@
+{
+  "day": 2,
+  "title": "Visas, Family-Based Immigration, Marriage Petitions and the K-1 Visa",
+  "subtitle": "Visa types and the application process, family preference green cards, the I-130 / I-485 / I-864 filings, marriage-based petitions, and fiancé(e) visas.",
+  "objective": "Gain an understanding of the different processes involved in Visa Consultation, Documentation, Filing, and Communication among stakeholders during the Immigration process.",
+  "learningOutcomes": [
+    "You will be able to tell immigrant, non-immigrant and special visas apart, and explain visa validity, duration of stay, waivers and common reasons for denial.",
+    "You will be able to place a relative in the correct family preference category (F1, F2A, F2B, F3, F4) and list the requirements for adjustment of status.",
+    "You will be able to put together a Form I-485 filing package for a principal applicant, including the supporting forms that apply only in some cases (I-601, I-212, I-508, I-485 Supplement A).",
+    "You will be able to collect and check the evidence a sponsor needs for Form I-864, Affidavit of Support, including when a Form I-864A is required.",
+    "You will be able to choose the right filing route for a marriage-based petition (concurrent I-130/I-485 or consular processing) and explain conditional residence and Form I-751.",
+    "You will be able to describe the K-1 fiancé(e) process from Form I-129F to marriage within 90 days and the post-marriage adjustment of status."
+  ],
+  "sections": [
+    {
+      "title": "Overview",
+      "start": 1,
+      "end": 3,
+      "summary": "Opens Training Day 2 and states its objective: understanding visa consultation, documentation, filing and communication among stakeholders. The agenda covers visas, the family-based process, the I-130, I-485 and I-864 processes, marriage-based petitions and the K-1 visa.",
+      "keyPoints": [
+        "The day is about process: consultation, documentation, filing and communication among stakeholders.",
+        "Agenda: About Visas; Family-Based Immigration Process; I-130, I-485 and I-864 Processes; Marriage-Based Petitions; K1 Visa."
+      ]
+    },
+    {
+      "title": "About Visas",
+      "start": 4,
+      "end": 12,
+      "summary": "Defines a visa, then sorts visas into non-immigrant, immigrant and special types. It walks through the visa application steps and the difference between validity and duration of stay, and covers visa waivers, exemptions and common challenges such as denials and changing regulations.",
+      "keyPoints": [
+        "A visa is an official document issued by embassies or consulates that grants a foreign national permission to enter, stay and sometimes work for a specific period. It does not guarantee entry, because border officers make the final decision.",
+        "Non-immigrant visas: tourist, business, student, work and transit. Immigrant visas: family-sponsored, employment-based and diversity (lottery).",
+        "The application process has six steps: determine visa type, complete the application, gather documentation, pay fees, schedule an interview, wait for approval.",
+        "Validity is the period in which the visa can be used. Duration of stay is how long the traveler may remain in the country. Overstaying can lead to fines, deportation or re-entry bans.",
+        "Applications are commonly denied for incomplete applications, missing supporting documents or previous immigration violations.",
+        "Policies change often, so staying current on regulations is essential for legal practitioners."
+      ]
+    },
+    {
+      "title": "Family-Based Green Cards and Adjustment of Status",
+      "start": 13,
+      "end": 22,
+      "summary": "Explains how relatives of U.S. citizens and lawful permanent residents obtain green cards through the family preference categories. It lists the requirements for adjustment of status inside the U.S., the routes to immigrant visa eligibility through Form I-130, the bars to adjustment, and the grounds of inadmissibility with their waivers.",
+      "keyPoints": [
+        "F1: unmarried sons and daughters (21 or older) of U.S. citizens. F2A: spouses and unmarried children under 21 of LPRs. F2B: unmarried sons and daughters (21 or older) of LPRs. F3: married sons and daughters of U.S. citizens. F4: siblings of U.S. citizens who are at least 21.",
+        "Adjustment generally requires being physically present in the U.S. after being inspected and admitted or inspected and paroled. An immigrant visa must be available, and the qualifying relationship to the I-130 petitioner must still exist.",
+        "Immigrant visa eligibility comes from an approved I-130, a pending I-130 that is later approved, or an I-130 filed together with the I-485.",
+        "Entry method or immigration violations can bar adjustment, particularly under INA Section 245(c).",
+        "The applicant must be admissible (INA 212(a)). For family preference immigrants, the labor certification ground (INA 212(a)(5)) does not apply.",
+        "Ineligible clients may seek a waiver (Form I-601) or permission to reapply after removal (Form I-212). Whether a waiver is available depends on the specific ground and the category the client is adjusting under."
+      ]
+    },
+    {
+      "title": "What to Submit: Form I-485 Package",
+      "start": 23,
+      "end": 28,
+      "summary": "Lists the documents a principal applicant submits with Form I-485, from the core form and identity documents to forms that apply only in some situations, and gives a reminder about filing fees.",
+      "keyPoints": [
+        "Core items: Form I-485; a copy of the Form I-797 receipt or approval notice for the I-130 (unless the I-130 is filed together with the I-485); two passport-style photos; a government-issued photo ID.",
+        "Identity and entry: birth certificate; passport page with the nonimmigrant visa and admission or parole stamp (if applicable); Form I-94 or the CBP admission/parole stamp. An electronic I-94 can be downloaded and printed.",
+        "Status and support: proof of continuous lawful status since arrival; Form I-864 or I-864EZ.",
+        "Form I-693 (medical exam) can be submitted with the I-485 or later, either by mail at USCIS request or in person at the interview.",
+        "Submit only if applicable: certified police and court records; Form I-601; Form I-212; J-1/J-2 documentation of the 2-year foreign residence requirement under INA 212(e) (see Form I-612); Form I-508 for A, G or E status; Form I-566; I-485 Supplement A for Section 245(i).",
+        "Every form with a filing fee needs the correct fee, unless the client is exempt or eligible for a fee waiver."
+      ]
+    },
+    {
+      "title": "Form I-864, Affidavit of Support",
+      "start": 29,
+      "end": 42,
+      "summary": "Covers Form I-864, which most family-based and some employment-based immigrants use to show they will not rely on government financial support. It explains where to file, fee basics, and the filing checklist of initial evidence for all sponsors and for particular sponsor situations.",
+      "keyPoints": [
+        "File using the USCIS Lockbox Filing Locations Chart for Certain Family-Based Forms, based on where the client lives. Check fees on the USCIS Fee Schedule page.",
+        "The filing checklist is a preparation tool. Do not submit it with the form. Send originals only if requested.",
+        "Foreign-language documents need a complete English translation and a translator's certification of accuracy and competence.",
+        "All sponsors: the latest federal tax return with W-2s, 1099s and schedules (or a statement explaining why none was filed). Three years of returns plus pay stubs from the last six months or an employer letter may be added.",
+        "Some sponsors: self-employed sponsors add Schedules C, D, E or F. Each contributing household member files a separate Form I-864A. Asset documentation must show location, ownership, acquisition date, value and any liens.",
+        "Proof of sponsor status: a U.S. citizen gives a birth certificate, passport or Certificate of Naturalization or Citizenship. An LPR gives a copy of both sides of Form I-551.",
+        "The client gives the completed form and documents to the sponsored immigrant, who submits them with Form OF-230 or Form I-485."
+      ]
+    },
+    {
+      "title": "Marriage-Based Petitions",
+      "start": 43,
+      "end": 52,
+      "summary": "Explains how U.S. citizens and LPRs sponsor foreign spouses: eligibility, the I-130 with adjustment of status or consular processing, the required documentation, conditional residence, and supplementary options such as the K-3 visa and following-to-join benefits.",
+      "keyPoints": [
+        "The couple must be legally married (common-law marriages are accepted in certain states), and at least one spouse must be a U.S. citizen or LPR.",
+        "U.S. citizen petitioner, spouse in the U.S.: file the I-130 and I-485 together. U.S. citizen petitioner, spouse abroad: file the I-130, then consular processing. LPR petitioner, spouse in the U.S.: file the I-130, then the I-485 once a visa number is available.",
+        "Required documents: signed I-130 with fee, civil marriage certificate, all prior divorce, death or annulment records, passport-style photos of both spouses, evidence of legal name changes, and evidence of a bona fide marriage.",
+        "Marriage less than two years old when permanent residence is granted means conditional residence. Both spouses jointly file Form I-751 to remove conditions (Form I-90 does not apply).",
+        "A U.S. citizen's spouse may seek a K-3 visa through Form I-129F while the I-130 is processed. This is optional.",
+        "Following-to-join lets a spouse or children avoid a separate I-130. File Form I-824 with copies of the original petition, the I-797 and the I-551."
+      ]
+    },
+    {
+      "title": "K-1 Fiancé(e) Visa",
+      "start": 53,
+      "end": 61,
+      "summary": "Describes the K-1 visa, which lets a U.S. citizen's foreign fiancé(e) enter the U.S. to marry. It covers Form I-129F, eligibility, USCIS and consular processing, entry and the 90-day marriage window, post-marriage adjustment, K-2 visas for children, and conditional residency.",
+      "keyPoints": [
+        "The U.S. citizen files Form I-129F, Petition for Alien Fiancé(e), to obtain a K-1 nonimmigrant visa.",
+        "Eligibility: a genuine intent to marry within 90 days of arrival, both parties legally free to marry, and at least one in-person meeting within the two years before filing (with exceptions for extreme hardship or cultural practices).",
+        "Steps: file the I-129F; USCIS reviews it and may issue a request for evidence; USCIS approves or denies with reasons; the approved petition goes to the DOS National Visa Center and then to the embassy or consulate.",
+        "Consular stage: Form DS-160, medical exam and interview. Required documents include the I-797 approval notice, a valid passport and evidence of the relationship.",
+        "After marriage, the couple files Form I-485 with Form I-864. The fiancé(e)'s children may qualify for K-2 visas.",
+        "Several agencies take part (USCIS, DOS, CBP), with background and security checks using fingerprints and biographic information at each stage."
+      ]
+    },
+    {
+      "title": "Wrap-up",
+      "start": 62,
+      "end": 66,
+      "summary": "Summarizes the legal framework of family unity, the complexity of the process, the importance of proving a bona fide marriage, and the post-marriage steps. The deck closes with questions and thanks.",
+      "keyPoints": [
+        "U.S. law values family unity, so citizens and LPRs can sponsor spouses and fiancé(e)s.",
+        "The paperwork is detailed. Meeting every requirement avoids delays and denials.",
+        "Proving the relationship is genuine is essential.",
+        "After marriage, additional applications, including financial sponsorship, are needed to adjust status."
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Visa", "definition": "An official document issued by a country's government, through its embassies or consulates, that grants a foreign national permission to enter, stay and sometimes work in that country for a specific period. It does not guarantee entry." },
+    { "term": "Non-immigrant visa", "definition": "A temporary visa, such as a tourist, business, student, work or transit visa." },
+    { "term": "Immigrant visa", "definition": "A visa for permanent immigration: family-sponsored, employment-based or diversity (lottery) visas." },
+    { "term": "Validity vs. duration of stay", "definition": "Validity is the period during which a visa can be used. Duration of stay is how long the traveler may remain in the country on that visa." },
+    { "term": "Adjustment of status", "definition": "Applying for lawful permanent residence from inside the United States with Form I-485, generally after being inspected and admitted or inspected and paroled." },
+    { "term": "Form I-130", "definition": "Petition for Alien Relative. A U.S. citizen or LPR files it to establish the qualifying family relationship." },
+    { "term": "Form I-485", "definition": "Application to Register Permanent Residence or Adjust Status." },
+    { "term": "Form I-864 / I-864A", "definition": "I-864 is the Affidavit of Support Under INA Section 213A, which shows the immigrant has adequate financial support. I-864A is completed by each household member whose income or assets are used to qualify." },
+    { "term": "Form I-797", "definition": "Notice of Action from USCIS, issued as a receipt notice or an approval notice." },
+    { "term": "Form I-94", "definition": "Arrival/Departure Record showing admission or parole. It can be downloaded and printed when CBP issued it electronically." },
+    { "term": "Form I-693", "definition": "Report of Medical Examination and Vaccination Record. It can be filed with the I-485 or later." },
+    { "term": "Form I-601 / Form I-212", "definition": "I-601 is the Application for Waiver of Grounds of Inadmissibility. I-212 is the Application for Permission to Reapply for Admission after Deportation or Removal." },
+    { "term": "Conditional residence / Form I-751", "definition": "A spouse whose marriage is less than two years old when permanent residence is granted receives conditional status. Both spouses jointly file Form I-751 to remove the conditions." },
+    { "term": "K-1 visa / Form I-129F", "definition": "The K-1 is a nonimmigrant fiancé(e) visa that lets a U.S. citizen's fiancé(e) enter to marry within 90 days. It is requested with Form I-129F, Petition for Alien Fiancé(e)." },
+    { "term": "Following-to-join", "definition": "A benefit that lets the spouse or children of a new permanent resident obtain status without a separate I-130 or waiting for a visa number. It is requested in the U.S. with Form I-824." }
+  ],
+  "slides": [
+    { "n": 1, "title": "Immigration Law - Training Day 2", "text": "Title slide: Immigration Law, Training Day 2, Legal Support Help. The background shows a U.S. flag and wooden letters spelling VISA." },
+    { "n": 2, "title": "Objective", "text": "Gain an understanding of the different processes involved in Visa Consultation, Documentation, Filing, and Communication among stakeholders during the Immigration process. The image shows a passport, a visa approval form and a U.S. flag." },
+    { "n": 3, "title": "Training Agenda", "text": "Agenda: About Visas; Family-Based Immigration Process; I-130, I-485, and I-864 Processes; Marriage Based Petitions; K1 Visa." },
+    { "n": 4, "title": "Introduction", "text": "A visa is an official document issued by a country's government that grants a foreign national permission to enter, stay, and sometimes work in that country for a specific period. Issued by embassies or consulates. Required for international travel, employment, study, or immigration. May be stamped in a passport or issued electronically. A visa does not guarantee entry; immigration officers at the border make the final decision." },
+    { "n": 5, "title": "Introduction (continued)", "text": "Visas are a critical component of international travel, allowing individuals to enter and reside in foreign countries for various purposes. Understanding the types of visas, the application process, and related regulations is essential for anyone navigating immigration. Proper preparation and knowledge can significantly enhance the chances of a successful visa application and a positive travel experience." },
+    { "n": 6, "title": "Types of Visas - Non-Immigrant Visas", "text": "Tourist visas: for leisure travel and tourism. Business visas: for attending meetings, conferences, or conducting business activities. Student visas: for studying at an accredited educational institution. Work visas: for individuals seeking employment in a foreign country. Transit visas: for passing through a country to reach a final destination." },
+    { "n": 7, "title": "Types of Visas - Immigrant Visas", "text": "Family-sponsored visas: for relatives of citizens or permanent residents. Employment-based visas: for individuals with job offers or skills in demand. Diversity visas: issued through lottery systems to promote immigration from underrepresented countries." },
+    { "n": 8, "title": "Types of Visas - Special Visas", "text": "Special Visa Upon Arrival (SEVUA): for foreign nationals who wish to engage in business or investment activities in the Philippines. Special Employment Visa for Offshore Banking Units (OBUs) in the Philippines. Special Visa under EO 22 (as amended by R.A. 875): special visas for foreign investors and their immediate family members. Special Visa for Employment Generation (SVEG): encourages foreign investment and job creation in the Philippines through a streamlined visa process." },
+    { "n": 9, "title": "Visa Application Process", "text": "Checklist: Determine Visa Type; Complete Application; Gather Documentation; Pay Fees; Schedule an Interview; Wait for Approval." },
+    { "n": 10, "title": "Visa Validity and Duration", "text": "Validity: the period during which the visa is valid for use. It is indicated on the visa and can range from a few months to several years. Duration of stay: how long a traveler can stay in the country on that visa. Overstaying can result in penalties, including fines, deportation, or bans on re-entry." },
+    { "n": 11, "title": "Visa Waivers and Exemptions", "text": "Visa waiver programs: some countries have agreements allowing citizens of certain nations to travel without a visa for short stays. These programs often require travelers to meet specific criteria. Exemptions: certain categories of travelers, such as diplomats or specific nationalities, may be exempt from visa requirements for short visits." },
+    { "n": 12, "title": "Challenges and Considerations", "text": "Denials: visa applications can be denied for incomplete applications, lack of supporting documents, or previous immigration violations. Changing regulations: immigration policies and visa requirements change frequently, so staying informed is essential for travelers and legal practitioners. Legal assistance: individuals may benefit from consulting immigration attorneys or experts." },
+    { "n": 13, "title": "Green Card for Family Preference Immigrants", "text": "U.S. immigration law lets certain noncitizens who are family members of U.S. citizens and lawful permanent residents obtain lawful permanent residency (a Green Card) through designated family connections. Spouses, minor children, and parents of U.S. citizens should see the Green Card for Immediate Relatives of U.S. Citizens page for how to apply." },
+    { "n": 14, "title": "Green Card for Immediate Relatives of a US Citizen (Preference Categories)", "text": "First Preference (F1): unmarried sons and daughters (21 and older) of U.S. citizens. Second Preference (F2A): spouses and children (unmarried, under 21) of lawful permanent residents. Second Preference (F2B): unmarried sons and daughters (21 and older) of lawful permanent residents. Third Preference (F3): married sons and daughters of U.S. citizens. Fourth Preference (F4): siblings of U.S. citizens (if the citizen is at least 21)." },
+    { "n": 15, "title": "Requirements for Status Adjustment", "text": "To qualify for a Green Card as a family preference immigrant while residing in the U.S., the client must: have properly filed the application to register permanent residence or adjust status (the slide labels it Form I-140); have been inspected and admitted or paroled; be physically present in the U.S. when filing the I-485; be eligible to receive an immigrant visa; have an immigrant visa available when the I-485 is filed and decided; and still have the relationship to the I-130 petitioner." },
+    { "n": 16, "title": "Requirements for Status Adjustment (continued)", "text": "None of the bars to adjusting status apply to the client. The client qualifies for LPR status or is eligible for a waiver or other relief. The client merits a favorable exercise of USCIS discretion because the positive factors outweigh the negatives. Links: The Visa Bulletin; Adjustment of Status Filing Charts; Visa Availability and Priority Dates; USCIS Policy Manual." },
+    { "n": 17, "title": "Requirements for Status Adjustment - Inspected and Admitted or Paroled", "text": "To qualify for adjustment of status, you typically need to be physically present in the U.S. after being inspected and admitted or inspected and paroled by an immigration officer. There are a few specific exceptions. See USCIS Policy Manual Volume 7, Adjustment of Status, Part B, Chapter 2, Section A." },
+    { "n": 18, "title": "Eligibility to receive an Immigrant Visa", "text": "Three routes: 1) an approved Form I-130 filed on the client's behalf; 2) an outstanding Form I-130 that is eventually approved; 3) a Form I-130 (ultimately approved) filed together with the Form I-485." },
+    { "n": 19, "title": "Bars to Adjustment", "text": "A client may be ineligible for adjustment of status because of their entry method or violations of immigration law, particularly if barred under INA Section 245(c). For more information, see USCIS Policy Manual Volume 7, Adjustment of Status, Part B, 245(a) Adjustment." },
+    { "n": 20, "title": "Grounds of Inadmissibility", "text": "To qualify for a Green Card, you must be admissible to the U.S.; see INA 212(a) for the full list of inadmissibility grounds. In general, USCIS can only approve the application if no ground of inadmissibility applies. For family preference immigrants, the labor certification ground (INA 212(a)(5)) does not apply." },
+    { "n": 21, "title": "Grounds of Inadmissibility - Waivers", "text": "If the client is ineligible, the law may permit a waiver of inadmissibility or other relief. See Form I-601, Application for Waiver of Grounds of Inadmissibility, and Form I-212, Application for Permission to Reapply for Admission into the U.S. after Deportation or Removal. If a waiver or relief is granted, USCIS may approve the Green Card application, provided other eligibility criteria are met." },
+    { "n": 22, "title": "Grounds of Inadmissibility - Availability of Relief", "text": "The availability of a waiver or other relief depends on the specific grounds of inadmissibility and the category the client is adjusting under. Eligibility criteria differ. See USCIS Policy Manual Volume 8 (Admissibility) and Volume 9 (Waivers)." },
+    { "n": 23, "title": "What to Submit - Principal Applicant (1)", "text": "Form I-485, Application to Register Permanent Residence or Adjust Status. Copy of the Form I-797 approval or receipt notice for the I-130 filed on your behalf (unless filing the I-485 together with the I-130). Two passport-style photographs. Copy of government-issued photo ID. Applies when the client is the named principal applicant in a Form I-130." },
+    { "n": 24, "title": "What to Submit - Principal Applicant (2)", "text": "Copy of the client's birth certificate. Copy of the passport page with the nonimmigrant visa (if applicable). Copy of the passport page with the admission or parole stamp issued by a U.S. immigration officer (if applicable). Copy of Form I-94 Arrival/Departure Record or the CBP admission or parole stamp on the travel document (if applicable). If CBP issued the record electronically, it may be downloaded and printed." },
+    { "n": 25, "title": "What to Submit - Principal Applicant (3)", "text": "Proof of the client's continuous lawful status since arriving in the U.S. Copy of the passport page showing the admission or parole stamp (if applicable). Form I-864, Affidavit of Support Under INA Section 213A, or Form I-864EZ. Electronic CBP records may be downloaded and printed." },
+    { "n": 26, "title": "What to Submit - Principal Applicant (4)", "text": "Form I-693, Report of Medical Examination and Vaccination Record, can be submitted with Form I-485 or later, either by mail on USCIS request or in person at the interview. Certified police and court records of criminal charges, arrests, or convictions (if applicable). Form I-601, waiver application for inadmissibility (if applicable)." },
+    { "n": 27, "title": "What to Submit - Principal Applicant (5)", "text": "Form I-212, Application for Permission to Reapply for U.S. Admission After Deportation or Removal (if applicable). Documentation of past or present J-1 or J-2 status, including proof of compliance with, or a waiver of, the 2-year foreign residence requirement under INA 212(e); see Form I-612. Form I-508, Request for Waiver of Certain Rights, Privileges, Exemptions and Immunities, if you hold A, G, or E nonimmigrant status." },
+    { "n": 28, "title": "What to Submit - Principal Applicant (6)", "text": "Form I-566 is used for employment authorization or status changes for A, G, or NATO dependents. Form I-485 Supplement A, Adjustment of Status Under Section 245(i) (if applicable). Note: certain forms, including Form I-485, have a filing fee. Submit the correct fee for each form unless the client is exempt or eligible for a fee waiver; see the Filing Fees and Fee Schedule pages and the I-485 instructions." },
+    { "n": 29, "title": "I-864, Affidavit of Support Under Section 213A of the INA", "text": "Most family-based immigrants and some employment-based immigrants use this form to show they have adequate means of financial support and are not likely to rely on the U.S. government for financial support (Instructions for Form I-864). Where to file: see the USCIS Lockbox Filing Locations Chart for Certain Family-Based Forms for the address based on where the client lives." },
+    { "n": 30, "title": "I-864 - Filing Fee", "text": "To find the filing fee for Form I-864, visit the USCIS Fee Schedule page. Outside the U.S.: no fee when submitted to USCIS or the Department of State. Within the U.S.: a fee is required when submitted to the Department of State; check their website for details." },
+    { "n": 31, "title": "I-864 - Filing Checklist: Remember", "text": "Filing checklist for required initial evidence. Remember: do not submit this checklist with Form I-864. It is an optional preparation tool and does not replace legal requirements. Review all documents before submission and only send originals if requested." },
+    { "n": 32, "title": "I-864 - Filing Checklist: Translations", "text": "Remember: when submitting foreign-language documents, provide a complete English translation and a certification from the translator confirming accuracy and competence." },
+    { "n": 33, "title": "I-864 - Evidence for All Sponsors", "text": "For all sponsors: a complete copy of the federal income tax return is required, including Wage and Tax Statements for the latest year. If not filed, provide a statement explaining why. Include copies of all Form 1099s, schedules, and documentation of reported income. You may submit this for the last three tax years, along with pay stubs from the last six months or a letter from the employer, to help qualify." },
+    { "n": 34, "title": "I-864 - Evidence for Some Sponsors (1)", "text": "Self-employed individuals should submit a copy of Schedule C, D, E, or F from their latest federal tax return to verify business income. If sponsoring multiple immigrants on the same affidavit of support, photocopies of the original affidavit for additional immigrants are acceptable, and supporting documentation is not required." },
+    { "n": 35, "title": "I-864 - Evidence for Some Sponsors (2)", "text": "U.S. armed forces or Coast Guard clients sponsoring a spouse or child using 100% of the Federal Poverty Guidelines must verify active military status. A separate Form I-864A is needed for each contributing household member if their income is used to qualify. An intending immigrant completes Form I-864A only if their spouse and/or children are immigrating as well." },
+    { "n": 36, "title": "I-864 - Evidence for Some Sponsors (3)", "text": "Provide residency evidence and relationship documentation for all household members, especially non-immigrants and those not listed as dependents on the latest tax return. Submit proof of the intending immigrant's continued employment if their income is being used." },
+    { "n": 37, "title": "I-864 - Evidence for Some Sponsors (4)", "text": "Federal income tax returns, W-2s, and 1099s for all household members for the most recent tax year, or proof of exemption; up to three years may be provided to help qualify. Documentation for assets used to qualify, including location, ownership, acquisition date, and value, along with proof of any liens or liabilities on those assets." },
+    { "n": 38, "title": "I-864 - Evidence for Some Sponsors (5)", "text": "Each household member using non-immigrant assets must complete a separate Form I-864A. Joint sponsors, substitute sponsors, or relatives of employment-based immigrants must prove U.S. citizenship, lawful permanent resident status, or U.S. national status." },
+    { "n": 39, "title": "I-864 - Evidence for Some Sponsors (6)", "text": "U.S. citizens or nationals must provide a copy of one of the following: birth certificate; passport; Certificate of Naturalization or Citizenship. Lawful permanent residents must submit a copy of both sides of their Form I-551 (Permanent Resident Card or Green Card)." },
+    { "n": 40, "title": "I-864 - Legal Guardian", "text": "If a legal guardian signs Form I-864 for the client, the guardian must present documentation confirming their appointment as legal guardian of the client's estate, and a copy of the court or agency order that explicitly permits the guardian to provide their income and assets for the support of the sponsored immigrant." },
+    { "n": 41, "title": "I-864 - Special Instruction", "text": "Instruct the client to provide the completed form and supporting documents to the sponsored immigrant for submission with Form OF-230 or Form I-485. If issued by the National Visa Center, the client should follow the provided guidelines." },
+    { "n": 42, "title": "I-864 - Helpful Links", "text": "Helpful links: Tips for Filing Form I-864, Affidavit of Support Under Section 213A of the INA; How Do I Financially Sponsor Someone Who Wants to Immigrate? (PDF); Completing Form I-864 for Immigrant Visa Cases Filed with the Department of State; Form I-864P, 2024 HHS Poverty Guidelines for Affidavit of Support; Public Charge Resources." },
+    { "n": 43, "title": "Marriage-Based Petitions", "text": "Marriage-based petitions allow U.S. citizens or lawful permanent residents to sponsor foreign national spouses for immigration benefits, mainly a green card. Eligibility criteria: marital status, meaning the couple must be legally married (common-law marriages are accepted in certain states); citizenship, meaning at least one spouse must be a U.S. citizen or lawful permanent resident." },
+    { "n": 44, "title": "Marriage-Based Petitions - Types of Petitions", "text": "Types of petitions: Form I-130, Petition for Alien Relative; Adjustment of Status (for spouses in the U.S.); Consular Processing (for spouses outside the U.S.)." },
+    { "n": 45, "title": "Marriage-Based Petitions - Supporting Documents", "text": "Proof of U.S. citizenship or LPR status (e.g., birth certificate, passport). Marriage certificate. Evidence of a bona fide marriage (joint bank statements, photos, etc.). Affidavit of support (Form I-864) to demonstrate financial support." },
+    { "n": 46, "title": "Marriage-Based Petitions - How to Apply", "text": "U.S. citizen petitioner, spouse in the U.S. (lawful admission or parole): submit Form I-130 alongside Form I-485 simultaneously. U.S. citizen petitioner, spouse outside the U.S.: file I-130; once approved it is forwarded for consular processing. LPR petitioner, spouse in the U.S.: file I-130, then file I-485 after a visa number becomes available. LPR petitioner, spouse outside the U.S.: file I-130; when approved and a visa is available, consular processing. Note: unless a petition or labor certification was pending before April 30, 2001, the beneficiary must have continuously maintained lawful status to adjust." },
+    { "n": 47, "title": "Marriage-Based Petitions - Required Documentation", "text": "To complete the process, the petitioner must submit: Form I-130, Petition for Alien Relative (signed, with fee); the client's civil marriage certificate copy; copies of all divorce decrees, death certificates, or annulment decrees; passport-style photos of the client and spouse; evidence of legal name changes for both (e.g., marriage certificates, divorce decrees, court judgments, adoption decrees)." },
+    { "n": 48, "title": "Marriage-Based Petitions - Proof of U.S. Citizenship", "text": "If the client is a U.S. citizen, demonstrate status with a copy of one of: valid U.S. passport; U.S. birth certificate; Consular Report of Birth Abroad; Naturalization Certificate; Certificate of Citizenship." },
+    { "n": 49, "title": "Marriage-Based Petitions - Proof of Permanent Residence", "text": "If the client is a green card holder (permanent resident), they must demonstrate status with a copy (front and back) of Form I-551 (Green Card), or a copy of the foreign passport bearing a stamp showing temporary evidence of permanent residence." },
+    { "n": 50, "title": "Marriage-Based Petitions - Conditional Residence", "text": "If a client has been married for less than two years when their spouse is granted permanent resident status, the spouse receives conditional permanent resident status. To lift the conditions, both spouses must jointly apply using Form I-751, Petition to Remove Conditions of Residence. Form I-90, Application to Replace Permanent Resident Card, does not apply here. Check petition status on the My Case Status page." },
+    { "n": 51, "title": "Supplementary Details - K-3 Visa", "text": "Can a client's spouse reside in the U.S. while the visa petition is under review? If a U.S. citizen files Form I-130, the spouse can apply for a K-3 visa to live and work in the U.S. during processing. Form I-129F can be filed for this, but it is not mandatory; the spouse may wait abroad for immigrant visa processing. The K-3 offers an additional entry option. See the K-3/K-4 Nonimmigrant Visas page." },
+    { "n": 52, "title": "Supplementary Details - Following-to-Join Benefits", "text": "Clients whose spouses or children did not receive permanent residency at the same time may qualify for follow-to-join benefits. This avoids filing a separate Form I-130 and waiting for a visa number. The U.S. consulate can be notified of the client's permanent residency so the spouse and/or children can apply for an immigrant visa. Forced marriage resources are linked." },
+    { "n": 53, "title": "Supplementary Details - Following-to-Join Requirements", "text": "Spouse and children may qualify if the relationship existed when the client became a permanent resident and still exists, and the client received an immigrant visa or adjusted status in a preference category. After adjusting in the U.S., submit: Form I-824; copy of the original petition or application; copy of Form I-797 for it; copy of Form I-551. If the immigrant visa was received overseas, contact the National Visa Center (NVC) for follow-to-join information." },
+    { "n": 54, "title": "Visas for Fiancé(e)s of U.S. Citizens", "text": "Visas for fiancé(e)s of U.S. citizens primarily involve the K-1 visa, which allows a foreign national fiancé(e) to enter the United States to marry their U.S. citizen partner." },
+    { "n": 55, "title": "Visas for Fiancé(e)s - Form I-129F", "text": "To bring their foreign fiancé(e) to the U.S. for marriage, a U.S. citizen must file Form I-129F, Petition for Alien Fiancé(e), to obtain a K-1 nonimmigrant visa, also known as a fiancé(e) visa." },
+    { "n": 56, "title": "Visas for Fiancé(e)s - Eligibility Requirements", "text": "The U.S. citizen and fiancé(e) must have a genuine intention to marry within 90 days of the fiancé(e)'s arrival. Both must be legally free to marry (no existing marriages). The couple must have met in person at least once within the two years before filing, with some exceptions for extreme hardship or cultural practices." },
+    { "n": 57, "title": "Visas for Fiancé(e)s - Eligibility Requirements (repeat)", "text": "Repeat of the previous slide: genuine intent to marry within 90 days of arrival; both parties legally free to marry; met in person at least once within two years before filing, with exceptions for extreme hardship or cultural practices." },
+    { "n": 58, "title": "Visas for Fiancé(e)s - USCIS and Consular Processing", "text": "USCIS processing: after approval, the petition is sent to the National Visa Center (NVC) and then forwarded to the U.S. embassy or consulate in the fiancé(e)'s home country. Consular processing: the fiancé(e) completes a visa application (Form DS-160), undergoes a medical exam, and attends an interview at the embassy or consulate. Required documents include the approval notice (Form I-797), a valid passport, and evidence of the relationship." },
+    { "n": 59, "title": "Steps to bring the fiance to the US", "text": "1) File Form I-129F, Petition for Alien Fiancé(e), per the form instructions; it asks USCIS to recognize the relationship. 2) USCIS reviews the I-129F and documents; a request for additional evidence may be mailed. 3) USCIS assesses eligibility and approves, or gives reasons for denial. 4) USCIS sends the approved I-129F to the DOS National Visa Center. Multiple agencies (USCIS, DOS, CBP) are involved, with background and security checks at each stage using fingerprints and biographic information." },
+    { "n": 60, "title": "Visas for Fiancé(e)s - Entering the U.S. and Post-Marriage Steps", "text": "Entering the U.S.: once the K-1 visa is issued, the fiancé(e) can enter the U.S. and must marry the U.S. citizen within 90 days. Post-marriage steps: the couple should file Form I-485 to apply for a green card, including Form I-864 (Affidavit of Support) to demonstrate financial support." },
+    { "n": 61, "title": "Additional Considerations", "text": "Children: the fiancé(e)'s children may be eligible for K-2 visas, allowing them to enter the U.S. with the K-1 holder. Conditional residency: if the marriage is less than two years old when the green card is approved, the foreign spouse receives conditional residency and the couple must later file Form I-751 to remove conditions. Legal assistance: our expertise helps clients navigate the process." },
+    { "n": 62, "title": "Summary", "text": "Legal framework: the U.S. immigration system recognizes family unity, allowing citizens and LPRs to sponsor spouses or fiancé(e)s. Process complexity: the processes involve detailed paperwork, supporting documents, and potential interviews, so ensure all requirements are met to avoid delays or denials. Bona fide marriage: couples should be prepared to prove their marriage or engagement is genuine." },
+    { "n": 63, "title": "Summary - Post-Marriage Steps", "text": "Post-marriage steps: after marriage, additional applications must be filed to adjust status or obtain a green card, including financial sponsorship." },
+    { "n": 64, "title": "Questions?", "text": "Closing slide inviting questions. It shows the Legal Support Help logo and people draped in a U.S. flag." },
+    { "n": 65, "title": "Thank You!!", "text": "Thank-you slide with the Legal Support Help logo and a woman holding a U.S. flag." },
+    { "n": 66, "title": "Legal Support Help", "text": "Closing slide showing the Legal Support Help logo." }
+  ],
+  "lab": {
+    "title": "Practice Lab: Assembling a Concurrent Marriage-Based Filing",
+    "role": "Legal assistant at a U.S. immigration law firm, preparing a marriage-based green card case for attorney review",
+    "scenario": "Daniel Whitfield, a U.S. citizen born in Ohio, married Ana Lucia Ferreira, a Brazilian national, eight months ago in a civil ceremony in Columbus. Ana entered the United States on a B-2 tourist visa. A CBP officer inspected and admitted her at Miami International Airport, and her electronic I-94 shows that admission. Ana was previously married in Brazil, and that marriage ended in divorce. Her divorce decree and birth certificate are in Portuguese. Daniel works full-time as a warehouse supervisor. His mother, Carol Whitfield, lives with the couple and is willing to have her pension income counted toward the Affidavit of Support. Ana has no criminal history, has never been removed from the United States, and has never held J-1 status. The supervising attorney has confirmed the couple qualifies and wants you to assemble the filing package, find missing evidence, and draft client communications. Use the intake notes and the document log to complete each task.",
+    "exhibits": [
+      {
+        "label": "Exhibit A - Client intake notes",
+        "content": "Petitioner: Daniel Whitfield, U.S. citizen by birth (Ohio). Holds a valid U.S. passport.\nBeneficiary: Ana Lucia Ferreira, citizen of Brazil.\nEntry: B-2 visa; inspected and admitted by CBP in Miami; electronic I-94 available.\nCurrent location: Columbus, Ohio (with petitioner).\nMarriage: civil ceremony in Columbus, 8 months ago.\nPrior marriages: Ana divorced in Brazil (decree in Portuguese). Daniel never previously married.\nHousehold: Daniel, Ana, and Daniel's mother Carol (pension income; not listed as a dependent on Daniel's tax return).\nPetitioner income: W-2 employee; filed federal taxes for each of the last three years.\nCriminal / removal history: none reported for either spouse."
+      },
+      {
+        "label": "Exhibit B - Document log (received to date)",
+        "content": "RECEIVED:\n- Copy of Daniel's U.S. passport bio page\n- Civil marriage certificate (Ohio)\n- Ana's Brazilian passport incl. B-2 visa page and admission stamp\n- Ana's birth certificate (Portuguese, no translation)\n- Ana's divorce decree (Portuguese, no translation)\n- Daniel's most recent federal tax return (no W-2 attached)\n- 3 joint bank statements, 12 couple photos\n\nNOT YET RECEIVED:\n- Passport-style photos\n- Printed I-94\n- Pay stubs / employer letter\n- Carol's tax return and proof of residence\n- Medical exam (I-693)"
+      }
+    ],
+    "tasks": [
+      {
+        "type": "mc",
+        "prompt": "Ana is a U.S. citizen's spouse who is in the United States after lawful admission. Which filing approach fits her case?",
+        "options": [
+          "File Form I-130 now and wait for it to be approved and forwarded for consular processing abroad.",
+          "Submit Form I-130 together with Form I-485 at the same time.",
+          "File Form I-129F to obtain a K-1 visa, then file Form I-485 after the wedding.",
+          "File Form I-130 and wait for a visa number to become available before filing Form I-485."
+        ],
+        "answer": 1,
+        "explanation": "When the petitioner is a U.S. citizen and the spouse is inside the U.S. after lawful admission or parole, the slides direct filing the I-130 together with the I-485. Waiting for a visa number is the LPR-petitioner route. Consular processing is for spouses abroad. The K-1 is for fiancé(e)s who are not yet married.",
+        "slideRef": 46
+      },
+      {
+        "type": "multi",
+        "prompt": "Select ALL that apply: Which documents could Daniel use to prove his U.S. citizenship for the I-130?",
+        "options": [
+          "Copy of his valid U.S. passport",
+          "Copy of his U.S. birth certificate",
+          "Copy of a Form I-551 (Green Card)",
+          "Copy of a Certificate of Citizenship or Naturalization Certificate, if he had one",
+          "Copy of his Form I-94 record"
+        ],
+        "answer": [0, 1, 3],
+        "explanation": "A U.S. citizen petitioner proves status with a valid U.S. passport, U.S. birth certificate, Consular Report of Birth Abroad, Naturalization Certificate, or Certificate of Citizenship. Form I-551 is proof for permanent residents. The I-94 is an arrival/departure record, not proof of citizenship. Daniel's passport copy, already on file, is enough.",
+        "slideRef": 48
+      },
+      {
+        "type": "multi",
+        "prompt": "Select ALL that apply: Using the principal applicant checklist, which items belong in Ana's Form I-485 package?",
+        "options": [
+          "Two passport-style photographs",
+          "Copy of her birth certificate",
+          "Copy of her Form I-94 (the electronic record can be downloaded and printed)",
+          "Form I-751, Petition to Remove Conditions of Residence",
+          "Form I-864, Affidavit of Support",
+          "Form I-212, Application for Permission to Reapply for Admission"
+        ],
+        "answer": [0, 1, 2, 4],
+        "explanation": "The checklist includes two passport-style photos, a birth certificate copy, the I-94 or admission stamp (an electronic I-94 can be printed), and Form I-864. Form I-751 is filed later to remove conditions. Form I-212 applies only after deportation or removal, and Ana has none.",
+        "slideRef": 24
+      },
+      {
+        "type": "mc",
+        "prompt": "Daniel's income alone may not be enough, so the attorney plans to count Carol's pension income as well. What does Carol need to complete?",
+        "options": [
+          "Nothing. A household member's income can simply be listed on Daniel's Form I-864.",
+          "A separate Form I-864EZ in place of Daniel's Form I-864.",
+          "A separate Form I-864A as a contributing household member, with supporting evidence such as her tax return and proof of residence and relationship.",
+          "Form I-824, because she is joining an approved petition."
+        ],
+        "answer": 2,
+        "explanation": "A separate Form I-864A is needed for each contributing household member whose income is used to qualify. Household members, especially those not listed as dependents on the latest tax return, need residency and relationship documentation and their tax returns or proof of exemption.",
+        "slideRef": 35
+      },
+      {
+        "type": "open",
+        "prompt": "Draft a short email to Ana explaining what she must do about her Portuguese-language birth certificate and divorce decree before filing, and whether she should send the originals.",
+        "modelAnswer": "Dear Ms. Ferreira, thank you for sending your birth certificate and divorce decree. Because both documents are in Portuguese, USCIS requires a complete English translation of each one. The translation must come with a signed certification from the translator stating that they are competent to translate from Portuguese into English and that the translation is accurate. Please arrange the translations, or let us know if you would like us to recommend a translator. Please do not send the original documents. We file copies, and originals are provided only if USCIS specifically asks for them. Please also send two passport-style photos and your printed I-94 record. Best regards, [Name], Legal Assistant.",
+        "rubric": [
+          "States that a complete English translation is required for each foreign-language document",
+          "States that the translator must certify accuracy and competence",
+          "Tells the client to send copies, not originals, unless originals are requested",
+          "Uses a professional, client-friendly tone and lists any other outstanding items"
+        ],
+        "slideRef": 32
+      },
+      {
+        "type": "open",
+        "prompt": "Write an internal note to the supervising attorney listing the financial evidence still needed from Daniel (the sponsor) for Form I-864, based on Exhibit B.",
+        "modelAnswer": "I-864 evidence status for Whitfield/Ferreira: We have Daniel's most recent federal tax return, but the W-2 (Wage and Tax Statement) is missing, along with any 1099s or schedules. A complete return for the latest year is required. We may also submit returns for the last three tax years to help him qualify, and Daniel has filed all three. We still need pay stubs from the last six months or a letter from his employer. For Carol's income, we need her signed Form I-864A, her tax return (or proof of exemption), and proof of residence and relationship, because she is not a dependent on Daniel's return. Reminder: the evidence checklist is a preparation tool only and is not submitted with the form.",
+        "rubric": [
+          "Identifies the missing W-2 and the need for a complete latest-year return including 1099s and schedules",
+          "Mentions the option of three years of returns",
+          "Requests pay stubs from the last six months or an employer letter",
+          "Lists Carol's I-864A plus her tax and residence/relationship documentation",
+          "Notes that the checklist itself is not filed"
+        ],
+        "slideRef": 33
+      },
+      {
+        "type": "mc",
+        "prompt": "Ana's medical exam (Form I-693) is not ready yet. What should you tell the attorney about filing?",
+        "options": [
+          "The package cannot be filed until the I-693 is complete, because it must be included with the I-485.",
+          "Form I-693 can be submitted with the I-485 or later, either by mail on USCIS request or in person at the interview.",
+          "The medical exam is only required for K-1 fiancé(e)s, so Ana does not need one.",
+          "Form I-693 is filed with the Department of State, not USCIS."
+        ],
+        "answer": 1,
+        "explanation": "Form I-693 can be submitted with Form I-485 or later, either by mail on USCIS request or in person at the interview. A pending medical exam therefore does not have to hold up the filing.",
+        "slideRef": 26
+      },
+      {
+        "type": "mc",
+        "prompt": "Daniel and Ana will have been married for less than two years when Ana's green card is approved. What should the firm put on the calendar for later?",
+        "options": [
+          "Form I-90 to replace her card when the conditional card expires.",
+          "Form I-751, filed jointly by both spouses to remove the conditions on her residence.",
+          "Form I-824 for following-to-join benefits.",
+          "No further filing; her residence will be unconditional."
+        ],
+        "answer": 1,
+        "explanation": "If the marriage is less than two years old when permanent residence is granted, the spouse receives conditional permanent resident status. Both spouses must jointly file Form I-751 to remove the conditions. The slides state that Form I-90 does not apply in this situation.",
+        "slideRef": 50
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "A client holds a valid U.S. tourist visa but is refused entry by a CBP officer at the airport. The client says the visa guaranteed admission. What is the correct explanation?",
+      "options": [
+        "A visa does not guarantee entry. Immigration officers at the border make the final decision.",
+        "The visa must have expired, because a valid visa always guarantees entry.",
+        "Tourist visas cannot be used for entry by air.",
+        "The client should have obtained a transit visa as well."
+      ],
+      "answer": 0,
+      "explanation": "The course states that a visa does not guarantee entry and that border officers make the final decision.",
+      "slideRef": 4
+    },
+    {
+      "q": "A U.S. citizen wants to sponsor her 26-year-old unmarried son. Which family preference category applies?",
+      "options": [
+        "F2B",
+        "F3",
+        "F1",
+        "F4"
+      ],
+      "answer": 2,
+      "explanation": "F1 covers unmarried sons and daughters, 21 or older, of U.S. citizens. F2B is the equivalent category for children of permanent residents.",
+      "slideRef": 14
+    },
+    {
+      "q": "A lawful permanent resident asks about sponsoring his wife, who lives abroad. Under which preference category does she fall?",
+      "options": [
+        "F1",
+        "F2A",
+        "F3",
+        "F4"
+      ],
+      "answer": 1,
+      "explanation": "F2A covers spouses and unmarried children under 21 of lawful permanent residents.",
+      "slideRef": 14
+    },
+    {
+      "q": "A 19-year-old U.S. citizen wants to petition for her older brother right away. What should you flag for the attorney?",
+      "options": [
+        "Siblings are not eligible for any family preference category.",
+        "The brother qualifies under F3 because he is married.",
+        "The brother qualifies under F2B immediately.",
+        "F4 sibling petitions require the U.S. citizen to be at least 21 years old."
+      ],
+      "answer": 3,
+      "explanation": "The F4 category covers siblings of U.S. citizens only if the citizen is at least 21.",
+      "slideRef": 14
+    },
+    {
+      "q": "During intake, a relative of a U.S. citizen says she crossed the border without being inspected by any immigration officer. Which requirement for adjustment of status should you flag for the attorney?",
+      "options": [
+        "Adjustment typically requires physical presence in the U.S. after being inspected and admitted or inspected and paroled, with only a few specific exceptions.",
+        "Adjustment requires that the client have lived in the U.S. for at least two years.",
+        "Adjustment is available to anyone physically present, regardless of how they entered.",
+        "Adjustment requires the client to leave the U.S. and re-enter with a K-3 visa."
+      ],
+      "answer": 0,
+      "explanation": "To adjust status, a client typically must be physically present after inspection and admission or parole. Entry method can also bar adjustment under INA 245(c), so the attorney must review the case.",
+      "slideRef": 17
+    },
+    {
+      "q": "A family preference applicant was previously deported from the United States and now wants to apply for a green card. Besides any I-601 waiver, which form may be needed?",
+      "options": [
+        "Form I-508",
+        "Form I-824",
+        "Form I-751",
+        "Form I-212"
+      ],
+      "answer": 3,
+      "explanation": "Form I-212 is the Application for Permission to Reapply for Admission into the U.S. after Deportation or Removal.",
+      "slideRef": 27
+    },
+    {
+      "q": "A sponsor completing Form I-864 earns most of his income from his own landscaping business. What extra evidence should you request?",
+      "options": [
+        "A letter from the National Visa Center",
+        "A copy of Schedule C, D, E, or F from his latest federal tax return",
+        "A Form I-864A signed by his customers",
+        "Nothing extra. Self-employment income cannot be used."
+      ],
+      "answer": 1,
+      "explanation": "Self-employed individuals should submit Schedule C, D, E, or F from their latest federal tax return to verify business income.",
+      "slideRef": 34
+    },
+    {
+      "q": "The I-864 sponsor is a lawful permanent resident, not a citizen. What should you collect as proof of the sponsor's status?",
+      "options": [
+        "A copy of the front of the Form I-94 only",
+        "A Certificate of Naturalization",
+        "A copy of both sides of the sponsor's Form I-551 (Permanent Resident Card)",
+        "A Consular Report of Birth Abroad"
+      ],
+      "answer": 2,
+      "explanation": "Lawful permanent residents prove status with a copy of both sides of Form I-551. The other documents prove citizenship or are not status documents.",
+      "slideRef": 39
+    },
+    {
+      "q": "A U.S. citizen client married his wife abroad and filed Form I-130. They want her to live in the U.S. while the petition is pending. What option can you mention to the attorney?",
+      "options": [
+        "She may apply for a K-3 visa, requested through Form I-129F. This is optional, and she may instead wait abroad for immigrant visa processing.",
+        "She must enter on a K-1 visa and marry again within 90 days.",
+        "She can enter on a tourist visa and file Form I-751 on arrival.",
+        "There is no option. She must stay abroad until the I-130 is approved."
+      ],
+      "answer": 0,
+      "explanation": "If a U.S. citizen files Form I-130, the spouse can apply for a K-3 visa to live and work in the U.S. during processing. Form I-129F can be filed but is not mandatory.",
+      "slideRef": 51
+    },
+    {
+      "q": "A client adjusted to permanent residence in a preference category, but his wife (married before he became a resident) stayed abroad. He wants to avoid a new I-130 and the wait for a visa number. Which form starts following-to-join?",
+      "options": [
+        "Form I-90",
+        "Form I-130",
+        "Form I-129F",
+        "Form I-824, with copies of the original petition, its I-797 notice and his I-551"
+      ],
+      "answer": 3,
+      "explanation": "After adjusting in the U.S., following-to-join is requested with Form I-824 together with copies of the original petition, the Form I-797 and the Form I-551.",
+      "slideRef": 53
+    },
+    {
+      "q": "A K-1 fiancée arrived in the U.S. last week. The couple asks how long they have to marry. What is the answer?",
+      "options": [
+        "Within 30 days of her arrival",
+        "Within 90 days of her arrival",
+        "Within six months of the I-129F approval",
+        "Within two years of her arrival"
+      ],
+      "answer": 1,
+      "explanation": "Once the K-1 visa is issued and the fiancé(e) enters, they must marry the U.S. citizen within 90 days.",
+      "slideRef": 60
+    },
+    {
+      "q": "A U.S. citizen wants to file Form I-129F for his fiancée. They have only spoken online and have never met in person. What should you flag?",
+      "options": [
+        "In-person meetings are not relevant to K-1 eligibility.",
+        "They must marry abroad first and then file Form I-130.",
+        "The couple generally must have met in person at least once within the two years before filing, with exceptions only for extreme hardship or cultural practices.",
+        "They must have lived together for at least two years."
+      ],
+      "answer": 2,
+      "explanation": "K-1 eligibility requires at least one in-person meeting within the two years before filing, with some exceptions for extreme hardship or cultural practices.",
+      "slideRef": 56
+    }
+  ]
+}

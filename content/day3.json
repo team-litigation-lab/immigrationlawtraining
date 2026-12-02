@@ -1,0 +1,914 @@
+{
+  "day": 3,
+  "title": "Employment, Humanitarian and Naturalization Cases",
+  "subtitle": "Employment-based visas and adjustment of status, H-1B, PERM, asylum and refugee cases, deportation defense, naturalization, and waivers",
+  "objective": "To understand employment-based immigration visas, including H-1B applications, PERM labor certifications, asylum and refugee processes, deportation defense, and naturalization, enhancing navigation of these complex topics.",
+  "learningOutcomes": [
+    "You will be able to distinguish the EB-1, EB-3, EB-4, and EB-5 categories and identify the petition form each uses.",
+    "You will be able to assemble an employment-based Form I-485 package for a principal applicant and derivative family members, including Supplement J, I-797, I-864, I-693, and criminal records rules.",
+    "You will be able to explain the H-1B process (LCA, Form I-129, cap and lottery, duration, H-4 dependents) and the PERM labor certification steps through I-140 filing.",
+    "You will be able to identify key asylum and refugee requirements, including Form I-589 timing, work authorization rules, applicant-caused delays, and Form I-730 family petitions.",
+    "You will be able to recognize deportation defense forms and relief options, and the core naturalization eligibility requirements and waivers (I-601, I-601A)."
+  ],
+  "sections": [
+    {
+      "title": "Overview",
+      "start": 1,
+      "end": 3,
+      "summary": "Opens Training Day 3, states the objective, and lists the agenda: employment-based visas, H-1B, PERM, asylum and refugee cases, deportation defense, naturalization, and forms and waivers.",
+      "keyPoints": [
+        "Day 3 focuses on employment-based immigration and humanitarian and defensive processes.",
+        "Agenda topics: EB visas, H-1B, PERM, asylum/refugee, deportation defense, naturalization, forms and waivers.",
+        "The goal is to help legal support staff navigate these complex topics."
+      ]
+    },
+    {
+      "title": "Employment-Based Immigrant Categories",
+      "start": 4,
+      "end": 8,
+      "summary": "Defines employment-based immigration and walks through the EB-1, EB-3, EB-4, and EB-5 preference categories, each with its purpose, eligibility, and filing process.",
+      "keyPoints": [
+        "Employment-based immigration lets foreign nationals obtain visas or green cards based on employment and helps fill U.S. skill gaps.",
+        "EB-1 (priority workers: EB-1A, EB-1B, EB-1C) is filed on Form I-140 and needs no labor certification.",
+        "EB-3 (skilled workers, professionals, other workers) requires labor certification and Form I-140.",
+        "EB-4 special immigrants (religious workers, certain former U.S. government employees, juveniles, Afghan/Iraqi translators) file Form I-360.",
+        "EB-5 investors file Form I-526 for a conditional green card and Form I-829 to remove conditions after two years."
+      ]
+    },
+    {
+      "title": "Adjustment of Status: Eligibility and Timing",
+      "start": 9,
+      "end": 14,
+      "summary": "Explains when an employment-based beneficiary in the U.S. can adjust status on Form I-485, the core in-country requirements, and INA 204(j) job portability.",
+      "keyPoints": [
+        "The client must be the beneficiary of an approved, pending (ultimately approved), or concurrently filed Form I-140.",
+        "In-country requirements: properly filed I-485, inspection and admission or parole, and physical presence at filing.",
+        "No bars to adjustment, admissibility (or waiver eligibility), and favorable USCIS discretion are required.",
+        "INA 204(j) keeps an approved I-140 valid for a new job in the same or similar occupational classification once the I-485 has been pending 180 days or more.",
+        "Form I-485 can be filed concurrently with the I-140, while it is pending, or after approval."
+      ]
+    },
+    {
+      "title": "Principal Applicant Filing Requirements",
+      "start": 15,
+      "end": 21,
+      "summary": "Itemizes the 15 components of a principal applicant's employment-based I-485 package, from Supplement J and the I-797 to passport records, medical exam, waivers, and special-status forms, plus a reminder about filing fees.",
+      "keyPoints": [
+        "Include the I-797 for the I-140 unless filing concurrently.",
+        "Supplement J is required unless filing with the I-140, adjusting on a National Interest Waiver, or as an individual of extraordinary ability.",
+        "Core evidence: two passport-style photos, photo ID, birth certificate, proof of lawful status (or INA 245(k) exemption), passport pages and I-94.",
+        "Form I-864 is required only if a relative (or an entity 5% or more owned by a relative) filed the I-140.",
+        "Form I-693 may be filed with the I-485 or later when USCIS requests it.",
+        "Provide certified police and court records for any arrest, charge, or conviction regardless of disposition.",
+        "Fees apply to forms such as the I-485; check the USCIS Fee Schedule or fee waiver eligibility."
+      ]
+    },
+    {
+      "title": "Derivative Family Members",
+      "start": 22,
+      "end": 24,
+      "summary": "Covers when a spouse or child can adjust as an employment-based derivative, the eligibility criteria that mirror the principal's, and logistics such as filing location, visa availability, fees, and form edition.",
+      "keyPoints": [
+        "A derivative can file with the principal, while the principal's I-485 is pending, or after approval if the qualifying relationship existed and the principal is still an LPR.",
+        "The client must currently be the spouse or child of the principal.",
+        "An immigrant visa must be immediately available both at filing and at final decision; check the Visa Bulletin and filing charts.",
+        "Per the slide: general I-485 fee $1,440; $950 for applicants under 14 filing with a parent's I-485.",
+        "Use the Direct Filing Addresses page and the current form edition (08/28/24 edition required from Oct. 28, 2024)."
+      ]
+    },
+    {
+      "title": "Naturalization Eligibility Preview",
+      "start": 25,
+      "end": 25,
+      "summary": "A preview of two core naturalization requirements: the length of lawful permanent residence and continuous residence, including the effect of long trips abroad.",
+      "keyPoints": [
+        "LPR for at least five years, or three years if married to a U.S. citizen.",
+        "Continuous residence for the same period.",
+        "Trips abroad of six months or longer without a valid reason could disrupt continuous residence."
+      ]
+    },
+    {
+      "title": "Initial Evidence Checklists",
+      "start": 26,
+      "end": 27,
+      "summary": "Checklists of initial evidence for employment-based I-485 principal applicants and for Special Immigrant Juveniles.",
+      "keyPoints": [
+        "The EB principal checklist includes job offer confirmation and, for self-petitioners, a signed statement of intent to work in the I-140 field.",
+        "Special Immigrant Juvenile filings rely on a concurrently filed, pending, or approved Form I-360.",
+        "Submitting all initial evidence with the I-485 saves time."
+      ]
+    },
+    {
+      "title": "Temporary and Special Visas",
+      "start": 28,
+      "end": 30,
+      "summary": "Surveys common temporary work visas (H, O, E) and special visa categories (U, T, R, S, J, D, P) designed for specific groups or situations.",
+      "keyPoints": [
+        "H visas: specialty occupations; O: extraordinary ability; E: treaty traders and certain Australian professionals.",
+        "U visa: crime victims who assist law enforcement; T visa: human trafficking victims.",
+        "R visa: religious workers; S visa: witnesses or informants needing protection.",
+        "J: exchange visitors; D: airline and ship crew; P: athletes, artists, and entertainers."
+      ]
+    },
+    {
+      "title": "H-1B Visa Applications",
+      "start": 31,
+      "end": 37,
+      "summary": "Explains the H-1B specialty occupation visa: eligibility, the employer-driven LCA and I-129 process, the annual cap and lottery, duration and dual intent, H-4 dependents, and the need to monitor policy changes.",
+      "keyPoints": [
+        "H-1B covers specialty occupations typically requiring a bachelor's degree or higher, and the worker must hold that degree or its equivalent.",
+        "The employer obtains an LCA from DOL (prevailing wage) and files Form I-129 with USCIS.",
+        "Annual cap: 65,000 plus 20,000 for U.S. advanced degree holders; a lottery is used when demand exceeds the cap.",
+        "Initial period up to three years, extendable to a maximum of six.",
+        "Dual intent: H-1B holders may pursue a green card while in status.",
+        "Spouses and children under 21 may hold H-4 status."
+      ]
+    },
+    {
+      "title": "PERM Labor Certification",
+      "start": 38,
+      "end": 46,
+      "summary": "Describes the PERM labor certification process from eligibility and recruitment through ETA Form 9089 filing, DOL processing, I-140 next steps, denials, compliance, and current trends.",
+      "keyPoints": [
+        "PERM confirms no qualified U.S. workers are available for the offered position.",
+        "The employer must show a genuine job meeting DOL requirements; the worker must meet minimum qualifications.",
+        "Recruitment means posting the job (newspapers, online boards) and documenting all efforts and responses.",
+        "ETA Form 9089 is filed electronically with DOL after recruitment.",
+        "After PERM approval the employer files Form I-140; after I-140 approval and visa availability, the worker pursues AOS or consular processing.",
+        "Denials can be appealed or re-filed; employers must maintain recruitment and wage compliance."
+      ]
+    },
+    {
+      "title": "Asylum",
+      "start": 47,
+      "end": 60,
+      "summary": "Covers asylum: the definition and five protected grounds, Form I-589 and the one-year deadline, interviews and hearings, work authorization timing and applicant-caused delays, remote interviews, I-730 family petitions, and green card eligibility. Slides 47-49 present asylum content under a PERM-styled header.",
+      "keyPoints": [
+        "Asylum protects people in the U.S. or seeking entry who suffered or fear persecution based on race, religion, nationality, political opinion, or membership in a particular social group.",
+        "File Form I-589, generally within one year of arrival (exceptions exist).",
+        "Cases go to an asylum officer interview or, if referred, a hearing before an immigration judge.",
+        "The (c)(8) EAD (Form I-765) may be filed 150 days after the asylum filing; eligibility generally arises at 180 days pending, absent applicant-caused delays.",
+        "Missing biometrics, rescheduling, or late evidence dumps count as applicant-caused delays.",
+        "Asylees may file Form I-730 for a spouse and unmarried children under 21 within two years, with no fee.",
+        "Asylees may file Form I-485 one year after the asylum grant."
+      ]
+    },
+    {
+      "title": "Refugees",
+      "start": 61,
+      "end": 67,
+      "summary": "Defines a refugee under U.S. law and covers refugee eligibility, entry, work authorization, green card timing, and the application and resettlement process, plus considerations common to asylum and refugee cases.",
+      "keyPoints": [
+        "A refugee is outside the U.S., of special humanitarian concern, persecuted or fearing persecution on a protected ground, not resettled elsewhere, and admissible.",
+        "Refugees apply from abroad through UNHCR or a U.S. embassy, often starting with a USCIS officer interview.",
+        "Refugees enter through designated programs and do not need to seek asylum after arrival.",
+        "Refugees may work upon arrival and can apply for a green card one year after entry.",
+        "Strong cases rely on evidence of country conditions: affidavits, news articles, and expert testimony."
+      ]
+    },
+    {
+      "title": "Deportation Defense",
+      "start": 68,
+      "end": 70,
+      "summary": "Introduces deportation defense strategies, the key forms involved, and the main relief options available to people in removal proceedings.",
+      "keyPoints": [
+        "Deportation defense uses legal strategies to prevent removal; an immigration attorney is crucial.",
+        "Form I-862 (Notice to Appear) is issued by the government; it is not an application.",
+        "Form I-589 seeks asylum and withholding of removal; Form I-130 establishes a family relationship.",
+        "Relief options: asylum, cancellation of removal, adjustment of status, and waivers."
+      ]
+    },
+    {
+      "title": "Naturalization and Waivers",
+      "start": 71,
+      "end": 74,
+      "summary": "Defines naturalization and lists its eligibility requirements, notes the application process slide, and explains waivers including the I-601 and I-601A provisional waiver.",
+      "keyPoints": [
+        "Naturalization is how a foreign national becomes a U.S. citizen.",
+        "Requirements: LPR status for 5 years (3 if married to a U.S. citizen), continuous residence, good moral character, and passing English and civics tests.",
+        "Thorough documentation and awareness of deadlines are essential.",
+        "Form I-601 waives certain inadmissibility grounds such as unlawful presence or criminal convictions.",
+        "Form I-601A lets certain individuals seek an unlawful presence waiver before departing for consular processing."
+      ]
+    },
+    {
+      "title": "Wrap-up",
+      "start": 75,
+      "end": 77,
+      "summary": "The closing slides invite questions and thank participants.",
+      "keyPoints": [
+        "Bring open questions on Day 3 topics to the Q&A.",
+        "Review the forms and waivers covered across the day."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Employment-Based Immigration",
+      "definition": "The process through which foreign nationals obtain visas or permanent residency (green cards) in the U.S. based on their employment."
+    },
+    {
+      "term": "Form I-140",
+      "definition": "Immigrant Petition for Alien Worker; filed for EB-1 and EB-3 cases (and by the employer after PERM approval)."
+    },
+    {
+      "term": "Form I-485",
+      "definition": "Application to Register Permanent Residence or Adjust Status; used to apply for a green card from inside the U.S."
+    },
+    {
+      "term": "Adjustment of Status",
+      "definition": "Applying for a green card on Form I-485 while remaining in the United States."
+    },
+    {
+      "term": "INA 204(j)",
+      "definition": "Provision allowing an approved I-140 to remain valid for a new job in the same or similar occupational classification once the I-485 has been pending 180 days or more."
+    },
+    {
+      "term": "Form I-485 Supplement J",
+      "definition": "Confirms the I-140 job offer is valid and that the client intends to accept it; not needed when filing with the I-140, on a National Interest Waiver, or as an individual of extraordinary ability."
+    },
+    {
+      "term": "Form I-864",
+      "definition": "Affidavit of Support; required in employment cases only if the I-140 was filed by a U.S. citizen or LPR relative, or by an entity 5% or more owned by a relative."
+    },
+    {
+      "term": "Form I-693",
+      "definition": "Medical examination report; may be submitted with the I-485 or later when USCIS requests it."
+    },
+    {
+      "term": "H-1B",
+      "definition": "Non-immigrant visa for specialty occupations, subject to an annual cap of 65,000 plus 20,000 for U.S. advanced degree holders."
+    },
+    {
+      "term": "Labor Condition Application (LCA)",
+      "definition": "A DOL filing in which the H-1B employer confirms it will pay the prevailing wage."
+    },
+    {
+      "term": "PERM",
+      "definition": "Program Electronic Review Management labor certification, which shows no qualified U.S. workers are available for the offered position."
+    },
+    {
+      "term": "ETA Form 9089",
+      "definition": "The PERM application filed electronically with the Department of Labor after recruitment is complete."
+    },
+    {
+      "term": "Form I-589",
+      "definition": "Application for Asylum and for Withholding of Removal; generally due within one year of arrival."
+    },
+    {
+      "term": "Form I-730",
+      "definition": "Petition filed by an asylee for a spouse and unmarried children under 21; due within two years of the asylum grant, with no filing fee."
+    },
+    {
+      "term": "Form I-862",
+      "definition": "Notice to Appear; issued by the government to start removal proceedings, not an application form."
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "title": "Immigration Law - Training Day 3",
+      "text": "Title slide: 'Immigration Law - Training Day 3' with the Legal Support Help logo over an image of an American flag and wooden letters spelling VISA."
+    },
+    {
+      "n": 2,
+      "title": "Objective",
+      "text": "To understand employment-based immigration visas, including H-1B applications, PERM labor certifications, asylum and refugee processes, deportation defense, and naturalization, enhancing navigation of these complex topics."
+    },
+    {
+      "n": 3,
+      "title": "Training Agenda",
+      "text": "Employment-Based Immigration Visas; H-1B Visa Applications; PERM Labor Certifications; Asylum and Refugee Immigration Cases; Deportation Defense; Naturalization; Forms and Waivers."
+    },
+    {
+      "n": 4,
+      "title": "Employment-Based Immigration",
+      "text": "Employment-based immigration is the process through which foreign nationals can obtain visas or permanent residency (green cards) in the United States based on their employment. It is crucial for filling skill gaps in the U.S. labor market, provides a pathway for foreign workers to contribute their skills while allowing employers to fill critical positions. Understanding the categories, requirements, and processes is essential for employers and prospective immigrants."
+    },
+    {
+      "n": 5,
+      "title": "Employment-Based Immigration - EB-1: Priority Workers",
+      "text": "Purpose: attract individuals with extraordinary abilities or significant managerial experience. Eligibility: EB-1A extraordinary ability in arts, sciences, or athletics; EB-1B outstanding professors/researchers; EB-1C multinational executives/managers. Process: file Form I-140 with supporting evidence; no labor certification required."
+    },
+    {
+      "n": 6,
+      "title": "Employment-Based Immigration - EB-3: Skilled Workers, Professionals, and Other Workers",
+      "text": "Purpose: fill various employment needs in the U.S. labor market. Eligibility: Skilled Workers (at least two years of training or experience); Professionals (bachelor's degree holders); Other Workers (unskilled laborers requiring less than two years of experience). Process: requires labor certification; file Form I-140."
+    },
+    {
+      "n": 7,
+      "title": "Employment-Based Immigration - EB-4: Special Immigrants",
+      "text": "Purpose: provide immigration options for specific groups with unique circumstances. Eligibility: religious workers; certain former employees of the U.S. government; special immigrants such as juveniles or Afghan/Iraqi translators. Process: file Form I-360."
+    },
+    {
+      "n": 8,
+      "title": "Employment-Based Immigration - EB-5: Immigrant Investor Program",
+      "text": "Purpose: stimulate the economy through foreign investment and job creation. Eligibility: foreign investors willing to invest $1 million (or $500,000 in targeted employment areas) in U.S. businesses. Process: file Form I-526 to obtain a conditional green card; file Form I-829 to remove conditions after two years."
+    },
+    {
+      "n": 9,
+      "title": "Eligibility for Adjustment of Status",
+      "text": "A client is eligible to receive an immigrant visa if they are a beneficiary of: an approved Form I-140 filed on their behalf; a pending Form I-140 that is ultimately approved; or a Form I-485 filed together with the Form I-140 (and the I-140 is ultimately approved)."
+    },
+    {
+      "n": 10,
+      "title": "Eligibility for Adjustment of Status - Requirements if in the US",
+      "text": "Requirements if a client is currently in the U.S.: properly filed Form I-485, Application to Register Permanent Residence or Adjust Status; the client was inspected and admitted or inspected and paroled into the United States; the client is physically present in the U.S. at the time the Form I-485 is filed."
+    },
+    {
+      "n": 11,
+      "title": "Eligibility for Adjustment of Status - INA 204(j)",
+      "text": "Section 204(j) of the INA allows an approved Form I-140 to remain valid for adjustment of status if: the new job is in the same or similar occupational classification; the Form I-485 has been pending 180 days or more; no bars to adjustment apply; the individual is admissible or eligible for a waiver; and they merit favorable discretion from USCIS."
+    },
+    {
+      "n": 12,
+      "title": "Eligibility for Adjustment of Status - Requirements (continued)",
+      "text": "Requirements if a client is currently in the U.S. (continued): none of the applicable bars to adjustment of status apply; the client is admissible for lawful permanent residence or eligible for a waiver of inadmissibility or other form of relief; and the client merits the favorable exercise of USCIS' discretion."
+    },
+    {
+      "n": 13,
+      "title": "How to Apply",
+      "text": "If a client is presently in the United States and qualifies as an EB-1, EB-2, or EB-3 immigrant, along with meeting other specific criteria, they can submit Form I-485 to apply for a Green Card while remaining in the country. This process is referred to as 'adjustment of status.'"
+    },
+    {
+      "n": 14,
+      "title": "How to Apply - Timing",
+      "text": "Form I-485 can be filed: together ('concurrently') with Form I-140, Immigrant Petition for Alien Worker, filed on the client's behalf; while the Form I-140 is pending; or after the Form I-140 is approved (and remains valid)."
+    },
+    {
+      "n": 15,
+      "title": "Requirements - Principal Applicant",
+      "text": "As the beneficiary of Form I-140, the client must submit Form I-485 along with supporting documentation to apply for a Green Card as an employment-based immigrant already in the United States."
+    },
+    {
+      "n": 16,
+      "title": "Requirements 1-3",
+      "text": "1. Form I-485: complete and submit for adjustment of status. 2. Form I-797: include a copy of the I-797 approval or receipt notice for the I-140 filed on the client's behalf; not necessary if filing I-485 concurrently with I-140. 3. Form I-485 Supplement J: submit unless filing I-485 with I-140, adjusting based on a National Interest Waiver, or as an individual of extraordinary ability; it verifies the I-140 job offer is valid and the client plans to accept it upon I-485 approval."
+    },
+    {
+      "n": 17,
+      "title": "Requirements 4-7",
+      "text": "4. Photographs: two recent passport-style photographs. 5. Identity document: copy of a government-issued identity document with the client's photograph. 6. Birth certificate: copy of the client's birth certificate. 7. Proof of lawful status: evidence the client has continuously maintained lawful status since arriving in the U.S., or is exempt under INA 245(k)."
+    },
+    {
+      "n": 18,
+      "title": "Requirements 8-9",
+      "text": "8. Passport documentation: copy of the passport page with the nonimmigrant visa (if applicable); page with the admission or parole stamp (if applicable); copy of Form I-94 Arrival/Departure Record or CBP admission/parole stamp; an electronic I-94 can be printed from the CBP website. 9. Affidavit of Support (Form I-864): required only if the I-140 was filed by a relative who is a U.S. citizen or LPR, or by a for-profit entity in which a relative holds 5% or more ownership."
+    },
+    {
+      "n": 19,
+      "title": "Requirements 10-12",
+      "text": "10. Medical Examination (Form I-693): may be submitted with Form I-485 or later when requested by USCIS. 11. Waivers: if applicable, Form I-601 (Application for Waiver of Grounds of Inadmissibility) or Form I-212 (Permission to Reapply for Admission After Deportation or Removal). 12. Criminal records: if applicable, certified police and court records of any criminal charges, arrests, or convictions, regardless of final disposition."
+    },
+    {
+      "n": 20,
+      "title": "Requirements 13-15",
+      "text": "13. J-1 or J-2 documentation: if applicable, proof of compliance with or a waiver of the 2-year foreign residence requirement under INA 212(e). 14. A, G, or E nonimmigrant status: include Form I-508 (Waiver of Rights, Privileges, Exemptions, and Immunities) and Form I-566 (Interagency Record of Request - A, G or NATO). 15. Form I-485 Supplement A: include if applicable for adjustment under Section 245(i)."
+    },
+    {
+      "n": 21,
+      "title": "Filing Fees",
+      "text": "Certain forms, including Form I-485, have associated filing fees. The client must ensure the correct fee is submitted unless they qualify for a fee waiver. Refer to USCIS's Filing Fees and Fee Schedule for more information. (Reference: Article - Immigration System.)"
+    },
+    {
+      "n": 22,
+      "title": "Eligibility Criteria for Adjustment of Status as Derivative Applicants (Family Members)",
+      "text": "Proper filing of Form I-485 for an employment-based derivative: file together with the principal's I-485 (ultimately approved); while the principal's I-485 is pending; after USCIS approves the principal's I-485, if the principal is still an LPR and the client was the spouse or child at the time of approval; or after the principal was admitted as an LPR on an immigrant visa, under the same conditions. Relationship: the client must currently be the spouse or child of the principal."
+    },
+    {
+      "n": 23,
+      "title": "Eligibility Criteria for Derivative Applicants (continued)",
+      "text": "Inspection and admission: the client must have been inspected and admitted or paroled. No bars to adjustment may apply. Discretion: the client must merit favorable USCIS discretion. Visa availability: an immigrant visa must be immediately available at filing and when USCIS decides; see Visa Availability and Priority Dates, Adjustment of Status Filing Charts, and the Department of State Visa Bulletin. Admissibility: admissible or eligible for a waiver or other relief."
+    },
+    {
+      "n": 24,
+      "title": "Eligibility Criteria for Derivative Applicants - Filing Logistics",
+      "text": "Where to file depends on eligibility category; check the Direct Filing Addresses for Form I-485 page. When to file: not until a visa is available in the category; VAs should know how to determine filing eligibility. Filing fee: general filing $1,440; reduced fee of $950 for applicants under 14 filing with a parent's I-485; refer to the Fee Schedule. Edition date: starting Oct. 28, 2024, USCIS only accepts the 08/28/24 edition; the 04/01/24 edition is valid until then."
+    },
+    {
+      "n": 25,
+      "title": "Eligibility Requirements (Naturalization)",
+      "text": "1. Lawful Permanent Resident status: must be a green card holder for at least five years (three if married to a U.S. citizen). 2. Continuous residence: must have continuously resided in the U.S. for at least five years (three if married to a U.S. citizen) and not taken trips abroad of six months or longer without a valid reason. Meeting these requirements is crucial; gather all documentation and consult an immigration attorney if needed."
+    },
+    {
+      "n": 26,
+      "title": "Checklist of Required Initial Evidences - Employment-Based I-485 Principal",
+      "text": "Two passport-style photos; government-issued photo ID; birth certificate; inspection and admission or parole documentation; documentation of immigrant category such as Form I-797 (slide reads 'for the Form I-130 filed on your behalf'); evidence of continuously maintained lawful status; confirmation of job offer; signed statement of intent to work in the I-140 occupational field if self-petitioner; Form I-864; certified police and court records (if applicable); Forms I-601 and I-212 (if applicable); J-1/J-2 documentation (Form I-612, if applicable); Form I-508; Form I-566."
+    },
+    {
+      "n": 27,
+      "title": "Checklist of Required Initial Evidences - Special Immigrant Juveniles",
+      "text": "Two passport-style photos; government-issued photo ID (if available); birth certificate; inspection and admission or parole documentation; immigrant category documentation (concurrently filed, pending, or approved Form I-360); disposition of criminal charges, arrests, or convictions if available; Form I-601 (if applicable); J-1/J-2 documentation (if applicable); Form I-508 (if applicable). Save time by submitting all initial evidence with Form I-485."
+    },
+    {
+      "n": 28,
+      "title": "Types of Temporary Visas",
+      "text": "H visas: specialty occupations. O visas: individuals with extraordinary ability or achievement. E visas: treaty traders and qualified employees; certain 'specialty occupation' professionals from Australia."
+    },
+    {
+      "n": 29,
+      "title": "Special Visas (U, T, R, S)",
+      "text": "'Special visa' can refer to categories designed for specific situations or groups. U visa: protects victims of certain crimes (e.g., domestic violence, sexual assault) who suffered mental or physical harm and will assist law enforcement. T visa: protects victims of human trafficking and encourages reporting without fear of deportation. R visa: religious workers temporarily performing religious duties. S visa: witnesses or informants assisting law enforcement who require protection."
+    },
+    {
+      "n": 30,
+      "title": "Special Visas (J, D, P)",
+      "text": "J visa: work-and-study exchange visitor programs, including students, trainees, teachers, and research scholars. D visa: crew members of international airlines and shipping companies coming temporarily to perform duties on board. P visa: athletes, artists, and entertainers who are part of an established team or group, or individual athletes of international recognition. Special visas address unique situations for people who may not fit standard categories."
+    },
+    {
+      "n": 31,
+      "title": "H-1B Visa Applications - Overview",
+      "text": "The H-1B visa is a non-immigrant visa that allows U.S. companies to employ foreign workers in specialty occupations requiring theoretical or technical expertise in specialized fields such as IT, engineering, mathematics, and medicine."
+    },
+    {
+      "n": 32,
+      "title": "H-1B Visa Applications - Eligibility",
+      "text": "The job must be a specialty occupation, typically requiring a bachelor's degree or higher. The applicant must have the necessary degree or its equivalent."
+    },
+    {
+      "n": 33,
+      "title": "H-1B Visa Applications - Application Process",
+      "text": "Employer sponsorship: an employer must file a petition on behalf of the applicant. Labor Condition Application (LCA): employers must obtain an LCA from the Department of Labor confirming they will pay the prevailing wage. Form I-129: the employer submits Form I-129 with the LCA and other required documentation to USCIS."
+    },
+    {
+      "n": 34,
+      "title": "H-1B Visa Applications - Cap and Lottery System",
+      "text": "There is an annual cap of 65,000 visas, with an additional 20,000 for those with advanced degrees from U.S. institutions. If applications exceed the cap, a lottery system is used to select petitions for processing."
+    },
+    {
+      "n": 35,
+      "title": "H-1B Visa Applications - Duration/Dual Intent",
+      "text": "The initial H-1B visa is granted for up to three years, with possible extension to a maximum of six years. H-1B holders can apply for a green card while in H-1B status, which makes it unique compared to some other non-immigrant visas."
+    },
+    {
+      "n": 36,
+      "title": "H-1B Visa Applications - Dependent Visas",
+      "text": "Spouses and children under 21 can accompany the H-1B holder on H-4 visas, which may allow for work authorization under certain conditions."
+    },
+    {
+      "n": 37,
+      "title": "H-1B Visa Applications - Trends",
+      "text": "Policies and regulations regarding H-1B visas can change, so employers and applicants should stay updated with USCIS announcements."
+    },
+    {
+      "n": 38,
+      "title": "PERM Labor Certification - Overview",
+      "text": "PERM (Program Electronic Review Management) Labor Certification is a process through which U.S. employers can sponsor foreign workers for permanent residency (green card) in certain employment-based categories. It ensures there are no qualified U.S. workers available for the position offered to the foreign worker."
+    },
+    {
+      "n": 39,
+      "title": "PERM Labor Certification - Eligibility",
+      "text": "The employer must demonstrate that the job opportunity is genuine and meets Department of Labor (DOL) requirements. The foreign worker must meet the minimum qualifications for the position."
+    },
+    {
+      "n": 40,
+      "title": "PERM Labor Certification - Recruitment Process",
+      "text": "Employers must conduct a recruitment process to test the U.S. labor market, typically: posting the job in various locations (e.g., newspapers, online job boards) and documenting all recruitment efforts and responses. If no qualified U.S. candidates apply, the employer can proceed with the PERM application."
+    },
+    {
+      "n": 41,
+      "title": "PERM Labor Certification - Filing the PERM Application",
+      "text": "After completing recruitment, employers can file ETA Form 9089 electronically with the DOL. The application must include details about the job, the employer, and the foreign worker."
+    },
+    {
+      "n": 42,
+      "title": "PERM Labor Certification - Processing Time",
+      "text": "Processing times can vary, but it typically takes several months for the DOL to decide the application."
+    },
+    {
+      "n": 43,
+      "title": "PERM Labor Certification - Approval and Next Steps",
+      "text": "If the PERM application is approved, the employer can file Form I-140, Immigrant Petition for Alien Worker, with USCIS. After the I-140 is approved and if a visa number is available, the foreign worker can apply for adjustment of status or consular processing for a green card."
+    },
+    {
+      "n": 44,
+      "title": "PERM Labor Certification - Appeals and Denials",
+      "text": "If the PERM application is denied, employers can appeal the decision or re-file, addressing the reasons for denial."
+    },
+    {
+      "n": 45,
+      "title": "PERM Labor Certification - Compliance",
+      "text": "Employers must maintain compliance with all recruitment and wage requirements throughout the process."
+    },
+    {
+      "n": 46,
+      "title": "PERM Labor Certification - Trends",
+      "text": "The PERM process has faced increased scrutiny and longer processing times in recent years, so timely and thorough documentation is essential."
+    },
+    {
+      "n": 47,
+      "title": "Interview or Hearing (asylum content on PERM-styled slide)",
+      "text": "Applicants typically undergo an interview with an asylum officer or, if referred to immigration court, a hearing before an immigration judge. (This asylum point appears under a 'PERM Labor Certification' slide header.)"
+    },
+    {
+      "n": 48,
+      "title": "Decision (asylum content on PERM-styled slide)",
+      "text": "If granted, asylum allows individuals to stay in the U.S. and eventually apply for a green card after one year. (Appears under a 'PERM Labor Certification' slide header.)"
+    },
+    {
+      "n": 49,
+      "title": "Work Authorization (asylum content on PERM-styled slide)",
+      "text": "Asylum seekers may apply for work authorization after 150 days of filing their application, provided no delays are caused by them. (Appears under a 'PERM Labor Certification' slide header.)"
+    },
+    {
+      "n": 50,
+      "title": "Asylum - Definition",
+      "text": "Asylum is a form of protection granted to individuals already in the U.S. or seeking entry who have suffered persecution or have a well-founded fear of persecution based on race, religion, nationality, political opinion, or membership in a particular social group. (Reference: Article - Immigration System.)"
+    },
+    {
+      "n": 51,
+      "title": "Asylum - Protected Grounds",
+      "text": "Every year people come to the United States seeking protection because they have suffered persecution or fear persecution due to: race; religion; nationality; membership in a particular social group; political opinion."
+    },
+    {
+      "n": 52,
+      "title": "Asylum - Applicant-Caused Delays",
+      "text": "Delays an applicant may request or cause include: transferring a case to a new asylum office or interview location; rescheduling an interview; missing an interview or biometrics appointment; not providing a competent interpreter when needed; requesting to submit additional evidence at or after an interview; submitting large evidence volumes right before an interview, necessitating a reschedule; failing to acknowledge an asylum decision in person if required."
+    },
+    {
+      "n": 53,
+      "title": "Asylum - Remote Interview Participation",
+      "text": "Clients scheduled for an asylum or NACARA 203 interview can participate remotely by telephone if they have an attorney or accredited representative. To do so, they must complete and submit Form G-1593 to the relevant asylum office. Read the form carefully and consult legal representatives before proceeding."
+    },
+    {
+      "n": 54,
+      "title": "Asylum - Form I-730 Family Petition",
+      "text": "If granted asylum, clients can submit Form I-730 to bring their spouse and children to the U.S. Eligible children must be unmarried and under 21. The petition must be filed within two years of receiving asylum unless humanitarian reasons justify an extension. There is no filing fee."
+    },
+    {
+      "n": 55,
+      "title": "Asylum - Green Card for Asylees",
+      "text": "Clients can apply for a Green Card one year after being granted asylum by filing Form I-485 for themselves and any eligible family members. See the Green Cards for Asylees and Asylum Questions and Answers pages."
+    },
+    {
+      "n": 56,
+      "title": "Asylum - EAD Eligibility",
+      "text": "Clients are generally eligible for an EAD when the asylum application has been pending for 180 days. To apply for an EAD based on a pending asylum application under the (c)(8) category, they may file Form I-765 150 days after filing the asylum application."
+    },
+    {
+      "n": 57,
+      "title": "Asylum - Application Process",
+      "text": "Filing: asylum applications are filed using Form I-589 (Application for Asylum and for Withholding of Removal). Deadline: applicants generally must file within one year of arriving in the U.S., although exceptions exist."
+    },
+    {
+      "n": 58,
+      "title": "Asylum - Interview or Hearing",
+      "text": "Applicants typically undergo an interview with an asylum officer or, if referred to immigration court, a hearing before an immigration judge."
+    },
+    {
+      "n": 59,
+      "title": "Asylum - Green Card Eligibility",
+      "text": "Refugees can apply for permanent residency (green card) one year after entering the U.S."
+    },
+    {
+      "n": 60,
+      "title": "Asylum - Work Authorization (slide heading)",
+      "text": "Under a 'Work Authorization' heading, the slide states: if granted, asylum allows individuals to stay in the U.S. and eventually apply for a green card after one year."
+    },
+    {
+      "n": 61,
+      "title": "Refugee - Definition",
+      "text": "Under U.S. law, a refugee is someone who: is outside the U.S.; is of special humanitarian concern; has been persecuted or fears persecution due to race, religion, nationality, political opinion, or social group membership; is not resettled in another country; and is admissible to the U.S. Refugees do not include those who participated in persecution based on these factors. (Reference: Article - Immigration System.)"
+    },
+    {
+      "n": 62,
+      "title": "Refugee - Eligibility",
+      "text": "Refugees must be outside the U.S. and apply for refugee status through the U.N. High Commissioner for Refugees (UNHCR) or a U.S. embassy."
+    },
+    {
+      "n": 63,
+      "title": "Refugee - Travel and Entry",
+      "text": "Refugees are allowed to enter the U.S. through designated refugee programs and do not need to seek asylum after arrival."
+    },
+    {
+      "n": 64,
+      "title": "Refugee - Green Card Eligibility",
+      "text": "Refugees can apply for permanent residency (green card) one year after entering the U.S."
+    },
+    {
+      "n": 65,
+      "title": "Refugee - Work Authorization",
+      "text": "Refugees are eligible for work authorization upon arrival."
+    },
+    {
+      "n": 66,
+      "title": "Refugee - Application Process",
+      "text": "Refugee application: individuals must submit a refugee application, often starting with an interview conducted by a USCIS officer. Resettlement process: if approved, refugees are assigned to a resettlement agency in the U.S. to help with integration."
+    },
+    {
+      "n": 67,
+      "title": "Important Considerations for Both Processes",
+      "text": "Legal assistance: given the complexity of asylum and refugee cases, seek help from an immigration attorney or recognized organization. Country conditions: applicants often need evidence of country conditions and personal experiences, such as affidavits, news articles, and expert testimony. Possible denials: both can be denied; applicants may appeal, but the process can be lengthy and complex. Time frame: receipt of the client's EAD card may vary depending on delivery times."
+    },
+    {
+      "n": 68,
+      "title": "Deportation Defense",
+      "text": "Deportation defense involves legal strategies to prevent removal from the U.S. for individuals facing deportation proceedings. Legal representation: it is crucial to have an immigration attorney during deportation proceedings to navigate complex laws and present a strong defense."
+    },
+    {
+      "n": 69,
+      "title": "Deportation Defense - Forms",
+      "text": "Form I-589: Application for Asylum and for Withholding of Removal. Form I-862: Notice to Appear (initiated by the government, not an application form). Form I-130: Petition for Alien Relative, to establish a family relationship."
+    },
+    {
+      "n": 70,
+      "title": "Deportation Defense - Immigration Relief Options",
+      "text": "Asylum: claiming persecution in the home country. Cancellation of Removal: for certain LPRs or non-LPRs who can show exceptional hardship to a U.S. citizen or LPR family member. Adjustment of Status: if eligible for a green card through family or employment. Waivers: certain waivers can allow individuals to overcome inadmissibility grounds."
+    },
+    {
+      "n": 71,
+      "title": "Naturalization - Definition",
+      "text": "Naturalization is the process by which a foreign national becomes a U.S. citizen. Legal guidance: due to complexities, especially in deportation cases, seek legal representation. Documentation: thorough and accurate documentation is crucial for all applications and waivers. Deadlines: be aware of deadlines for applications and renewals, especially in deportation defense."
+    },
+    {
+      "n": 72,
+      "title": "Naturalization - Eligibility",
+      "text": "1. Permanent residency: lawful permanent resident for at least 5 years (3 if married to a U.S. citizen). 2. Continuous residence in the U.S. during the residency period. 3. Good moral character for the required period. 4. English and civics: must pass an English language test and a civics test."
+    },
+    {
+      "n": 73,
+      "title": "Naturalization - Application Process",
+      "text": "Slide titled 'Naturalization - Application Process' with a largely empty content box; partially visible, cut-off text at the edge reads 'Forms: Form N-40[0]... Form N-64[8]... (if applicable)... Filing: Com[plete]...'. The content is not fully legible on the slide."
+    },
+    {
+      "n": 74,
+      "title": "Naturalization - Waivers",
+      "text": "Waivers are forms of relief that allow individuals to overcome certain grounds of inadmissibility or deportation. Types: 1. I-601 Waiver for certain grounds of inadmissibility, such as unlawful presence or criminal convictions. 2. I-601A Provisional Waiver: allows certain individuals to apply for a waiver of unlawful presence before departing the U.S. for consular processing."
+    },
+    {
+      "n": 75,
+      "title": "Questions?",
+      "text": "Closing slide inviting questions, with the Legal Support Help logo and a photo of three people seated with an American flag draped over their shoulders."
+    },
+    {
+      "n": 76,
+      "title": "Thank You!",
+      "text": "Closing slide: 'Thank You!' with the Legal Support Help logo and a woman holding an American flag."
+    },
+    {
+      "n": 77,
+      "title": "Legal Support Help",
+      "text": "Final slide showing only the Legal Support Help logo."
+    }
+  ],
+  "lab": {
+    "title": "Practice Lab: Assembling an Employment-Based Adjustment of Status Package",
+    "role": "Legal assistant at an immigration law firm supporting the attorney on employment-based green card filings",
+    "scenario": "Your firm represents Brightline Analytics LLC and its employee, Daniel Okafor, a software engineer who has worked in the U.S. in H-1B status for four years. Brightline completed recruitment and its PERM labor certification was approved. The firm then filed an EB-3 (Professional) Form I-140, which USCIS has now approved. Daniel entered the U.S. with an H-1B visa and was inspected and admitted at the airport. His wife Amara is in H-4 status, and their son Tobi is 12 years old. The attorney plans to file Form I-485 for Daniel and derivative I-485s for Amara and Tobi as soon as a visa is available in Daniel's category. Brightline is owned by two unrelated U.S. investors. During intake, Daniel disclosed a 2019 arrest for disorderly conduct that was later dismissed. Your supervising attorney has asked you to review the file, identify the required documents, flag issues, and draft client communications. Use only the requirements covered in the Day 3 materials.",
+    "exhibits": [
+      {
+        "label": "Exhibit A - Client intake notes",
+        "content": "Client: Daniel Okafor (principal)\nEmployer/Petitioner: Brightline Analytics LLC (owners: two unrelated U.S. investors)\nCurrent status: H-1B, admitted at airport; electronic I-94\nPERM: approved\nI-140 (EB-3 Professional): APPROVED - I-797 approval notice on file\nSpouse: Amara Okafor - H-4\nChild: Tobi Okafor - age 12\nCriminal history: 2019 arrest, disorderly conduct - dismissed\nPrior J-1/J-2 status: none\nNotes: client asks whether he can switch to a similar engineering role at another company after filing."
+      },
+      {
+        "label": "Exhibit B - Attorney task memo",
+        "content": "To: Legal Assistant\nRe: Okafor AOS filings\n1. Confirm the I-485 document list for Daniel.\n2. Confirm the filing fees for Amara and Tobi using the course fee chart, and note that fees must be verified against the current USCIS Fee Schedule before filing.\n3. Draft the client email about the 2019 arrest.\n4. Explain to me whether all three can file now and what must be checked first."
+      }
+    ],
+    "tasks": [
+      {
+        "type": "mc",
+        "prompt": "Before Brightline could file Daniel's EB-3 Form I-140, which step had to be completed?",
+        "options": [
+          "An approved PERM labor certification, filed on ETA Form 9089 after recruitment",
+          "An approved Form I-129 H-1B extension",
+          "An approved Form I-360",
+          "No prior step; EB-3 petitions never require labor certification"
+        ],
+        "answer": 0,
+        "explanation": "EB-3 requires labor certification before the I-140 is filed. Under PERM, the employer recruits, files ETA Form 9089 with DOL, and files the I-140 after approval.",
+        "slideRef": 43
+      },
+      {
+        "type": "multi",
+        "prompt": "Select ALL that apply: Which items belong in Daniel's principal I-485 package, given that his I-140 is already approved and Brightline has no family ownership?",
+        "options": [
+          "A copy of the Form I-797 approval notice for the I-140",
+          "Form I-485 Supplement J",
+          "Form I-864, Affidavit of Support",
+          "Two recent passport-style photographs",
+          "Form I-730, Refugee/Asylee Relative Petition",
+          "A copy of his Form I-94 (printable from the CBP website)"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "explanation": "Because the I-140 was approved before the I-485 is filed, include the I-797 and Supplement J (Daniel is not filing concurrently, is not on a National Interest Waiver, and is not an extraordinary ability applicant). Photos and the I-94 are standard. Form I-864 is required only when a relative, or an entity 5% or more owned by a relative, filed the I-140. Form I-730 is an asylee/refugee family petition.",
+        "slideRef": 16
+      },
+      {
+        "type": "mc",
+        "prompt": "Daniel's 2019 disorderly conduct arrest was dismissed. What should the package include regarding this arrest?",
+        "options": [
+          "Nothing, because the charge was dismissed",
+          "Only a signed personal statement explaining the arrest",
+          "Certified police and court records of the arrest, regardless of its final disposition",
+          "A Form I-212 application"
+        ],
+        "answer": 2,
+        "explanation": "If applicable, the applicant must provide certified police and court records of any criminal charges, arrests, or convictions, regardless of final disposition. A dismissal does not remove the need for records.",
+        "slideRef": 19
+      },
+      {
+        "type": "open",
+        "prompt": "Draft a short, professional email to Daniel explaining what you need from him about the 2019 arrest and why.",
+        "modelAnswer": "Dear Mr. Okafor,\n\nThank you for telling us about your 2019 arrest for disorderly conduct. Although the charge was dismissed, USCIS requires certified police and court records for any arrest, charge, or conviction, regardless of the final outcome. Please request (1) a certified arrest record from the arresting police department and (2) a certified court disposition showing the dismissal from the court that handled the case, and send us the originals or certified copies. Including these records with your Form I-485 helps avoid delays and requests for evidence. Please contact us if you have trouble getting either document, and the attorney will advise you.\n\nBest regards,\nLegal Assistant, on behalf of [Attorney]",
+        "rubric": [
+          "States that records are required even though the charge was dismissed",
+          "Asks for certified police (arrest) records and certified court disposition records",
+          "Explains the purpose (complete I-485 filing; avoids delays)",
+          "Professional tone, refers legal questions to the attorney, and gives no legal advice beyond the stated requirement"
+        ],
+        "slideRef": 19
+      },
+      {
+        "type": "mc",
+        "prompt": "Using the course fee chart for derivative applicants, what I-485 fees apply to Amara and to 12-year-old Tobi, who will file with his father's I-485?",
+        "options": [
+          "$1,440 for each",
+          "$1,440 for Amara and $950 for Tobi",
+          "$950 for each",
+          "No fee for derivatives"
+        ],
+        "answer": 1,
+        "explanation": "The slide lists a general I-485 fee of $1,440 and a reduced $950 fee for applicants under 14 filing with a parent's I-485. Note: fees change, so always confirm against the current USCIS Fee Schedule before filing.",
+        "slideRef": 24
+      },
+      {
+        "type": "mc",
+        "prompt": "Daniel asks whether he can move to a similar engineering role at another company after filing. Under INA 204(j), when can his approved I-140 remain valid for the new job?",
+        "options": [
+          "Immediately after the I-485 is filed, for any job",
+          "Only if the new employer files a new PERM first, in every case",
+          "When his I-485 has been pending 180 days or more and the new job is in the same or similar occupational classification, among the other listed conditions",
+          "Never; an I-140 is tied to the original employer"
+        ],
+        "answer": 2,
+        "explanation": "Section 204(j) keeps an approved I-140 valid for adjustment if the new job is in the same or similar occupational classification, the I-485 has been pending 180 days or more, no bars apply, the applicant is admissible or waiver-eligible, and they merit favorable discretion. The attorney should advise on any specific job change.",
+        "slideRef": 11
+      },
+      {
+        "type": "open",
+        "prompt": "Write a brief internal note to the attorney explaining what must be confirmed before Daniel, Amara, and Tobi can file their I-485s, and list the derivative eligibility points you checked.",
+        "modelAnswer": "Before filing, I need to confirm visa availability. An immigrant visa must be immediately available in Daniel's EB-3 category both when the I-485s are filed and when USCIS makes its final decision, so I will check his priority date against the current Department of State Visa Bulletin and the USCIS Adjustment of Status Filing Charts. Applicants cannot file until a visa is available. For Amara and Tobi as derivatives: both are currently Daniel's spouse and child; both were inspected and admitted (H-4); they can file together with Daniel's I-485; I see no bars to adjustment in the file; admissibility and discretion appear favorable pending your review. I will also confirm the correct filing address on the Direct Filing Addresses page and use the current form edition.",
+        "rubric": [
+          "Identifies visa availability (priority date, Visa Bulletin, filing charts) as the threshold check",
+          "Notes that availability is needed both at filing and at final decision",
+          "Confirms the qualifying relationship (current spouse or child) and inspection/admission for derivatives",
+          "Mentions filing with the principal, no bars, and admissibility or discretion",
+          "Mentions logistics: filing address and current form edition"
+        ],
+        "slideRef": 23
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "A university professor with international recognition for outstanding research wants a green card without going through labor certification. Which category and filing fit best?",
+      "options": [
+        "EB-3 Professional; PERM and then Form I-140",
+        "EB-1B Outstanding Professor/Researcher; Form I-140 with supporting evidence",
+        "EB-4 Special Immigrant; Form I-360",
+        "EB-5 Investor; Form I-526"
+      ],
+      "answer": 1,
+      "explanation": "EB-1B covers outstanding professors and researchers. EB-1 petitions are filed on Form I-140 with evidence, and no labor certification is required.",
+      "slideRef": 5
+    },
+    {
+      "q": "An employer wants to sponsor a warehouse laborer for a position that requires less than two years of experience. How is this case classified and processed?",
+      "options": [
+        "EB-1C; Form I-140 with no labor certification",
+        "EB-4; Form I-360",
+        "H-1B; Form I-129",
+        "EB-3 Other Workers; labor certification is required, then Form I-140"
+      ],
+      "answer": 3,
+      "explanation": "EB-3 'Other Workers' covers unskilled labor requiring less than two years of experience. EB-3 requires labor certification and a Form I-140.",
+      "slideRef": 6
+    },
+    {
+      "q": "A former Afghan translator who worked with U.S. forces asks which petition the firm will prepare. What is the correct form?",
+      "options": [
+        "Form I-360 (EB-4 Special Immigrant)",
+        "Form I-140 (EB-1)",
+        "Form I-526 (EB-5)",
+        "Form I-730"
+      ],
+      "answer": 0,
+      "explanation": "EB-4 special immigrants, including Afghan and Iraqi translators, file Form I-360.",
+      "slideRef": 7
+    },
+    {
+      "q": "A green card holder has been an LPR for three years and married to a U.S. citizen for that whole time. Last year she spent seven months abroad caring for a friend, without another documented reason. What should you flag for the attorney?",
+      "options": [
+        "Nothing; only trips over two years matter",
+        "She must wait the full five years regardless of marriage",
+        "The seven-month trip could disrupt continuous residence, which she must show for naturalization",
+        "She should file Form I-601A"
+      ],
+      "answer": 2,
+      "explanation": "The three-year rule applies to LPRs married to U.S. citizens, but trips abroad of six months or longer without a valid reason could disrupt continuous residence.",
+      "slideRef": 25
+    },
+    {
+      "q": "A new client hands you a Form I-862 he received in the mail and asks you to 'fill it out.' How should you explain the document?",
+      "options": [
+        "It is his asylum application and is due within one year",
+        "It is a Notice to Appear initiated by the government, not an application form, so the attorney must review it promptly",
+        "It is a petition to bring relatives to the U.S.",
+        "It is his work permit application"
+      ],
+      "answer": 1,
+      "explanation": "Form I-862 is the Notice to Appear. It is initiated by the government and is not an application. It signals removal proceedings, where legal representation is crucial.",
+      "slideRef": 69
+    },
+    {
+      "q": "A non-LPR client in removal proceedings has lived in the U.S. for many years and has a U.S. citizen child with serious medical needs. Which relief option from the course most directly addresses this situation?",
+      "options": [
+        "Cancellation of Removal, based on exceptional hardship to a U.S. citizen or LPR family member",
+        "An H-4 visa",
+        "A D visa",
+        "EB-5 investment"
+      ],
+      "answer": 0,
+      "explanation": "Cancellation of Removal is available to certain LPRs or non-LPRs who can show exceptional hardship to a U.S. citizen or LPR family member.",
+      "slideRef": 70
+    },
+    {
+      "q": "A tech company wants to hire a foreign software engineer in H-1B status. What is the correct order of the employer's filings?",
+      "options": [
+        "File Form I-140, then ETA Form 9089",
+        "File Form I-485, then Form I-129",
+        "Obtain a Labor Condition Application from DOL, then file Form I-129 with the LCA at USCIS",
+        "File Form I-129 first, then request the LCA after approval"
+      ],
+      "answer": 2,
+      "explanation": "The employer must obtain an LCA from the Department of Labor confirming it will pay the prevailing wage, then submit Form I-129 with the LCA and other documents to USCIS.",
+      "slideRef": 33
+    },
+    {
+      "q": "An H-1B client holds a master's degree from a U.S. university. A colleague says she is 'guaranteed' a visa because she falls outside the regular cap. What is accurate?",
+      "options": [
+        "U.S. master's degree holders are fully exempt from any cap",
+        "The cap is unlimited for IT workers",
+        "H-1B visas are issued first-come, first-served with no lottery",
+        "There is an additional allocation of 20,000 for U.S. advanced degree holders, but if applications exceed the cap, a lottery selects petitions"
+      ],
+      "answer": 3,
+      "explanation": "The annual cap is 65,000 plus an additional 20,000 for advanced degrees from U.S. institutions. When applications exceed the cap, a lottery selects petitions, so selection is not guaranteed.",
+      "slideRef": 34
+    },
+    {
+      "q": "During PERM recruitment, the employer ran newspaper and online job board ads and received five applications, none of them qualified. What is the correct next step?",
+      "options": [
+        "Discard the applications and file Form I-140 directly",
+        "Keep documentation of all recruitment efforts and responses, then file ETA Form 9089 electronically with DOL",
+        "File Form I-129 with USCIS",
+        "Start the recruitment over, because any applicants at all bar PERM"
+      ],
+      "answer": 1,
+      "explanation": "Employers must document all recruitment efforts and responses. If no qualified U.S. candidates apply, they can proceed by filing ETA Form 9089 electronically with DOL.",
+      "slideRef": 40
+    },
+    {
+      "q": "A client arrived in the U.S. eight months ago and fears persecution because of her political opinion. What should the team prioritize?",
+      "options": [
+        "Preparing Form I-589 promptly, since applicants generally must file within one year of arrival",
+        "Filing Form I-730 first",
+        "Waiting until she has been in the U.S. one year, then filing Form I-485",
+        "Applying for refugee status through a U.S. embassy from inside the U.S."
+      ],
+      "answer": 0,
+      "explanation": "Asylum is requested on Form I-589, and applicants generally must file within one year of arriving in the U.S., although exceptions exist. With eight months elapsed, timing is urgent.",
+      "slideRef": 57
+    },
+    {
+      "q": "An asylum applicant missed his biometrics appointment and later asked to reschedule his interview. He now asks why his work authorization timing is affected. What explains this?",
+      "options": [
+        "Asylum applicants can never get work authorization",
+        "Work authorization requires an approved I-140",
+        "Missing biometrics and rescheduling are applicant-caused delays, and the work authorization timeline assumes no delays caused by the applicant",
+        "Only refugees, not asylum seekers, may apply for work authorization"
+      ],
+      "answer": 2,
+      "explanation": "Asylum seekers may seek work authorization after 150 days if they cause no delays. Missing a biometrics appointment and rescheduling an interview are listed as applicant-caused delays.",
+      "slideRef": 52
+    },
+    {
+      "q": "Eighteen months after being granted asylum, a client wants to bring his wife and his 19-year-old unmarried daughter to the U.S. What should you tell the attorney?",
+      "options": [
+        "They are ineligible because the daughter is over 18",
+        "He must wait until he naturalizes",
+        "He must file Form I-130 and pay the filing fee",
+        "Form I-730 can be filed for both, because it is within two years of the asylum grant, the daughter is unmarried and under 21, and there is no filing fee"
+      ],
+      "answer": 3,
+      "explanation": "Asylees may file Form I-730 for a spouse and unmarried children under 21, within two years of the asylum grant (unless humanitarian reasons justify an extension). There is no filing fee.",
+      "slideRef": 54
+    }
+  ]
+}

@@ -1,0 +1,925 @@
+{
+  "day": 4,
+  "title": "The Immigration Assistant Role, Tools and Workflows",
+  "subtitle": "The immigration legal assistant's role and soft skills, client communication, the form-filing workflow, visa categories, legal research tools, case management systems, and billable-hour tracking.",
+  "objective": "Empower virtual assistants with the necessary skills to proficiently utilize the technology and software essential for Immigration Law practices.",
+  "learningOutcomes": [
+    "You will be able to describe the immigration legal assistant / VA role and the non-negotiable soft skills it requires.",
+    "You will be able to apply client-communication best practices such as setting expectations, regular updates, cultural sensitivity, written summaries, and plain-language explanations.",
+    "You will be able to follow the form-filing workflow from identifying required forms and gathering supporting documents through review, signatures, packaging, submission, tracking, and follow-up.",
+    "You will be able to distinguish the main permanent and temporary visa categories covered in the course.",
+    "You will be able to use legal research tools and case management platforms to organize, cite, update, and apply research.",
+    "You will be able to track time accurately and classify activities as billable or non-billable."
+  ],
+  "sections": [
+    {
+      "title": "Overview",
+      "start": 1,
+      "end": 3,
+      "summary": "Opens Training Day 4, states the objective of equipping virtual assistants with the technology and software skills immigration practices rely on, and lays out the seven-part agenda.",
+      "keyPoints": [
+        "Objective: proficiency with the technology and software essential for immigration law practices.",
+        "Agenda: assistant role, tasks and workflows, communication/client management, filing forms, legal research tools, case management systems, billable hours and tracking."
+      ]
+    },
+    {
+      "title": "The Immigration Assistant Role and Non-Negotiable Soft Skills",
+      "start": 4,
+      "end": 10,
+      "summary": "Defines the Immigration Legal Assistant as someone who supports clients and legal staff on matters such as asylum, status adjustment, guardianship, and family-based petitions, freeing attorneys to focus on strategy and representation. Six soft skills are presented as non-negotiable.",
+      "keyPoints": [
+        "The assistant works with Legal Services staff and interpreters to deliver culturally sensitive client service.",
+        "Attention to detail: review documents, confirm forms are correctly completed, verify deadlines and submission requirements; use checklists and proofreading.",
+        "Collaboration and communication with attorneys, clients, and government agencies; simplify concepts for clients and relay updates to attorneys.",
+        "Extensive legal knowledge of family-based petitions, employment visas, and asylum, plus staying current on legal changes.",
+        "Data management: confidentiality best practices, organized electronic and physical files, case management software, data security, accurate records.",
+        "Organization and multi-tasking: prioritize, use filing systems, calendars and project tools, and keep quality high under pressure."
+      ]
+    },
+    {
+      "title": "Tasks Overview: Roles of the Immigration VA",
+      "start": 11,
+      "end": 14,
+      "summary": "Lists the twelve core functions an immigration virtual assistant performs, from case preparation and document review through research, scheduling, billing support, and general administration.",
+      "keyPoints": [
+        "Case preparation, client interaction, and document review for completeness and accuracy.",
+        "Form filing with the appropriate agencies in compliance with procedural requirements.",
+        "Research on immigration laws, policies, and regulations to assist attorneys.",
+        "Database management to track case progress and deadlines; compliance monitoring.",
+        "Transcription/documentation of interviews and attorney notes; scheduling appointments, consultations, and hearings.",
+        "Billing support (tracking case hours, preparing invoices), client support, and administrative tasks."
+      ]
+    },
+    {
+      "title": "Client Communication",
+      "start": 15,
+      "end": 22,
+      "summary": "Effective communication builds trust and keeps clients informed and engaged. The deck covers eight practices, from setting clear expectations with a process roadmap to simplifying legal language.",
+      "keyPoints": [
+        "Set clear expectations: map out the process, timelines, and potential outcomes in a roadmap.",
+        "Give regular updates even when nothing significant has changed, using the client's preferred method (email, phone, text).",
+        "Practice active listening: invite concerns and questions, validate feelings, show empathy.",
+        "Be culturally sensitive and use interpreters when necessary.",
+        "Document conversations, decisions, and next steps in written summaries.",
+        "Provide educational materials, invite feedback, emphasize confidentiality, and build rapport.",
+        "Avoid legal jargon so clients fully understand their rights and options."
+      ]
+    },
+    {
+      "title": "Filing Forms: Workflow and Supporting Documentation",
+      "start": 23,
+      "end": 42,
+      "summary": "Walks through the form-filing process step by step: why form compliance matters, identifying required forms, gathering supporting documents by category, completing, reviewing, signing, packaging, filing, tracking, and following up. It closes with Form I-864 filing tips.",
+      "keyPoints": [
+        "Effective form compliance avoids delays, reduces RFEs, prevents denials, and enhances credibility.",
+        "Identify required forms from the client's goals (e.g., I-130 family petition, I-485 adjustment of status) and supplementary forms (e.g., I-864 affidavit of support).",
+        "Build a document checklist covering identity/civil, legal status, relationship, financial, immigration-specific, background, medical, and special-case documents.",
+        "Complete forms accurately and consistently with supporting documents, using the most recent form version from the USCIS website.",
+        "Conduct an internal review and a client review, and obtain all signatures (client, co-applicants, sponsors) with correct dates.",
+        "Assemble the package in logical order, consider a cover letter, file electronically or by mail to the correct USCIS address, retain copies, and use confirmation emails or certified mail.",
+        "Track status with the USCIS receipt number, monitor for RFEs, inform the client, and prepare them for interviews."
+      ]
+    },
+    {
+      "title": "Types of Visas",
+      "start": 43,
+      "end": 47,
+      "summary": "Surveys the visa categories covered in the course, including family-based and employment-based green cards, asylum/refugee adjustment, the Diversity Visa Lottery, special categories, and several employment visa classes. It also introduces CBP, USCIS, and ICE.",
+      "keyPoints": [
+        "Immediate relatives of U.S. citizens: spouses, unmarried children under 21, and parents.",
+        "Family preference: other relatives of U.S. citizens and some relatives of permanent residents (siblings, married children).",
+        "Employment-based green cards: priority workers; advanced-degree professionals or aliens of exceptional ability; skilled workers, professionals, and needed unskilled workers.",
+        "Asylees and refugees can apply for a Green Card after one year; VAWA and SIJ provide special paths.",
+        "L-1 (intracompany transferees), P (athletes, entertainment groups), R-1 (religious workers), H (specialty occupations), O (extraordinary ability), E (treaty traders; certain Australian specialty-occupation professionals).",
+        "Some employment-based visas have annual caps; tourist and student visas have no numerical restrictions."
+      ]
+    },
+    {
+      "title": "Utilization of Legal Research Tools",
+      "start": 48,
+      "end": 54,
+      "summary": "Covers the types of legal research tools and how to use them well: staying organized, citing sources correctly, keeping research current, collaborating, evaluating sources, and applying findings to client cases.",
+      "keyPoints": [
+        "Databases: Westlaw, LexisNexis, Bloomberg Law; government websites: USCIS, ICE, Department of State; legal journals and blogs.",
+        "Keep detailed research notes with citation information, and manage research alongside case files in a CMS such as Clio or PracticePanther.",
+        "Use citation management tools (e.g., Zotero, EndNote) and follow jurisdiction-specific citation formats.",
+        "Shepardize/KeyCite cases and statutes regularly to confirm they are still good law.",
+        "Collaborate with colleagues and consult experienced practitioners when in doubt.",
+        "Prioritize authoritative, current sources and watch for bias; apply findings to cases and client updates."
+      ]
+    },
+    {
+      "title": "Case Management Systems",
+      "start": 55,
+      "end": 61,
+      "summary": "Introduces seven common case management platforms and their key features, with screenshots of several dashboards.",
+      "keyPoints": [
+        "Clio: cloud-based; document management; time tracking and billing; secure client portal; email and accounting integrations.",
+        "LawLogix: specialized for immigration; tailored to immigration forms; document assembly; e-filing; compliance tracking and reporting.",
+        "MyCase: user-friendly; secure document storage; built-in billing; client communication; calendar with reminders.",
+        "Filevine: collaboration focus; document automation; customizable workflows and templates; client portal.",
+        "CaseGuard: designed for immigration law; client tracking; secure documents; billing; customizable reports.",
+        "Cura: immigration and family law focus; customizable workflows; built-in time tracking and billing.",
+        "Docketwise: immigration-specific with form automation; client portal; e-filing; team collaboration."
+      ]
+    },
+    {
+      "title": "Billable Hours and Tracking",
+      "start": 62,
+      "end": 81,
+      "summary": "Defines billable hours and explains billing structures, tracking tools, time-entry best practices, client billing, efficiency uses, and ethics. It then lists which activities are billable and which are non-billable, and how to put those definitions into practice.",
+      "keyPoints": [
+        "Billable hours are hours spent on a client's case that can be charged to that client; accurate tracking ensures compensation and fee transparency.",
+        "Billing structures: hourly rates by service, flat fees for specific services, and retainers for ongoing cases.",
+        "Track time in real time with detailed descriptions (task and time spent), and review entries regularly; tools include Toggl, Harvest, Clio, PracticePanther, and MyCase.",
+        "Invoices should itemize dates, descriptions, and rates; tell clients upfront what is billable.",
+        "Billable: client meetings, case research, document preparation, correspondence and RFE responses, filings, court appearances, client follow-up, and case-specific training.",
+        "Non-billable: general administration, scheduling and calendars, internal meetings, firm management (bookkeeping, payroll), and general training or development.",
+        "Record hours accurately, protect confidentiality in time entries, and use software that separates billable from non-billable work."
+      ]
+    },
+    {
+      "title": "Wrap-up",
+      "start": 82,
+      "end": 85,
+      "summary": "Summarizes the Immigration Assistant role: managing communications and case management, filing forms, using research tools, organizing client information, and monitoring billable hours. The deck closes with questions and thanks.",
+      "keyPoints": [
+        "Immigration Assistants support attorneys and ensure clients get timely, thorough service through effective workflows and communication.",
+        "Core tasks: filing forms, legal research, organizing client information, and monitoring billable hours for invoicing."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "RFE (Request for Evidence)",
+      "definition": "A request from immigration authorities for additional evidence. Accurate form compliance reduces RFEs, and the assistant monitors for them after filing and prepares responses."
+    },
+    {
+      "term": "USCIS",
+      "definition": "U.S. Citizenship and Immigration Services. It publishes the most recent form versions and filing addresses and issues the receipt numbers used for online status tracking."
+    },
+    {
+      "term": "CBP",
+      "definition": "U.S. Customs and Border Protection, one of the agencies that manage lawful immigration, protect borders, and collect and share immigration statistics."
+    },
+    {
+      "term": "ICE",
+      "definition": "Immigration and Customs Enforcement, an agency that collects and shares immigration statistics. Its website is also an official research resource."
+    },
+    {
+      "term": "Form I-130",
+      "definition": "The form used for family petitions."
+    },
+    {
+      "term": "Form I-485",
+      "definition": "The form used for adjustment of status."
+    },
+    {
+      "term": "Form I-864 (Affidavit of Support)",
+      "definition": "A supplementary form filed when sponsoring someone. Key fields are the sponsor's last name, address, Social Security Number, and signature."
+    },
+    {
+      "term": "Form I-94",
+      "definition": "The Arrival/Departure Record, used as proof of legal status."
+    },
+    {
+      "term": "EAD",
+      "definition": "Employment Authorization Document, a proof-of-status document included when applicable."
+    },
+    {
+      "term": "Form I-797",
+      "definition": "Notice of Action, an immigration-specific supporting document included when applicable."
+    },
+    {
+      "term": "Form I-693",
+      "definition": "The medical examination form required when applying for a green card."
+    },
+    {
+      "term": "Immediate Relative Immigrant Visa",
+      "definition": "A family-based green card category for close family members of U.S. citizens: spouses, unmarried children under 21, and parents."
+    },
+    {
+      "term": "VAWA / SIJ",
+      "definition": "The Violence Against Women Act and Special Immigrant Juvenile status for minors. Both are special categories that may offer unique paths to permanent residency."
+    },
+    {
+      "term": "Shepardizing / KeyCiting",
+      "definition": "Using citation tools to check regularly that cases and statutes are still good law."
+    },
+    {
+      "term": "Billable hours",
+      "definition": "Hours spent working on a client's case that can be charged to that client."
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "title": "Immigration Law - Training Day 4",
+      "text": "Title slide: Legal Support Help, Immigration Law Training Day 4, US flag and wooden letters spelling VISA."
+    },
+    {
+      "n": 2,
+      "title": "Objective",
+      "text": "Empower virtual assistants with the necessary skills to proficiently utilize the technology and software essential for Immigration Law practices."
+    },
+    {
+      "n": 3,
+      "title": "Training Agenda",
+      "text": "The Immigration Assistant Role; Tasks Overview and Workflows; Communication/Client Management; Filing Forms; Utilization of Legal Research Tools; Case Management Systems; Billable Hours and Tracking."
+    },
+    {
+      "n": 4,
+      "title": "The Legal Assistant Role",
+      "text": "The Immigration Legal Assistant aids clients and legal staff in immigration issues, including asylum, status adjustment, guardianship, and family-based petitions. They collaborate with Legal Services staff and interpreters to provide culturally sensitive client services. By enhancing client communication and managing documents meticulously, they improve workflow efficiency, enabling attorneys to concentrate on legal strategies and client representation."
+    },
+    {
+      "n": 5,
+      "title": "Non-Negotiable Soft Skills: Attention to Detail",
+      "text": "Immigration law requires precise accuracy to avoid serious consequences for clients. Legal assistants must refine document review skills, ensure forms are correctly completed, and verify deadlines and submission requirements. Using checklists and proofreading strategies is essential to maintain focus and prevent oversights."
+    },
+    {
+      "n": 6,
+      "title": "Non-Negotiable Soft Skills: Collaboration and Communication",
+      "text": "Successful collaboration is crucial for immigration assistants working with attorneys, clients, and government agencies. They should prioritize clear communication, simplifying complex immigration concepts for clients and effectively relaying updates to attorneys."
+    },
+    {
+      "n": 7,
+      "title": "Non-Negotiable Soft Skills: Extensive Legal Knowledge",
+      "text": "A solid understanding of immigration law, policies, and procedures is crucial for managing family-based petitions, employment visas, and asylum applications, along with staying updated on legal changes."
+    },
+    {
+      "n": 8,
+      "title": "Non-Negotiable Soft Skills: Data Management",
+      "text": "Handling sensitive client information demands strong data management skills. Legal assistants must implement best practices for confidentiality, organize electronic and physical files, and utilize case management software. Emphasizing data security protocols and maintaining accurate records is also essential."
+    },
+    {
+      "n": 9,
+      "title": "Non-Negotiable Soft Skills: Organization",
+      "text": "Immigration Legal Assistants manage multiple cases with varying deadlines. They should focus on prioritizing tasks, creating efficient filing systems, and utilizing calendars and project management tools to maintain a structured workflow and meet client needs."
+    },
+    {
+      "n": 10,
+      "title": "Non-Negotiable Soft Skills: Multi-Tasking",
+      "text": "Handling numerous responsibilities while maintaining quality is crucial in a fast-paced legal environment, including time management techniques and methods to sustain productivity under pressure. Simulating a high-energy work setting helps assistants practice balancing tasks, such as managing client communications while preparing documents for submission."
+    },
+    {
+      "n": 11,
+      "title": "Roles of Immigration VA",
+      "text": "Case Preparation: assisting in gathering and organizing documents needed for immigration applications, petitions, and cases. Client Interaction: communicating with clients to collect information, answer questions, and provide case updates. Document Review: reviewing client-submitted documents for completeness and accuracy, ensuring all necessary materials are included."
+    },
+    {
+      "n": 12,
+      "title": "Roles of Immigration VA",
+      "text": "Form Filing: preparing and filing immigration forms with the appropriate government agencies, ensuring compliance with procedural requirements. Research: conducting legal research on immigration laws, policies, and regulations to assist attorneys in case preparation. Database Management: maintaining and updating case management systems and client databases to track case progress and deadlines."
+    },
+    {
+      "n": 13,
+      "title": "Roles of Immigration VA",
+      "text": "Compliance Monitoring: staying updated on immigration laws and regulations for compliance. Transcription/Documentation: transcribing client interviews and attorney notes, then creating summaries or reports as needed. Scheduling: coordinating client and attorney appointments, consultations, and hearings."
+    },
+    {
+      "n": 14,
+      "title": "Roles of Immigration VA",
+      "text": "Billing Support: assisting with billing by tracking case hours and preparing invoices. Support: supporting clients through the entire process, from filing to understanding their case. Administrative Tasks: answering phones, handling emails, and organizing files."
+    },
+    {
+      "n": 15,
+      "title": "Client Communication: Setting Clear Expectations",
+      "text": "Effective client communication in immigration cases builds trust and keeps clients informed and engaged throughout the process. Setting clear expectations: map out the immigration process, timelines and potential outcomes; develop a comprehensive roadmap that outlines the steps of the immigration process so clients clearly understand what to expect in each phase."
+    },
+    {
+      "n": 16,
+      "title": "Client Communication: Providing Regular Updates",
+      "text": "Keep clients informed about the status of their case, even if there are no significant developments. Use various communication methods (email, phone calls, text messages) to cater to client preferences."
+    },
+    {
+      "n": 17,
+      "title": "Client Communication: Active Listening",
+      "text": "Encourage clients to share their concerns and questions. Validate their feelings and provide reassurance and empathy."
+    },
+    {
+      "n": 18,
+      "title": "Client Communication: Cultural Sensitivity",
+      "text": "Be aware of cultural differences that may affect communication styles. Use interpreters when necessary to ensure understanding."
+    },
+    {
+      "n": 19,
+      "title": "Client Communication: Documentation",
+      "text": "Provide written summaries of conversations, decisions made, and next steps. Ensure clients understand the importance of documentation in their cases."
+    },
+    {
+      "n": 20,
+      "title": "Client Communication: Educational Resources/Feedback Mechanism",
+      "text": "Provide clients with informational materials about immigration law and their specific cases. Encourage clients to provide feedback on the communication process."
+    },
+    {
+      "n": 21,
+      "title": "Client Communication: Confidentiality and Trust",
+      "text": "Emphasize the confidentiality of their information. Build a rapport to foster trust and open communication."
+    },
+    {
+      "n": 22,
+      "title": "Client Communication: Legal Language Simplification",
+      "text": "Avoid legal jargon; explain terms in simple language. Ensure clients fully understand their rights and options."
+    },
+    {
+      "n": 23,
+      "title": "Filing Forms",
+      "text": "Completing forms is an essential part of the immigration process. Ensuring the accuracy of these forms is crucial for efficient processing, adherence to legal requirements, and safeguarding clients' interests. Dedicating the necessary time to file correctly can result in a more seamless experience for both the legal team and the clients they assist."
+    },
+    {
+      "n": 24,
+      "title": "Filing Forms: Significance of Effective Form Compliance",
+      "text": "Avoiding delays; reducing Requests for Evidence (RFEs); preventing denials; enhancing credibility."
+    },
+    {
+      "n": 25,
+      "title": "Filing Forms: Significance of Effective Form Compliance (cont.)",
+      "text": "Legal compliance; client confidence; streamlining communication; cost efficiency; maintaining records."
+    },
+    {
+      "n": 26,
+      "title": "Filing Forms: Identify Required Forms",
+      "text": "Determine eligibility: based on the client's immigration goals, identify which forms are needed (e.g., I-130 for family petitions, I-485 for adjustment of status). Check for additional forms: some applications may require supplementary forms (e.g., I-864 for affidavit of support)."
+    },
+    {
+      "n": 27,
+      "title": "Filing Forms: Gather Supporting Documentation",
+      "text": "Document checklist: create a checklist of required supporting documents (e.g., passports, birth certificates, marriage certificates). Client collaboration: work with the client to gather and verify all necessary documentation."
+    },
+    {
+      "n": 28,
+      "title": "Gather Supporting Documentation: Identity and Civil Documents",
+      "text": "Passport (biographical page and any visa stamps); birth certificate (translated if not in English); national ID card; marriage certificate (if applicable); divorce or annulment decree (if applicable); death certificate (if applying as a widow/widower); name change documents (if applicable)."
+    },
+    {
+      "n": 29,
+      "title": "Gather Supporting Documentation: Proof of Legal Status",
+      "text": "Visa copy (if in the U.S.); I-94 Arrival/Departure Record; Employment Authorization Document (EAD) (if applicable); Permanent Resident Card (Green Card) (if applying for renewal or citizenship)."
+    },
+    {
+      "n": 30,
+      "title": "Gather Supporting Documentation: Proof of Relationship (Family-Based Applications)",
+      "text": "Marriage certificate; joint bank statements; lease agreements or mortgage documents (showing joint ownership/residence); photos together (family or relationship proof); affidavits from friends/family (confirming the relationship)."
+    },
+    {
+      "n": 31,
+      "title": "Gather Supporting Documentation: Financial Documents",
+      "text": "Tax returns (past 3 years); bank statements (recent 3-6 months); pay stubs (recent 3-6 months); letter from employer (confirming job position and salary); Affidavit of Support (Form I-864) (if sponsoring someone)."
+    },
+    {
+      "n": 32,
+      "title": "Gather Supporting Documentation: Immigration-Specific Documents",
+      "text": "Form I-797 (Notice of Action) (if applicable); previous immigration filings (if relevant); asylum/refugee documents (if applicable)."
+    },
+    {
+      "n": 33,
+      "title": "Gather Supporting Documentation: Criminal and Background Records (If Applicable)",
+      "text": "Police clearance certificates (if required); court disposition records (for any past legal issues); FBI background check (if needed)."
+    },
+    {
+      "n": 34,
+      "title": "Gather Supporting Documentation: Medical and Health Records; Special Cases",
+      "text": "Medical and health records: medical examination (Form I-693) (if applying for a green card); vaccination records. Special cases (business, investment, or employment-based applications): employment offer letter; business ownership documents; investment records; letters of recommendation."
+    },
+    {
+      "n": 35,
+      "title": "Filing Forms: Complete the Forms",
+      "text": "Accurate information: fill out forms carefully, ensuring all information is accurate and consistent with supporting documents. Use correct versions: always use the most recent version of each form available on the USCIS website."
+    },
+    {
+      "n": 36,
+      "title": "Filing Forms: Review and Edit",
+      "text": "Internal review: conduct a thorough review of the completed forms to catch any errors or omissions. Client review: share the forms with the client for their review and approval, allowing them to clarify any discrepancies."
+    },
+    {
+      "n": 37,
+      "title": "Filing Forms: Sign and Date Forms",
+      "text": "Client signatures: ensure all necessary signatures are obtained from the client and any co-applicants or sponsors. Correct dates: make sure that all dates are accurately filled out."
+    },
+    {
+      "n": 38,
+      "title": "Filing Forms: Prepare the Filing Package",
+      "text": "Organize documents: assemble the completed forms and supporting documents in a logical order. Cover letter: consider including a cover letter summarizing the contents of the filing package and the purpose of the application."
+    },
+    {
+      "n": 39,
+      "title": "Filing Forms: Choose Filing Method",
+      "text": "Electronic filing: if applicable, file forms online using the USCIS e-filing system, following the prompts for each application type. Paper filing: if filing by mail, ensure forms are sent to the correct address based on the instructions provided by USCIS."
+    },
+    {
+      "n": 40,
+      "title": "Filing Forms: Make Copies, Submit and Track",
+      "text": "Retain copies of all submitted forms and documents for records. Ensure receipt of a confirmation email for electronic filings or use certified mail for paper submissions. Track the application status online using the receipt number from USCIS."
+    },
+    {
+      "n": 41,
+      "title": "Filing Forms: Follow Up",
+      "text": "Monitor progress by checking for updates or Requests for Evidence (RFEs) and inform the client of any developments. Prepare the client for any necessary interviews related to the application."
+    },
+    {
+      "n": 42,
+      "title": "Filing Forms: Form Filing Tips",
+      "text": "To ensure your client's Form I-864 is accepted, complete it accurately, focusing on these key fields: sponsor's last name, sponsor's address, sponsor's Social Security Number, sponsor's signature. Filing tips: refer to the Tips for Filing Forms by Mail page for guidance. Ensure the client signs the form to avoid denial."
+    },
+    {
+      "n": 43,
+      "title": "Types of Permanent Visas",
+      "text": "Family-based green cards: Immediate Relative Immigrant Visas for close family members of U.S. citizens (spouses, unmarried children under 21, parents); Family Preference Immigrant Visas for other relatives of U.S. citizens and some relatives of lawful permanent residents (siblings, married children). Employment-based green cards: priority workers; professionals with advanced degrees or aliens of exceptional ability; skilled workers, professionals, and needed unskilled workers. Asylum and refugee status: individuals granted asylum or refugee status can apply for a Green Card after one year."
+    },
+    {
+      "n": 44,
+      "title": "Types of Permanent Visas (cont.)",
+      "text": "Diversity Visa Lottery: a limited number of visas each year for individuals from countries with low immigration rates to the U.S. Special categories: groups such as those under the Violence Against Women Act (VAWA) or Special Immigrant Juvenile (SIJ) status for minors may have unique paths to permanent residency. Long-term temporary residents: individuals who have lived in the U.S. on a temporary basis for a certain period may qualify for a Green Card through specific provisions."
+    },
+    {
+      "n": 45,
+      "title": "Types of Permanent Visas (cont.)",
+      "text": "L-1 visas: intracompany transferee executive/manager; intracompany transferee specialized knowledge. P visas: athlete; member of an internationally recognized entertainment group. R-1 visas: ministers and non-ministers for temporary religious work in the U.S. (Note: shown under the 'Types of Permanent Visas' heading on the slide.)"
+    },
+    {
+      "n": 46,
+      "title": "Immigration Agencies and Non-Immigrant Visas",
+      "text": "U.S. Customs and Border Protection (CBP), U.S. Citizenship and Immigration Services (USCIS), and Immigration and Customs Enforcement (ICE) collect and share immigration statistics; they manage lawful immigration, protect borders, and uphold America's values. Each year the U.S. issues temporary non-immigrant visas to tourists, foreign students, and temporary workers for varying durations. Some employment-based visas have annual caps, while tourist and student visas have no numerical restrictions."
+    },
+    {
+      "n": 47,
+      "title": "Types of Temporary Visas",
+      "text": "H visas: specialty occupations. O visas: individuals with extraordinary ability or achievement. E visas: treaty traders and qualified employees; certain \"specialty occupation\" professionals from Australia."
+    },
+    {
+      "n": 48,
+      "title": "Utilization of Legal Research Tools: Types of Legal Research Tools",
+      "text": "Databases: use platforms like Westlaw, LexisNexis, and Bloomberg Law for case law, statutes, and secondary sources. Government websites: access official resources like USCIS, ICE, and the Department of State for up-to-date immigration policies and procedures. Legal journals and blogs: follow publications focusing on immigration law to stay informed on recent developments and analyses."
+    },
+    {
+      "n": 49,
+      "title": "Utilization of Legal Research Tools: Stay Organized",
+      "text": "Research notes: keep detailed notes of your findings, including citation information. Case management tools: use CMS software like Clio or PracticePanther to manage research alongside case files and client information."
+    },
+    {
+      "n": 50,
+      "title": "Utilization of Legal Research Tools: Citing Sources",
+      "text": "Citation tools: utilize citation management tools to ensure proper formatting of legal citations (e.g., Zotero, EndNote). Follow local rules: always adhere to jurisdiction-specific citation formats."
+    },
+    {
+      "n": 51,
+      "title": "Utilization of Legal Research Tools: Updating Research",
+      "text": "Shepardizing/KeyCiting: regularly check the validity of cases and statutes using citation tools to ensure they are still good law. Alerts: always adhere to jurisdiction-specific citation formats (text as shown on slide). (Note: the Alerts text repeats the citation-format line from the previous slide.)"
+    },
+    {
+      "n": 52,
+      "title": "Utilization of Legal Research Tools: Collaboration",
+      "text": "Team research: collaborate with colleagues to share insights and findings. Consult experts: when in doubt, consult with more experienced practitioners or specialists in immigration law."
+    },
+    {
+      "n": 53,
+      "title": "Utilization of Legal Research Tools: Evaluating Sources",
+      "text": "Credibility: assess the credibility of sources and prioritize those that are authoritative and current. Bias awareness: be mindful of potential biases in publications and analyses."
+    },
+    {
+      "n": 54,
+      "title": "Utilization of Legal Research Tools: Practical Application",
+      "text": "Case analysis: apply research findings directly to client cases to support arguments or strategies. Client communication: use research to provide clients with informed updates and guidance based on legal precedents."
+    },
+    {
+      "n": 55,
+      "title": "Case Management Systems - Common Platforms: Clio",
+      "text": "Clio features: cloud-based access; document management and storage; time tracking and billing; client portal for secure communication; integration with various applications, including email and accounting software. Screenshot of the Clio dashboard."
+    },
+    {
+      "n": 56,
+      "title": "Case Management Systems - Common Platforms: LawLogix",
+      "text": "LawLogix features: specialized for immigration law; case management tailored to immigration forms and processes; document assembly tools; e-filing capabilities; compliance tracking and reporting. Screenshot of the LawLogix EDGE dashboard with reminders and expiration dates."
+    },
+    {
+      "n": 57,
+      "title": "Case Management Systems - Common Platforms: MyCase",
+      "text": "MyCase features: user-friendly interface; document management and secure storage; built-in billing and invoicing; client communication tools; calendar management with reminders. Screenshot of a MyCase reconciliation screen."
+    },
+    {
+      "n": 58,
+      "title": "Case Management Systems - Common Platforms: Filevine",
+      "text": "Filevine features: focus on collaboration and communication; document management and automation; customizable workflows and templates; case tracking and reporting; client portal for direct communication and updates. Screenshot of a Filevine activity feed."
+    },
+    {
+      "n": 59,
+      "title": "Case Management Systems - Common Platforms: CaseGuard",
+      "text": "CaseGuard features: designed specifically for immigration law; case management and client tracking; document management with secure access; billing and invoicing features; customizable reports for tracking case metrics."
+    },
+    {
+      "n": 60,
+      "title": "Case Management Systems - Common Platforms: Cura",
+      "text": "Cura features: focused on immigration and family law; customizable workflows for different case types; secure client communication and document sharing; built-in time tracking and billing; reporting tools for case management. The screenshot shown appears to be unrelated software (Ultimaker Cura)."
+    },
+    {
+      "n": 61,
+      "title": "Case Management Systems - Common Platforms: Docketwise",
+      "text": "Docketwise features: immigration-specific CMS with form automation; comprehensive case management tools; client portal for easy access to documents; e-filing capabilities; collaboration tools for teams. Screenshot of the Docketwise reports page."
+    },
+    {
+      "n": 62,
+      "title": "Billable Hours and Tracking: Understanding Billable Hours",
+      "text": "Definition: billable hours are the hours spent working on a client's case that can be charged to that client. Importance: accurate tracking helps ensure that attorneys are compensated for their time and can also provide clients with transparency regarding fees."
+    },
+    {
+      "n": 63,
+      "title": "Billable Hours and Tracking: Establishing a Billing Structure",
+      "text": "Hourly rate: determine a clear hourly rate for different services (e.g., consultations, document preparation, court appearances). Flat fees: consider flat fees for specific services to simplify billing for clients. Retainers: use retainers for ongoing cases to ensure upfront payment."
+    },
+    {
+      "n": 64,
+      "title": "Billable Hours and Tracking: Tracking Tools and Software",
+      "text": "Time tracking software: use dedicated software like Toggl, Harvest, or Clio to record billable hours efficiently. Integrated CMS: many case management systems (e.g., PracticePanther, MyCase) have built-in time tracking features that allow easy logging of hours directly related to specific cases."
+    },
+    {
+      "n": 65,
+      "title": "Billable Hours and Tracking: Best Practices for Tracking Time",
+      "text": "Real-time tracking: encourage attorneys and office staff to log hours in real time to reduce errors and omissions. Detailed descriptions: require detailed descriptions for each entry, including the task performed and the time spent, to provide clarity for clients and internal records. Regular reviews: conduct regular reviews of time entries to ensure accuracy and completeness."
+    },
+    {
+      "n": 66,
+      "title": "Billable Hours and Tracking: Setting Up Client Billing",
+      "text": "Transparent invoices: create clear invoices that itemize billable hours, including dates, descriptions, and rates. Client communication: inform clients upfront about your billing practices and what constitutes billable hours to avoid misunderstandings."
+    },
+    {
+      "n": 67,
+      "title": "Billable Hours and Tracking: Utilizing Billable Hours for Efficiency",
+      "text": "Performance metrics: analyze billable hours to understand staff productivity and identify areas for improvement. Budgeting: use historical billing data to set budgets for future cases and manage client expectations regarding costs."
+    },
+    {
+      "n": 68,
+      "title": "Billable Hours and Tracking: Compliance and Ethical Considerations",
+      "text": "Accuracy: ensure that all recorded hours are accurate and reflect the work done to avoid potential ethical issues. Confidentiality: maintain client confidentiality when documenting time entries, especially if using shared software."
+    },
+    {
+      "n": 69,
+      "title": "Billable Activities: Client Meetings",
+      "text": "Consultations with clients (initial and follow-up meetings); strategy sessions or discussions regarding case progress."
+    },
+    {
+      "n": 70,
+      "title": "Billable Activities: Research",
+      "text": "Legal research related to specific cases, including statutes, case law, and regulations; researching immigration policies, procedures, or changes that impact a client's case."
+    },
+    {
+      "n": 71,
+      "title": "Billable Activities: Document Preparation",
+      "text": "Drafting and preparing immigration applications, petitions, and supporting documents; reviewing and revising client documents for submission to immigration authorities."
+    },
+    {
+      "n": 72,
+      "title": "Billable Activities: Correspondence",
+      "text": "Writing and sending emails or letters to clients, opposing counsel, or government agencies related to a case; preparing responses to requests for evidence (RFEs) or other communications from immigration authorities."
+    },
+    {
+      "n": 73,
+      "title": "Billable Activities: Filing and Submissions",
+      "text": "E-filing applications or petitions with immigration agencies; preparing and submitting responses to legal inquiries or appeals."
+    },
+    {
+      "n": 74,
+      "title": "Billable Activities: Court Appearances",
+      "text": "Attending court hearings, interviews, or appointments with immigration officials; representation at hearings related to immigration cases."
+    },
+    {
+      "n": 75,
+      "title": "Billable Activities: Client Follow-Up",
+      "text": "Follow-up communications to check on the status of a case or respond to client inquiries regarding ongoing matters."
+    },
+    {
+      "n": 76,
+      "title": "Billable Activities: Training Specific to Cases",
+      "text": "Training sessions directly related to the specifics of a client's case or legal strategy."
+    },
+    {
+      "n": 77,
+      "title": "Non-Billable Work: Administrative Tasks",
+      "text": "General office administration (e.g., filing, organizing case files); scheduling appointments or managing calendars."
+    },
+    {
+      "n": 78,
+      "title": "Non-Billable Work: Internal Meetings",
+      "text": "Staff meetings or team discussions that do not directly involve a specific client's case; training sessions unrelated to current client work."
+    },
+    {
+      "n": 79,
+      "title": "Non-Billable Work: Firm Management",
+      "text": "Activities related to the overall management and administration of the law firm; financial management tasks, such as bookkeeping or payroll."
+    },
+    {
+      "n": 80,
+      "title": "Non-Billable Work: Training and Development",
+      "text": "Staff training that is not directly applicable to specific cases; professional development workshops that do not directly relate to client work."
+    },
+    {
+      "n": 81,
+      "title": "Billable Hours and Tracking: Implementation",
+      "text": "Documentation: ensure all staff are aware of these definitions (billable vs. non-billable) through training and written guidelines. Tracking: utilize time tracking software that allows categorization of billable versus non-billable work."
+    },
+    {
+      "n": 82,
+      "title": "Conclusion",
+      "text": "The Immigration Assistant role includes managing client communications and case management to facilitate the immigration process. Key tasks involve filing forms, using legal research tools to stay updated on immigration laws, organizing client information, and monitoring billable hours for invoicing. Immigration Assistants support attorneys and ensure clients receive timely and thorough service through effective workflows and communication."
+    },
+    {
+      "n": 83,
+      "title": "Questions?",
+      "text": "Closing slide inviting questions, with the Legal Support Help logo and a photo of three people wrapped in a US flag."
+    },
+    {
+      "n": 84,
+      "title": "Thank You!!",
+      "text": "Thank-you slide with the Legal Support Help logo and a smiling woman holding a US flag."
+    },
+    {
+      "n": 85,
+      "title": "Legal Support Help",
+      "text": "Closing slide showing the Legal Support Help logo only."
+    }
+  ],
+  "lab": {
+    "title": "Practice Lab: Marriage-Based Green Card Filing Package",
+    "role": "Legal assistant (virtual assistant) at an immigration law firm",
+    "scenario": "You support attorney Grace Whitfield at a small immigration firm that uses a cloud case management system. A new client, Ana Lucia Ferreira, is a Brazilian national living in the United States. She married U.S. citizen Daniel Reyes eight months ago. After the consultation, the attorney decided to prepare a family-based package so Daniel can petition for Ana and Ana can adjust status to permanent resident, with Daniel acting as financial sponsor. Ana's English is limited, and she says she feels anxious because a friend's case was delayed for months. Your job is to set up the file: confirm the forms, build the document checklist, review what the clients have uploaded, assemble and submit the filing package, keep the clients informed, and log your time correctly. Use Exhibits A to C. Follow the firm's procedures as taught in Day 4, and escalate legal judgment calls to the attorney.",
+    "exhibits": [
+      {
+        "label": "Exhibit A - Client intake notes",
+        "content": "Matter: Reyes / Ferreira - family-based petition and adjustment of status\nPetitioner: Daniel Reyes, U.S. citizen, employed as a warehouse supervisor\nBeneficiary: Ana Lucia Ferreira, Brazilian national, currently in the U.S.\nMarried: 8 months ago; living together in a leased apartment\nLanguage: Ana prefers Portuguese; Daniel speaks English\nPreferred contact: Ana - text messages; Daniel - email\nAttorney instruction: prepare the family petition, adjustment of status, and affidavit of support. Daniel is the sponsor."
+      },
+      {
+        "label": "Exhibit B - Documents uploaded to the client portal",
+        "content": "1. Ana - passport biographical page and visa stamp\n2. Ana - birth certificate (in Portuguese, no translation)\n3. Ana - I-94 Arrival/Departure Record\n4. Marriage certificate\n5. Daniel - tax returns for the past 3 years\n6. Daniel - pay stubs, last 2 months\n7. Draft Form I-864: sponsor name, address and SSN filled in; sponsor signature blank\n8. No joint financial or residence documents uploaded yet"
+      },
+      {
+        "label": "Exhibit C - Your draft time entries (this week)",
+        "content": "A. 0.8 h - Drafted family petition and adjustment of status forms for Reyes/Ferreira\nB. 0.3 h - Scheduled the attorney's calendar for next week\nC. 0.4 h - Phone call with Daniel responding to his question on case status\nD. 1.0 h - Firm-wide staff meeting on office procedures\nE. 0.6 h - Researched a recent USCIS policy change affecting this case\nF. 0.5 h - Organized general office files"
+      }
+    ],
+    "tasks": [
+      {
+        "type": "mc",
+        "prompt": "Based on the attorney's instruction in Exhibit A, which set of forms should you open in the case management system for this matter?",
+        "options": [
+          "I-130 (family petition), I-485 (adjustment of status), and I-864 (affidavit of support)",
+          "I-485 and I-693 only",
+          "I-130 and I-797 only",
+          "I-864 and I-94 only"
+        ],
+        "answer": 0,
+        "explanation": "The deck gives I-130 for family petitions and I-485 for adjustment of status, and notes that some applications need supplementary forms such as the I-864 affidavit of support. Daniel is the sponsor, so the I-864 is needed. The I-797 is a Notice of Action and the I-94 is an arrival/departure record; neither is an application form you prepare here.",
+        "slideRef": 26
+      },
+      {
+        "type": "multi",
+        "prompt": "Select ALL that apply: Exhibit B shows no joint documents yet. Which items should you add to the checklist as proof of relationship for this family-based application?",
+        "options": [
+          "Joint bank statements",
+          "Lease agreement showing joint residence",
+          "Photos of the couple together",
+          "Affidavits from friends or family confirming the relationship",
+          "Letter from Daniel's employer confirming position and salary",
+          "FBI background check"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explanation": "The proof-of-relationship list for family-based applications covers the marriage certificate, joint bank statements, lease or mortgage documents showing joint ownership or residence, photos together, and affidavits from friends or family. An employer letter is a financial document (slide 31), and an FBI check falls under criminal and background records (slide 33).",
+        "slideRef": 30
+      },
+      {
+        "type": "mc",
+        "prompt": "Ana's birth certificate (Exhibit B, item 2) is in Portuguese with no translation. What is the correct next step?",
+        "options": [
+          "Accept it as is, because birth certificates are only needed for citizenship applications",
+          "Ask the client for a translation, because birth certificates must be translated if not in English",
+          "Replace it with her national ID card, which makes the birth certificate unnecessary",
+          "Remove it from the package to avoid confusing the reviewing officer"
+        ],
+        "answer": 1,
+        "explanation": "The identity and civil documents checklist says birth certificate (translated if not in English). Work with the client to gather and verify the missing translation.",
+        "slideRef": 28
+      },
+      {
+        "type": "mc",
+        "prompt": "During your internal review you notice the draft I-864 (Exhibit B, item 7) has the sponsor's name, address, and SSN filled in but no signature. What should you do?",
+        "options": [
+          "File it now and send the signature page later if USCIS asks",
+          "Type Daniel's name in the signature field so the package is complete",
+          "Make sure Daniel signs and dates the form before filing, because a missing signature can lead to denial",
+          "Have Ana sign it, since she is the applicant"
+        ],
+        "answer": 2,
+        "explanation": "The I-864 key fields are the sponsor's last name, address, SSN, and signature, and the deck warns to ensure the form is signed to avoid denial. Signatures must come from the client and any co-applicants or sponsors, with correct dates (slide 37). Never sign on a client's behalf.",
+        "slideRef": 42
+      },
+      {
+        "type": "open",
+        "prompt": "All documents are now collected and signed. Describe how you will assemble and submit the filing package, and what you will do immediately afterward. Include your outline for the cover letter.",
+        "modelAnswer": "I will assemble the completed, signed forms (I-130, I-485, I-864) and the supporting documents in a logical order: forms first, then identity and civil documents (passport, translated birth certificate, marriage certificate), proof of status (I-94), relationship evidence (joint bank statements, lease, photos, affidavits), and financial evidence (tax returns, pay stubs, employer letter). I will include a cover letter summarizing the package contents and the purpose of the application. Before submitting, I will confirm we are using the most recent USCIS form versions. If we file electronically, I will follow the e-filing prompts and keep the confirmation email. If we file on paper, I will mail the package to the correct USCIS address and use certified mail. I will keep a complete copy of everything submitted, record the USCIS receipt number in the CMS, and track the case status online.",
+        "rubric": [
+          "Assembles forms and supporting documents in a logical order",
+          "Includes a cover letter summarizing contents and purpose",
+          "Confirms current form versions and the correct filing method or address",
+          "Retains copies and uses a confirmation email or certified mail",
+          "Records the receipt number and tracks status online"
+        ],
+        "slideRef": 38
+      },
+      {
+        "type": "mc",
+        "prompt": "The attorney decides to file this package on paper. Which step best protects the firm and the client?",
+        "options": [
+          "Mail it to the closest USCIS office and keep no copy, to protect client confidentiality",
+          "Send it to the address in the USCIS instructions by certified mail and keep copies of everything submitted",
+          "Email scanned copies to USCIS in place of the paper package",
+          "Send it by regular mail and rely on the client to track it"
+        ],
+        "answer": 1,
+        "explanation": "For paper filing, send forms to the correct address according to USCIS instructions (slide 39), retain copies of all submitted forms and documents, and use certified mail for paper submissions (slide 40).",
+        "slideRef": 40
+      },
+      {
+        "type": "open",
+        "prompt": "Two weeks after filing, there is no news beyond the receipt notice. Ana prefers text and limited English, and she is anxious about delays. Draft a short update message to her, and say how you will document it.",
+        "modelAnswer": "Message (sent in Portuguese through the firm's interpreter or approved translation): 'Hi Ana, this is [name] from attorney Whitfield's office. Your application was received and we are tracking it with the receipt number. There are no new developments yet, which is normal at this stage. Next steps: we will check for any requests for more documents and let you know right away, and we will help you prepare if an interview is scheduled. Your information is kept confidential. Please text me any questions.' I will then save a written summary of the update, the decisions, and the next steps in the CMS case notes, and log the time as client follow-up.",
+        "rubric": [
+          "Gives an update even though there are no significant developments",
+          "Uses the client's preferred channel and an interpreter or translation for cultural and language sensitivity",
+          "Uses plain language without jargon and explains next steps (RFE monitoring, interview preparation)",
+          "Reassures the client with empathy and emphasizes confidentiality",
+          "Documents a written summary in the case file"
+        ],
+        "slideRef": 16
+      },
+      {
+        "type": "multi",
+        "prompt": "Select ALL that apply: Review your draft time entries in Exhibit C. Which entries are billable to the Reyes/Ferreira matter?",
+        "options": [
+          "A. Drafting the family petition and adjustment of status forms",
+          "B. Scheduling the attorney's calendar",
+          "C. Phone call answering Daniel's case-status question",
+          "D. Firm-wide staff meeting on office procedures",
+          "E. Researching a USCIS policy change affecting this case",
+          "F. Organizing general office files"
+        ],
+        "answer": [
+          0,
+          2,
+          4
+        ],
+        "explanation": "Document preparation (slide 71), client follow-up on case status (slide 75), and research on policies that affect a client's case (slide 70) are billable. Scheduling and calendar management and general filing or organizing are non-billable administrative tasks (slide 77). Staff meetings that do not involve a specific client's case are non-billable internal meetings (slide 78).",
+        "slideRef": 77
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "You are preparing three petitions with different deadlines, and last month an oversight caused a filing to be rejected. According to the course, which practice best prevents this kind of error?",
+      "options": [
+        "Relying on memory for recurring form fields",
+        "Using checklists and proofreading strategies while verifying deadlines and submission requirements",
+        "Letting the client complete the forms without review",
+        "Submitting early and correcting errors after USCIS responds"
+      ],
+      "answer": 1,
+      "explanation": "Under attention to detail, the deck says to verify deadlines and submission requirements and to use checklists and proofreading strategies to stay focused and prevent oversights.",
+      "slideRef": 5
+    },
+    {
+      "q": "A client's case has had no developments for six weeks. What does the course recommend?",
+      "options": [
+        "Wait until there is news so the client is not bothered",
+        "Contact the client only if they call first",
+        "Keep the client informed of their case status anyway, using their preferred communication method",
+        "Send the client the full case file every week"
+      ],
+      "answer": 2,
+      "explanation": "Under providing regular updates, the deck says to keep clients informed even if there are no significant developments, using email, phone, or text to suit the client's preference.",
+      "slideRef": 16
+    },
+    {
+      "q": "During an intake call, it becomes clear the client is struggling to understand questions in English. What is the most appropriate step?",
+      "options": [
+        "Use an interpreter to ensure understanding",
+        "Speak more slowly and continue the call in English",
+        "Ask a family member to fill out the forms",
+        "Postpone the case until the client learns more English"
+      ],
+      "answer": 0,
+      "explanation": "Under cultural sensitivity, the deck says to be aware of cultural differences and to use interpreters when necessary to ensure understanding.",
+      "slideRef": 18
+    },
+    {
+      "q": "A new assistant asks why the firm spends so much time making sure forms are accurate. Which answer matches the course?",
+      "options": [
+        "Accurate forms guarantee approval",
+        "Accuracy only matters for paper filings",
+        "USCIS charges extra fees for corrections",
+        "Effective form compliance helps avoid delays, reduce RFEs, and prevent denials"
+      ],
+      "answer": 3,
+      "explanation": "The significance of effective form compliance includes avoiding delays, reducing Requests for Evidence, preventing denials, and enhancing credibility.",
+      "slideRef": 24
+    },
+    {
+      "q": "You find a blank copy of an I-130 saved in the shared drive two years ago. What should you do before completing the client's form?",
+      "options": [
+        "Use it, since form content rarely changes",
+        "Download the most recent version of the form from the USCIS website",
+        "Ask the client which version they prefer",
+        "Use it, but add a note in the cover letter"
+      ],
+      "answer": 1,
+      "explanation": "Under completing the forms, the deck says to always use the most recent version of each form available on the USCIS website.",
+      "slideRef": 35
+    },
+    {
+      "q": "The forms are complete and your internal review found no errors. What step does the course call for next, before signatures and filing?",
+      "options": [
+        "File immediately to save time",
+        "Send the forms to opposing counsel",
+        "Share the forms with the client for review and approval so they can clarify any discrepancies",
+        "Archive the drafts in the CMS"
+      ],
+      "answer": 2,
+      "explanation": "Review and edit has two parts: an internal review to catch errors or omissions, then a client review and approval in which the client can clarify discrepancies.",
+      "slideRef": 36
+    },
+    {
+      "q": "A client was granted asylum and asks when they can apply for a Green Card. Based on the course material, what is the answer?",
+      "options": [
+        "Immediately upon the asylum grant",
+        "After five years",
+        "Only through the Diversity Visa Lottery",
+        "After one year"
+      ],
+      "answer": 3,
+      "explanation": "The deck states that individuals granted asylum or refugee status can apply for a Green Card after one year. Eligibility questions should still go to the attorney.",
+      "slideRef": 43
+    },
+    {
+      "q": "A U.S. citizen wants to sponsor her 19-year-old unmarried son. Under the categories presented, which category applies?",
+      "options": [
+        "Immediate Relative Immigrant Visa",
+        "Family Preference Immigrant Visa",
+        "Diversity Visa Lottery",
+        "Employment-based priority worker"
+      ],
+      "answer": 0,
+      "explanation": "Immediate Relative Immigrant Visas cover close family members of U.S. citizens: spouses, unmarried children under 21, and parents. Family preference covers relatives such as siblings and married children.",
+      "slideRef": 43
+    },
+    {
+      "q": "Before the attorney cites a court decision you found in a research memo, what should you do to make sure the decision can still be relied on?",
+      "options": [
+        "Check how often the case appears on legal blogs",
+        "Shepardize or KeyCite it to confirm it is still good law",
+        "Reformat the citation in Zotero",
+        "Ask the client whether they have heard of the case"
+      ],
+      "answer": 1,
+      "explanation": "Under updating research, the deck says to regularly check the validity of cases and statutes using citation tools (Shepardizing/KeyCiting) to make sure they are still good law. Citation managers such as Zotero only handle formatting.",
+      "slideRef": 51
+    },
+    {
+      "q": "A firm wants a case management system specialized for immigration law, with document assembly tools, e-filing, and compliance tracking and reporting. Which platform from the course matches that feature list?",
+      "options": [
+        "MyCase",
+        "Filevine",
+        "LawLogix",
+        "Clio"
+      ],
+      "answer": 2,
+      "explanation": "LawLogix is described as specialized for immigration law, with case management tailored to immigration forms, document assembly tools, e-filing, and compliance tracking and reporting.",
+      "slideRef": 56
+    },
+    {
+      "q": "Which of the following activities is billable to the client, according to the course?",
+      "options": [
+        "Managing the attorney's calendar",
+        "Attending a firm-wide staff meeting",
+        "Processing the firm's payroll",
+        "Preparing a response to a Request for Evidence on the client's case"
+      ],
+      "answer": 3,
+      "explanation": "Correspondence, including preparing RFE responses, is listed as billable. Calendar management is non-billable administration (slide 77), staff meetings are non-billable internal meetings (slide 78), and payroll is non-billable firm management (slide 79).",
+      "slideRef": 72
+    },
+    {
+      "q": "A client disputes an invoice, saying they cannot tell what they were charged for. Which practice from the course would most likely have prevented this?",
+      "options": [
+        "Transparent invoices that itemize billable hours with dates, descriptions, and rates, together with explaining billing practices upfront",
+        "Switching the client to a retainer after the dispute",
+        "Combining all time into a single monthly line item",
+        "Recording time once a month from memory"
+      ],
+      "answer": 0,
+      "explanation": "Under setting up client billing, the deck calls for invoices that itemize billable hours with dates, descriptions, and rates, and for telling clients upfront what counts as billable hours to avoid misunderstandings.",
+      "slideRef": 66
+    }
+  ]
+}
