@@ -118,8 +118,8 @@
         "LawLogix: specialized for immigration; tailored to immigration forms; document assembly; e-filing; compliance tracking and reporting.",
         "MyCase: user-friendly; secure document storage; built-in billing; client communication; calendar with reminders.",
         "Filevine: collaboration focus; document automation; customizable workflows and templates; client portal.",
-        "CaseGuard (as presented on the slide): client tracking, secure documents, billing and reports. Its fit for immigration practice could not be verified, so confirm with the vendor.",
-        "Cura (as presented on the slide): workflows, time tracking and billing. It could not be verified as an immigration product, and the slide's screenshot shows unrelated software.",
+        "INSZoom (Mitratech): built for immigration practices; case management, a USCIS form library with auto-fill, client questionnaires and portal, and deadline and compliance reporting.",
+        "eImmigration (Cerenade): immigration-specific case management, USCIS form preparation with auto-fill, a client portal, document management, and case status tracking.",
         "Docketwise: immigration-specific with form automation; client portal; e-filing; team collaboration."
       ]
     },
@@ -925,8 +925,7 @@
   "updates": [
     {
       "slides": [
-        39,
-        40
+        39
       ],
       "kind": "Outdated",
       "title": "Filing and payment changes",
@@ -961,9 +960,9 @@
         59,
         60
       ],
-      "kind": "Clarification",
-      "title": "Verify these products",
-      "text": "We could not confirm that CaseGuard or Cura is an immigration case management system. CaseGuard is best known as redaction software, and the screenshot on slide 60 shows Ultimaker Cura, a 3D-printing program. Confirm with the vendor before recommending either. The immigration-specific tools on these slides include Docketwise and LawLogix.",
+      "kind": "Slide error",
+      "title": "Case management products replaced",
+      "text": "CaseGuard (mainly redaction software) and Cura (the slide showed Ultimaker Cura, a 3D-printing program) could not be verified as immigration case management systems. The slides now present INSZoom (Mitratech) and eImmigration (Cerenade), both immigration-specific platforms, without product screenshots.",
       "sources": []
     }
   ]

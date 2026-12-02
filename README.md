@@ -21,23 +21,11 @@ Each day's content is stored in `content/dayN.json`. That covers slide text, sec
 
 The script validates slide counts and answer indexes, then writes `data/course.js`.
 
-## Legal review and updates (as of December 2, 2026)
-The slide images are kept as delivered. Each `content/dayN.json` has an `updates` list. Each entry names the slides it affects and its type (Outdated, Slide error, Clarification), gives the corrected rule, and links official sources. The portal uses these entries in three places:
-- a notice under each affected slide, plus an update count in the section index;
-- an "Updates to this deck" panel on each day's Key points tab;
-- a course-wide page at `#updates`, linked from the overview.
+## Legal review and slide revisions (as of December 2, 2026)
+Slides with outdated rules or errors were corrected **in the original deck design**. Only the wording changed; layout, fonts, colours and photos are kept.
+- Originals: `assets/slides/original/dayN/K.webp` (never edited).
+- Corrections: `content/slide_revisions/dayN.json`. Each entry is a set of text patches drawn over the original slide.
+- Rebuild: `python3 tools/revise_slides.py [N:K ...]` (needs Node with Playwright, plus Pillow). It renders the patches over each original and writes `assets/slides/dayN/K.webp`.
+- Revision log: each `content/dayN.json` has an `updates` list giving the reason and sources for each revision. The portal shows the list, with before and after images, at `#updates`.
 
-Summaries, lab answers and quiz questions follow the current rule, not the outdated slide. Major items:
-- Asylum fees under H.R. 1.
-- Form I-693 must be filed with the I-485.
-- The 09/18/26 edition of Form I-485 and the public charge rescission.
-- Electronic-only fee payment.
-- The 2025 civics test.
-- 2026 poverty guidelines.
-- EB-5 amounts, with an adjustment due January 1, 2027.
-- H-1B weighted selection and the $100,000 payment litigation.
-- Refugee ceilings, the Diversity Visa freeze and DACA.
-- PERM processing times.
-- Slide errors: wrong headings, wrong form numbers, and EB-2 spillover.
-
-Re-check the linked sources before each new cohort. Several items are in active litigation, and EB-5 amounts change on January 1, 2027.
+Re-check the sources before each new cohort. Several items are in active litigation (H-1B $100,000 payment, annual asylum fee, Diversity Visa program), and EB-5 amounts adjust on January 1, 2027.

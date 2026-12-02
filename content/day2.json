@@ -59,7 +59,7 @@
         "Core items: Form I-485; a copy of the Form I-797 receipt or approval notice for the I-130 (unless the I-130 is filed together with the I-485); two passport-style photos; a government-issued photo ID.",
         "Identity and entry: birth certificate; passport page with the nonimmigrant visa and admission or parole stamp (if applicable); Form I-94 or the CBP admission/parole stamp. An electronic I-94 can be downloaded and printed.",
         "Status and support: proof of continuous lawful status since arrival; Form I-864 or I-864EZ.",
-        "Form I-693 (medical exam) must be submitted with the I-485 for applicants who need it. Since December 2, 2024, USCIS may reject an I-485 filed without it. The slide's 'or later' option is outdated.",
+        "Form I-693 (medical exam) must be submitted with the I-485 for applicants who need it. Since December 2, 2024, USCIS may reject an I-485 filed without it.",
         "Submit only if applicable: certified police and court records; Form I-601; Form I-212; J-1/J-2 documentation of the 2-year foreign residence requirement under INA 212(e) (see Form I-612); Form I-508 for A, G or E status; Form I-566; I-485 Supplement A for Section 245(i).",
         "Every form with a filing fee needs the correct fee, unless the client is exempt or eligible for a fee waiver."
       ]
@@ -628,7 +628,7 @@
           "Form I-693 is filed with the Department of State, not USCIS."
         ],
         "answer": 0,
-        "explanation": "Slide 26 says the I-693 can follow later, but that rule is outdated. Since December 2, 2024, applicants who need a medical exam must submit Form I-693 with the I-485, and USCIS may reject an I-485 filed without it. The medical should be completed before the package is filed.",
+        "explanation": "Since December 2, 2024, applicants who need a medical exam must submit Form I-693 with the I-485, and USCIS may reject an I-485 filed without it. The medical exam should be completed before the package is filed.",
         "slideRef": 26
       },
       {
@@ -813,25 +813,6 @@
         {
           "label": "USCIS: Form I-485",
           "url": "https://www.uscis.gov/i-485"
-        }
-      ]
-    },
-    {
-      "slides": [
-        20,
-        29
-      ],
-      "kind": "Outdated",
-      "title": "Public charge rule changed",
-      "text": "DHS rescinded the 2022 public charge rule effective September 18, 2026. Officers now weigh the totality of the circumstances, and non-cash benefits can count going forward. From that date USCIS accepts only the 09/18/26 edition of Form I-485, with no grace period.",
-      "sources": [
-        {
-          "label": "USCIS: public charge guidance",
-          "url": "https://www.uscis.gov/newsroom/alerts/uscis-issues-guidance-on-making-public-charge-inadmissibility-determination"
-        },
-        {
-          "label": "National Law Review: revised Form I-485 takes effect Sept. 18",
-          "url": "https://natlawreview.com/article/revised-form-i-485-takes-effect-sept-18"
         }
       ]
     },

@@ -88,10 +88,10 @@
       "summary": "Covers the humanitarian path (refugees and asylum), the Diversity Immigrant Visa lottery, and investment-based immigration. Each has its own eligibility rules, filing deadlines, and numerical limits.",
       "keyPoints": [
         "Refugees must show a well-founded fear of persecution based on race, social group, political opinion, religion, or national origin, and apply from outside the U.S.",
-        "The President sets the annual refugee ceiling with Congress. The slides trace it from 110,000 (FY 2017) to 18,000 (FY 2020) to 125,000 (FY 2022-2025). Update: admissions were suspended in January 2025, and the FY2026 ceiling is 17,500.",
-        "Asylum: file Form I-589 within one year of arrival. Update: since July 2025 there is a $100 filing fee plus an annual fee while the application is pending (the slide says there is no fee).",
+        "The President sets the annual refugee ceiling with Congress. It fell from 110,000 (FY 2017) to 18,000 (FY 2020) and rose to 125,000 for FY 2022-2025. Admissions were suspended in January 2025, and the FY 2026 ceiling is 17,500.",
+        "Asylum: file Form I-589 within one year of arrival and pay the $100 filing fee (since July 2025), plus an annual fee while the application is pending.",
         "An asylum applicant may include a spouse and unmarried children under 21 who are physically present in the U.S., at filing or any time before a final decision.",
-        "The DV Program ('green card lottery') offers up to 50,000 randomly selected visas a year to nationals of low-immigration countries and is run by the State Department. Update: the program is in litigation, and DV-2027 registration has not opened.",
+        "The DV Program ('green card lottery') offers up to 50,000 randomly selected visas a year to nationals of low-immigration countries and is run by the State Department. As of December 2026, DV-2027 registration has not opened because of litigation.",
         "Diversity visa winners must adjust status by September 30 of the fiscal year; the visas do not roll over.",
         "Investment-based immigration grants residency through a substantial financial contribution; each program has its own requirements, so research and attorney consultation are essential."
       ]
@@ -104,7 +104,7 @@
       "keyPoints": [
         "Family-based green cards: immediate relative immigrant visas and family preference immigrant visas.",
         "Asylees and refugees can apply for a green card after one year; VAWA and SIJ cases have special paths to permanent residency.",
-        "Temporary classifications (shown on the slides under the 'Types of Permanent Visas' heading): L-1 intracompany transferees, P athletes and entertainment groups, R-1 religious workers, H specialty occupations, O extraordinary ability, E treaty traders.",
+        "Temporary classifications: L-1 intracompany transferees, P athletes and entertainment groups, R-1 religious workers, H specialty occupations, O extraordinary ability, and E treaty traders.",
         "K-1 (fiance(e)) visa: allows a foreign national engaged to a U.S. citizen to enter the U.S. to marry.",
         "H-1B: nonimmigrant visa for specialty occupations; B1/B2: business or tourism visitor ('Tourist Visa').",
         "An immigrant visa allows permanent residence; the sample states that upon endorsement it serves as a temporary I-551 for one year.",
@@ -250,7 +250,7 @@
     {
       "n": 5,
       "title": "Introduction: Refugee Admissions",
-      "text": "Every year, the U.S. President must engage with Congress to establish the annual quota of refugees admitted to the United States through the U.S. Refugee Admissions Program (USRAP). USRAP provides safety for individuals fleeing persecution and violence, showcasing the nation's commitment to humanitarian values and offering a fresh start in the United States."
+      "text": "Every year, the U.S. President must engage with Congress to establish the annual quota of refugees admitted to the United States through the U.S. Refugee Admissions Program (USRAP). USRAP provides safety for individuals fleeing persecution and violence, showcasing the nation's commitment to humanitarian values and offering a fresh start in the United States. For FY 2026 the ceiling is 17,500, the lowest in the program's history."
     },
     {
       "n": 6,
@@ -310,7 +310,7 @@
     {
       "n": 17,
       "title": "Immigration Terminologies",
-      "text": "Unlawful Presence: staying in the U.S. without legal status, which can lead to bars on re-entry after departure. Board of Immigration Appeals (BIA): the highest administrative body for interpreting and applying immigration laws. Immigration Judge (IJ): conducts removal proceedings and decides whether individuals should be removed or granted relief. SIJS: relief for minors abused, neglected, or abandoned by their parents. DACA: policy allowing certain undocumented individuals brought to the U.S. as children to receive temporary protection from deportation."
+      "text": "Unlawful Presence: staying in the U.S. without legal status, which can lead to bars on re-entry after departure. Board of Immigration Appeals (BIA): the highest administrative body for interpreting and applying immigration laws. Immigration Judge (IJ): conducts removal proceedings and decides whether individuals should be removed or granted relief. SIJS: relief for minors abused, neglected, or abandoned by their parents. DACA: policy allowing certain undocumented individuals brought to the U.S. as children to receive temporary protection from deportation. New initial requests are not currently being processed; renewals continue."
     },
     {
       "n": 18,
@@ -339,13 +339,13 @@
     },
     {
       "n": 23,
-      "title": "Family-Based Immigration Preference System (Employment Preference 1)",
-      "text": "Slide headed 'Family-Based Immigration Preference System' but showing the employment preference table. Preference 1: individuals with exceptional talent in arts, science, education, business, or athletics, including distinguished professors, researchers, and multinational executives. Yearly limit: 40,040 (plus unused visas from the 4th and 5th preferences)."
+      "title": "Employment-Based Immigration Preference System (Preference 1)",
+      "text": "Preference 1: individuals with extraordinary ability in the arts, sciences, education, business, or athletics; outstanding professors and researchers; and multinational executives and managers. Yearly limit: 40,040* (*plus any unused visas from the 4th and 5th preferences)."
     },
     {
       "n": 24,
-      "title": "Family-Based Immigration Preference System (Employment Preference 2)",
-      "text": "Slide headed 'Family-Based Immigration Preference System' but showing the employment preference table. Preference 2: individuals in professions with advanced degrees or who possess exceptional talent in the arts, sciences, or business. Yearly limit: 40,040 (plus unused visas from the 4th and 5th preferences)."
+      "title": "Employment-Based Immigration Preference System (Preference 2)",
+      "text": "Preference 2: individuals in professions with advanced degrees or who possess exceptional talent in the arts, sciences, or business. Yearly limit: 40,040** (**plus any unused visas from the 1st preference)."
     },
     {
       "n": 25,
@@ -360,7 +360,7 @@
     {
       "n": 27,
       "title": "Permanent Employment-Based Preference System (5)",
-      "text": "Preference 5: individuals who invest the minimum required amount in a job-creating enterprise that employs at least 10 full-time U.S. workers and remain invested for two years. Minimum investment amounts are adjusted periodically. Yearly limit: 9,940."
+      "text": "Preference 5: individuals who invest the minimum required amount in a job-creating enterprise that employs at least 10 full-time U.S. workers and remain invested for two years. Currently $1,050,000, or $800,000 in a targeted employment area (to be adjusted for inflation on Jan. 1, 2027). Yearly limit: 9,940."
     },
     {
       "n": 28,
@@ -370,27 +370,27 @@
     {
       "n": 29,
       "title": "Employment Based-Immigration: Forms and Processes",
-      "text": "Adjustment of Status or Consular Processing: if the worker is in the U.S., they may file Form I-485 (Application to Register Permanent Residence or Adjust Status); if outside, they go through consular processing at a U.S. embassy or consulate. Form I-765 (Employment Authorization Document): can be filed concurrently with Form I-485 to request the right to work while the adjustment application is pending."
+      "text": "Adjustment of Status or Consular Processing: if the worker is in the U.S., they may file Form I-485 (Application to Register Permanent Residence or Adjust Status); if outside, they go through consular processing at a U.S. embassy or consulate. Form I-765 (Employment Authorization Document): can be filed concurrently with Form I-485 to request the right to work while the adjustment application is pending. When filed with Form I-485, it now has its own $260 fee."
     },
     {
       "n": 30,
       "title": "Employment Based-Immigration: Forms and Processes",
-      "text": "Form I-765 (Employment Authorization Document): can be filed concurrently with Form I-485 to request the right to work while the adjustment application is pending. Form I-131 (Application for Travel Document): can be filed for advance parole, allowing the applicant to travel while their adjustment application is pending."
+      "text": "Form I-765 (Employment Authorization Document): can be filed concurrently with Form I-485 to request the right to work while the adjustment application is pending. When filed with Form I-485, it now has its own $260 fee. Form I-131 (Application for Travel Document): can be filed for advance parole, allowing the applicant to travel while their adjustment application is pending. When filed with Form I-485, it now has its own $630 fee."
     },
     {
       "n": 31,
       "title": "Bases of Immigration: Asylum and Refugee Status",
-      "text": "Refugees are admitted if they have a 'well-founded fear of persecution' based on race, social group, political opinion, religion, or national origin. They apply from outside the U.S.; admission is based on risk, membership in special concern groups, and family ties in the U.S. The President sets the annual refugee ceiling with Congress. Admissions fell after 9/11, rebounded under Obama, were cut from 110,000 (FY 2017) to 18,000 (FY 2020), and raised from 15,000 (FY 2021) to 125,000 annually for FY 2022-2025."
+      "text": "Refugees are admitted if they have a 'well-founded fear of persecution' based on race, social group, political opinion, religion, or national origin. They apply from outside the U.S.; admission is based on risk, membership in special concern groups, and family ties in the U.S. The President sets the annual refugee ceiling with Congress. Admissions fell after 9/11 and rebounded under Obama. The ceiling was cut from 110,000 (FY 2017) to 18,000 (FY 2020), raised to 125,000 for FY 2022-2025; admissions were suspended in January 2025 and the FY 2026 ceiling is 17,500."
     },
     {
       "n": 32,
       "title": "Bases of Immigration: Asylum and Refugee Status",
-      "text": "If eligible for asylum, one can stay in the U.S. To apply, submit Form I-589 within one year of arrival; see the Obtaining Asylum in the United States page for affirmative and defensive applications. There is no application fee. The applicant may include a spouse and children physically present in the U.S. as dependents, at filing or any time before a final decision. A child dependent must be under 21 and unmarried."
+      "text": "If eligible for asylum, one can stay in the U.S. To apply, submit Form I-589 within one year of arrival; see the Obtaining Asylum in the United States page for affirmative and defensive applications. A $100 filing fee applies (since July 2025), plus an annual fee while the application is pending. The applicant may include a spouse and children physically present in the U.S. as dependents, at filing or any time before a final decision. A child dependent must be under 21 and unmarried."
     },
     {
       "n": 33,
       "title": "Bases of Immigration: Diversity Immigrant Visa Program",
-      "text": "The Diversity Immigrant Visa Program (DV Program), or 'green card lottery,' promotes diversity by offering up to 50,000 randomly selected visas annually to individuals from countries with low immigration rates. It is managed by the U.S. Department of State. Most winners live outside the U.S. and enter through consular processing with an immigrant visa. Winners must adjust status by September 30 of the respective fiscal year, as visas cannot roll over."
+      "text": "The Diversity Immigrant Visa Program (DV Program), or 'green card lottery,' promotes diversity by offering up to 50,000 randomly selected visas annually to individuals from countries with low immigration rates. It is managed by the U.S. Department of State. Most winners live outside the U.S. and enter through consular processing with an immigrant visa. Winners must adjust status by September 30 of the respective fiscal year, as visas cannot roll over. Note: as of Dec. 2026, DV-2027 registration has not opened because of litigation."
     },
     {
       "n": 34,
@@ -409,13 +409,13 @@
     },
     {
       "n": 37,
-      "title": "Types of Permanent Visas (Temporary Work Visas)",
-      "text": "Slide headed 'Types of Permanent Visas' listing temporary classifications. L-1 visas: Intracompany Transferee Executive/Manager; Intracompany Transferee Specialized Knowledge. P visas: Athlete; Member of an Internationally Recognized Entertainment Group. R-1 visas: ministers and non-ministers in religious vocations and occupations may come to the U.S. temporarily to perform religious work. Reference: Temporary Visas."
+      "title": "Types of Temporary Visas (Temporary Work Visas)",
+      "text": "L-1 visas: Intracompany Transferee Executive/Manager; Intracompany Transferee Specialized Knowledge. P visas: Athlete; Member of an Internationally Recognized Entertainment Group. R-1 visas: ministers and non-ministers in religious vocations and occupations may come to the U.S. temporarily to perform religious work. Reference: Temporary Visas."
     },
     {
       "n": 38,
-      "title": "Types of Permanent Visas (Temporary Work Visas)",
-      "text": "Slide headed 'Types of Permanent Visas' listing temporary classifications. H visas: Specialty Occupations. O visas: Individuals with Extraordinary Ability or Achievement. E visas: treaty traders and qualified employees; certain 'specialty occupation' professionals from Australia."
+      "title": "Types of Temporary Visas (Temporary Work Visas)",
+      "text": "H visas: Specialty Occupations. O visas: Individuals with Extraordinary Ability or Achievement. E visas: treaty traders and qualified employees; certain 'specialty occupation' professionals from Australia."
     },
     {
       "n": 39,
@@ -465,12 +465,12 @@
     {
       "n": 48,
       "title": "Commonly Used Immigration Documents: Form I-9",
-      "text": "Form I-9, Employment Eligibility Verification (3 pages). Image of page 1 showing Section 1, Employee Information and Attestation, and Section 2, Employer Review and Verification, with List A or List B and C documents."
+      "text": "Form I-9, Employment Eligibility Verification (Sections 1 and 2 on one page, plus Supplements A and B). Image of page 1 showing Section 1, Employee Information and Attestation, and Section 2, Employer Review and Verification, with List A or List B and C documents."
     },
     {
       "n": 49,
       "title": "Commonly Used Immigration Documents: G-1055 Fee Schedule",
-      "text": "G-1055 Fee Schedule (55 pages). Image of the USCIS fee schedule explaining fee exemptions (forms listed with a $0 filing fee) and a table of form numbers, filing categories, and filing fees, such as the USCIS Immigrant Fee and the AR-11 change of address card."
+      "text": "G-1055 Fee Schedule (55 pages). Fees are paid by Form G-1650 (ACH) or G-1450 (card); USCIS stopped accepting checks on Oct. 28, 2025. Image of the USCIS fee schedule explaining fee exemptions (forms listed with a $0 filing fee) and a table of form numbers, filing categories, and filing fees, such as the USCIS Immigrant Fee and the AR-11 change of address card."
     },
     {
       "n": 50,
@@ -520,22 +520,22 @@
     {
       "n": 59,
       "title": "Immigration Procedures: Employment-Based Immigration",
-      "text": "Labor Certification (if applicable): employers may need to file for PERM to prove no qualified U.S. workers are available. Petitioning: the employer files Form I-140. Visa Availability: check the Visa Bulletin for current priority dates and visa availability. Consular Processing: if in the U.S., file Form I-485; if outside, use Form DS-260. Interview: may be required for adjustment of status or consular processing."
+      "text": "Labor Certification (if applicable): employers may need to file for PERM to prove no qualified U.S. workers are available. Petitioning: the employer files Form I-140. Visa Availability: check the Visa Bulletin for current priority dates and visa availability. Adjustment of Status or Consular Processing: if in the U.S., file Form I-485; if outside, use Form DS-260. Interview: may be required for adjustment of status or consular processing."
     },
     {
       "n": 60,
       "title": "Immigration Procedures: Naturalization Process",
-      "text": "Eligibility Assessment: determine if you meet all requirements. Application: complete Form N-400 (Application for Naturalization) and submit it with the required fee. Biometrics Appointment: provide fingerprints and biometric information. Interview and Civics Test: answer questions about your application and take the civics test. Oath of Allegiance: if approved, attend a naturalization ceremony and take the oath, becoming a U.S. citizen."
+      "text": "Eligibility Assessment: determine if you meet all requirements. Application: complete Form N-400 (Application for Naturalization) and submit it with the required fee. Biometrics Appointment: provide fingerprints and biometric information. Interview and Civics Test: answer questions about your application and take the 2025 civics test (12 of 20 correct to pass). Oath of Allegiance: if approved, attend a naturalization ceremony and take the oath, becoming a U.S. citizen."
     },
     {
       "n": 61,
       "title": "Immigration Procedures: Refugee and Asylum Procedures",
-      "text": "Application: file Form I-589 (Application for Asylum and for Withholding of Removal) within one year of arriving in the U.S. Interview: attend an interview with an asylum officer, or appear before an immigration judge if your case is referred. Decision: if granted asylum, you may apply for a green card after one year."
+      "text": "Application: file Form I-589 (Application for Asylum and for Withholding of Removal) within one year of arriving in the U.S. and pay the $100 asylum filing fee. Interview: attend an interview with an asylum officer, or appear before an immigration judge if your case is referred. Decision: if granted asylum, you may apply for a green card after one year."
     },
     {
       "n": 62,
       "title": "Eligibility Requirements",
-      "text": "Meeting eligibility requirements is essential for a successful citizenship application through naturalization; gather documentation and consider consulting an immigration attorney. 1. LPR status: green card holder for at least five years (three if married to a U.S. citizen). 2. Continuous residence: at least five years (three if married to a U.S. citizen); no trips abroad of six months or longer without a valid reason, which could disrupt continuous residence."
+      "text": "Meeting eligibility requirements is essential for a successful citizenship application through naturalization; gather documentation and consider consulting an immigration attorney. 1. LPR status: green card holder for at least five years (three if married to a U.S. citizen). 2. Continuous residence: at least five years (three if married to a U.S. citizen); an absence of more than six months is presumed to break continuous residence; an absence of one year or more breaks it."
     },
     {
       "n": 63,
@@ -545,7 +545,7 @@
     {
       "n": 64,
       "title": "Eligibility Requirements",
-      "text": "6. Knowledge of U.S. history and government: pass a civics test covering U.S. history, government, and the rights and responsibilities of citizens. 7. Oath of Allegiance: be willing to take the oath, renouncing allegiance to any other country and pledging loyalty to the U.S. 8. Age requirement: be at least 18 years old at the time of application."
+      "text": "6. Knowledge of U.S. history and government: pass the 2025 civics test: up to 20 questions from a 128-question bank; 12 correct to pass. 7. Oath of Allegiance: be willing to take the oath, renouncing allegiance to any other country and pledging loyalty to the U.S. 8. Age requirement: be at least 18 years old at the time of application."
     },
     {
       "n": 65,
@@ -767,7 +767,7 @@
         "She must first obtain an EAD on Form I-765"
       ],
       "answer": 2,
-      "explanation": "Asylum applicants file Form I-589 within one year of arrival. With about two months left, flag the deadline to the attorney right away. The slide says there is no fee, but since July 22, 2025 (H.R. 1) there is a $100 filing fee, plus an annual fee while the case is pending. Applying from outside the U.S. describes refugees, not asylum seekers.",
+      "explanation": "Asylum applicants file Form I-589 within one year of arrival and, since July 2025, pay a $100 filing fee, plus an annual fee while the case is pending. With about two months left, flag the deadline to the attorney right away. Applying from outside the U.S. describes refugees, not asylum seekers.",
       "slideRef": 32
     },
     {
@@ -915,8 +915,7 @@
     },
     {
       "slides": [
-        27,
-        34
+        27
       ],
       "kind": "Outdated",
       "title": "EB-5 investment amounts",
@@ -976,8 +975,7 @@
     },
     {
       "slides": [
-        33,
-        36
+        33
       ],
       "kind": "Outdated",
       "title": "Diversity Visa Program status",

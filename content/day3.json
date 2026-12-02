@@ -32,7 +32,7 @@
         "EB-1 (priority workers: EB-1A, EB-1B, EB-1C) is filed on Form I-140 and needs no labor certification.",
         "EB-3 (skilled workers, professionals, other workers) requires labor certification and Form I-140.",
         "EB-4 special immigrants (religious workers, certain former U.S. government employees, juveniles, Afghan/Iraqi translators) file Form I-360.",
-        "EB-5 investors file Form I-526 (standalone) or I-526E (regional center) for a conditional green card, then Form I-829 to remove conditions. Update: the current minimum is $1,050,000, or $800,000 in a TEA, not the $1M/$500K on the slide."
+        "EB-5 investors invest $1,050,000, or $800,000 in a targeted employment area (to be adjusted on Jan. 1, 2027). They file Form I-526 (standalone) or I-526E (regional center) for a conditional green card, then Form I-829 to remove conditions."
       ]
     },
     {
@@ -58,7 +58,7 @@
         "Supplement J is required unless filing with the I-140, adjusting on a National Interest Waiver, or as an individual of extraordinary ability.",
         "Core evidence: two passport-style photos, photo ID, birth certificate, proof of lawful status (or INA 245(k) exemption), passport pages and I-94.",
         "Form I-864 is required only if a relative (or an entity 5% or more owned by a relative) filed the I-140.",
-        "Form I-693 must be filed with the I-485 for applicants who need it (required since December 2, 2024). The slide's 'or later' option is outdated.",
+        "Form I-693 must be filed with the I-485 for applicants who need it (required since December 2, 2024).",
         "Provide certified police and court records for any arrest, charge, or conviction regardless of disposition.",
         "Fees apply to forms such as the I-485; check the USCIS Fee Schedule or fee waiver eligibility."
       ]
@@ -72,8 +72,8 @@
         "A derivative can file with the principal, while the principal's I-485 is pending, or after approval if the qualifying relationship existed and the principal is still an LPR.",
         "The client must currently be the spouse or child of the principal.",
         "An immigrant visa must be immediately available both at filing and at final decision; check the Visa Bulletin and filing charts.",
-        "Per the slide: general I-485 fee $1,440; $950 for applicants under 14 filing with a parent's I-485.",
-        "Use the Direct Filing Addresses page and the current form edition. Update: only the 09/18/26 edition of Form I-485 has been accepted since September 18, 2026."
+        "General I-485 fee: $1,440. Applicants under 14 filing with a parent's I-485 pay $950. Pay by Form G-1650 (ACH) or G-1450 (card).",
+        "Use the Direct Filing Addresses page and the current form edition. Since September 18, 2026, only the 09/18/26 edition of Form I-485 is accepted."
       ]
     },
     {
@@ -136,7 +136,7 @@
         "ETA Form 9089 is filed electronically with DOL after recruitment.",
         "After PERM approval the employer files Form I-140; after I-140 approval and visa availability, the worker pursues AOS or consular processing.",
         "Denials can be appealed or re-filed; employers must maintain recruitment and wage compliance.",
-        "Update: DOL analyst review averaged about 300 to 360 days in fall 2026, not 'several months'. Check the DOL FLAG processing-times page."
+        "DOL analyst review currently averages about 10 to 12 months (fall 2026). Check the DOL FLAG processing-times page."
       ]
     },
     {
@@ -147,7 +147,7 @@
       "keyPoints": [
         "Asylum protects people in the U.S. or seeking entry who suffered or fear persecution based on race, religion, nationality, political opinion, or membership in a particular social group.",
         "File Form I-589, generally within one year of arrival (exceptions exist).",
-        "Update: since July 2025, Form I-589 requires a $100 filing fee plus an annual fee while it is pending.",
+        "Since July 2025, Form I-589 requires a $100 filing fee plus an annual fee while it is pending.",
         "Cases go to an asylum officer interview or, if referred, a hearing before an immigration judge.",
         "The (c)(8) EAD (Form I-765) may be filed 150 days after the asylum filing; eligibility generally arises at 180 days pending, absent applicant-caused delays. A proposal to extend this to 365 days was not final as of December 2026.",
         "Missing biometrics, rescheduling, or late evidence dumps count as applicant-caused delays.",
@@ -837,7 +837,7 @@
         "EB-5 investment"
       ],
       "answer": 0,
-      "explanation": "Non-LPR cancellation of removal requires 10 years of continuous physical presence, good moral character, and exceptional and extremely unusual hardship to a qualifying U.S. citizen or LPR relative, such as this child. The slide says only 'exceptional hardship', but the statutory standard is higher.",
+      "explanation": "Non-LPR cancellation of removal requires 10 years of continuous physical presence, good moral character, and exceptional and extremely unusual hardship to a qualifying U.S. citizen or LPR relative, such as this child.",
       "slideRef": 70
     },
     {
@@ -1012,7 +1012,8 @@
     },
     {
       "slides": [
-        34
+        34,
+        37
       ],
       "kind": "Outdated",
       "title": "H-1B lottery and $100,000 payment",
@@ -1030,8 +1031,7 @@
     },
     {
       "slides": [
-        42,
-        46
+        42
       ],
       "kind": "Outdated",
       "title": "PERM processing times",
@@ -1103,11 +1103,6 @@
     },
     {
       "slides": [
-        61,
-        62,
-        63,
-        64,
-        65,
         66
       ],
       "kind": "Outdated",

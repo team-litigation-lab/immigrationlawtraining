@@ -154,6 +154,11 @@ textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;p
 .sec button em{font-style:normal;font-size:12px;font-weight:700;color:var(--or);margin-left:6px;white-space:nowrap}
 .review{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--orf);border-radius:10px;padding:14px 18px}
 .review p{margin:0;flex:1;min-width:240px}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.ba figure{margin:0}
+.ba img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:6px;border:1px solid var(--line);background:#0e1018}
+.ba figcaption{font-size:13px;color:var(--mute);margin-top:3px}
+.upd .ba figcaption b{font-size:13px;color:var(--ink)}
 .foot{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 @media(max-width:1000px){.lesson{grid-template-columns:minmax(0,1fr)}.index{position:static;max-height:none}.case{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.route{grid-template-columns:minmax(0,1fr)}.route::before{left:31px;right:auto;top:20px;bottom:20px;width:4px;height:auto}.stop{flex-direction:row;align-items:flex-start;gap:14px}.dot{width:66px;flex:none}.how,.cols,.objective{grid-template-columns:minmax(0,1fr)}}
@@ -177,7 +182,8 @@ const app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tagOf = k => k === 'Slide error' ? 'err' : k === 'Clarification' ? 'note' : '';
 const kindLabel = k => ({'Outdated': 'Rule updated', 'Slide error': 'Error corrected', 'Clarification': 'Context added'})[k] || k;
-const updHTML = (d, u, showSlides) => `<div class="upd"><span class="tag ${tagOf(u.kind)}">${esc(kindLabel(u.kind))}</span><b>${esc(u.title)}</b>${showSlides ? `<span class="sl">${u.slides.length > 1 ? 'Slides' : 'Slide'} ${u.slides.map(n => `<a href="#day-${d.day}-s${n}">${n}</a>`).join(', ')}</span>` : ''}<p>${esc(u.text)}</p>${u.sources.length ? `<div class="src">Sources: ${u.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join('')}</div>` : ''}</div>`;
+const baHTML = (d, u) => u.slides.map(n => `<div class="ba"><figure><img src="assets/slides/original/day${d.day}/${n}.webp" alt="Original slide ${n}" loading="lazy"><figcaption><b>Before</b> · original slide ${n}</figcaption></figure><figure><a href="#day-${d.day}-s${n}"><img src="${img(d.day, n)}" alt="Revised slide ${n}" loading="lazy"></a><figcaption><b>After</b> · revised slide ${n}</figcaption></figure></div>`).join('');
+const updHTML = (d, u, showSlides) => `<div class="upd"><span class="tag ${tagOf(u.kind)}">${esc(kindLabel(u.kind))}</span><b>${esc(u.title)}</b>${showSlides ? `<span class="sl">${u.slides.length > 1 ? 'Slides' : 'Slide'} ${u.slides.map(n => `<a href="#day-${d.day}-s${n}">${n}</a>`).join(', ')}</span>` : ''}<p>${esc(u.text)}</p>${showSlides ? baHTML(d, u) : ''}${u.sources.length ? `<div class="src">Sources: ${u.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join('')}</div>` : ''}</div>`;
 const nRev = () => D.reduce((a, d) => a + new Set((d.updates || []).flatMap(u => u.slides)).size, 0);
 const KEY = 'lsh-immig-progress-v1';
 let P = {};
