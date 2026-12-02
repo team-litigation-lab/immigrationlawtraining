@@ -493,291 +493,6 @@
       "text": "Closing slide showing the Legal Support Help logo."
     }
   ],
-  "lab": {
-    "title": "Practice Lab: Pre-Filing File Audit and Boundary Check",
-    "role": "Virtual legal assistant (VA) supporting an immigration attorney",
-    "scenario": "You support Attorney Helen Brandt at a small immigration firm. She is preparing a family-based package for her client, Ana Ruiz, and Ana's husband, Tomas Ruiz. The package includes Forms I-130 and I-485. Before the attorney reviews the package, she asks you to audit the file against the firm's audit checklist, log what you find, and keep the case moving. While you work, three other things land on your desk. Ana sends an email asking legal questions about her eligibility. Ana's cousin calls the office asking for an update on the case. And the attorney's task list for the week needs to be divided between what you can handle and what only she can do. The firm uses Clio for task tracking, a shared calendar for deadlines, and a secure client portal for documents. Use the exhibits below to complete each task as you would on the job: accurately, within your role, and with client confidentiality in mind.",
-    "exhibits": [
-      {
-        "label": "Exhibit A - File inventory and audit notes (Ruiz family-based package)",
-        "content": "FIRM AUDIT CHECKLIST - RUIZ, Ana / RUIZ, Tomas\n\nApplication forms:\n- Form I-130: present. Petitioner signature: present.\n- Form I-485: present. Applicant signature box: BLANK.\n\nSupporting documentation:\n- Birth certificate (Tomas): present.\n- Marriage certificate: present.\n- Financial records: NOT IN FILE.\n\nCorrespondence with immigration authorities:\n- Prior agency notice: present.\n\nCross-check notes:\n- Tomas's date of birth: 03/14/1990 on the I-130, 03/41/1990 on the I-485.\n- Ana's last name spelled 'Ruis' on the I-485 cover page.\n- File stored in Clio; physical copy in locked cabinet."
-      },
-      {
-        "label": "Exhibit B - Client email received this morning",
-        "content": "From: Ana Ruiz\nTo: Firm assistant\nSubject: Quick questions\n\nHi, thank you for helping us. Two questions:\n1) Tomas had a minor problem with the police years ago. Do we have to mention it on the forms, or is it better to leave it out?\n2) Do you think we qualify? A friend said our case is the same as hers.\nAlso, I can send our bank statements by regular email today if that is easier.\n\nThanks,\nAna"
-      },
-      {
-        "label": "Exhibit C - Attorney's task list for the week",
-        "content": "1. Schedule Ana and Tomas for a document-review call next week\n2. Enter new client contact details into Clio\n3. Advise the Ruizes on whether Tomas's police history affects eligibility\n4. Look up and calendar the response deadline on the prior agency notice\n5. Sign the final filing package\n6. Prepare the monthly invoice for the Ruiz matter\n7. Represent Tomas at his upcoming interview"
-      }
-    ],
-    "tasks": [
-      {
-        "type": "mc",
-        "prompt": "You open the Ruiz file to begin the audit. According to the course's audit process, what is your first step?",
-        "options": [
-          "Check each item in the file against the audit checklist to confirm all required documents are present",
-          "Call the client to ask whether they think anything is missing",
-          "Send the package to the attorney for signature and audit it afterward",
-          "Rewrite the forms from scratch so they are consistent"
-        ],
-        "answer": 0,
-        "explanation": "Conducting the audit begins with document verification: check each file against the audit checklist (application forms such as I-130 and I-485, supporting documentation, and correspondence with immigration authorities).",
-        "slideRef": 21
-      },
-      {
-        "type": "multi",
-        "prompt": "Select ALL that apply: Using Exhibit A, which items are issues you should record in your audit findings?",
-        "options": [
-          "Missing applicant signature on the I-485",
-          "Financial records not in the file",
-          "Date of birth for Tomas differs between the I-130 and the I-485",
-          "Ana's last name misspelled on the I-485 cover page",
-          "File is stored in Clio with a physical copy in a locked cabinet",
-          "Prior agency notice is present in the file"
-        ],
-        "answer": [
-          0,
-          1,
-          2,
-          3
-        ],
-        "explanation": "The accuracy assessment checks that signatures are present and that information and dates are consistent. Missing documents are document gaps, and typos are errors and discrepancies. Secure storage and the correspondence that is present are not issues.",
-        "slideRef": 22
-      },
-      {
-        "type": "open",
-        "prompt": "Draft a short Document Audit Results summary for Attorney Brandt based on Exhibit A. Include the issues identified, the corrective actions needed, and one recommendation for improving file management.",
-        "modelAnswer": "Document Audit Results - Ruiz family-based package. Issues identified: (1) Document gap: financial records are not in the file. (2) The applicant signature on Form I-485 is blank. (3) Discrepancy: Tomas's date of birth reads 03/14/1990 on the I-130 but 03/41/1990 on the I-485, which looks like a typographical error. (4) Ana's last name is misspelled 'Ruis' on the I-485 cover page. Corrective actions needed: request financial records through the secure client portal; arrange for the client to sign the I-485 once the attorney approves; correct the date of birth and name spelling for attorney review. Recommendation: add a cross-document name and date-of-birth check to the intake checklist. I will schedule a follow-up audit after the corrections and record this audit in the file.",
-        "rubric": [
-          "Lists all four issues: missing financial records, missing I-485 signature, date-of-birth discrepancy, and name misspelling",
-          "Pairs each issue with a corrective action (obtain missing document, correct inaccuracy, obtain signature)",
-          "Includes at least one recommendation for improving file management",
-          "Mentions follow-up (reassessment audit) and/or keeping a record of the audit",
-          "Is addressed to the attorney for review and does not offer legal conclusions"
-        ],
-        "slideRef": 22
-      },
-      {
-        "type": "mc",
-        "prompt": "Ana's email (Exhibit B) asks whether Tomas's police history must be disclosed and whether they qualify. What is the correct way to handle it?",
-        "options": [
-          "Tell her that minor issues usually do not need to be disclosed",
-          "Compare her case to her friend's and give your best estimate",
-          "Acknowledge the email, explain that these are legal questions only the attorney can answer, and escalate them to Attorney Brandt",
-          "Ignore the questions and reply only about the bank statements"
-        ],
-        "answer": 2,
-        "explanation": "VAs may communicate with clients for administrative purposes but must refrain from giving legal advice. Guidance on legal rights and obligations is the practice of law, so the questions must be escalated to the attorney.",
-        "slideRef": 50
-      },
-      {
-        "type": "open",
-        "prompt": "Write the reply you would send to Ana (Exhibit B). Keep it within your role and address both her legal questions and her offer to send bank statements by regular email.",
-        "modelAnswer": "Dear Ana, thank you for your message. I am the firm's legal assistant, and I am not an attorney, so I cannot answer legal questions such as what must be disclosed on the forms or whether you qualify. I have passed both questions to Attorney Brandt, who will discuss them with you. I can schedule that call for you if you share a few times that suit you. Please do not send bank statements by regular email. To protect your personal and financial information, upload them through the firm's secure client portal instead. I will send you the upload link separately. Best regards, [Name], Legal Assistant",
-        "rubric": [
-          "Clearly identifies the writer's role and that they are not an attorney",
-          "Gives no legal advice on disclosure or eligibility, and escalates both questions to the attorney",
-          "Redirects financial documents to a secure method (client portal or encrypted email) instead of regular email",
-          "Offers an administrative next step, such as scheduling a call with the attorney",
-          "Professional, empathetic and clear tone"
-        ],
-        "slideRef": 47
-      },
-      {
-        "type": "mc",
-        "prompt": "Ana's cousin calls and asks for an update on the Ruiz case, saying the family would want him to know. The file contains no consent to share information with him. What should you do?",
-        "options": [
-          "Share a general status update because he is family",
-          "Politely decline to discuss the case and note that the firm needs the client's informed consent before sharing information with third parties",
-          "Confirm only the filing dates, since dates are not sensitive",
-          "Email him a copy of the audit report so he can pass it on"
-        ],
-        "answer": 1,
-        "explanation": "Best practice is to obtain informed consent from clients before sharing their information with third parties, and to limit access to authorized personnel only.",
-        "slideRef": 28
-      },
-      {
-        "type": "multi",
-        "prompt": "Select ALL that apply: Which items on the attorney's task list (Exhibit C) can you, as the VA, handle?",
-        "options": [
-          "Schedule the document-review call with the clients",
-          "Enter new client contact details into Clio",
-          "Advise the Ruizes on whether the police history affects eligibility",
-          "Look up and calendar the response deadline on the prior agency notice",
-          "Prepare the monthly invoice for the Ruiz matter",
-          "Represent Tomas at his upcoming interview"
-        ],
-        "answer": [
-          0,
-          1,
-          3,
-          4
-        ],
-        "explanation": "VAs handle scheduling, data entry, preliminary research such as looking up deadlines, and billing. Legal advice, representation, and signing legal documents are attorney-only tasks.",
-        "slideRef": 51
-      },
-      {
-        "type": "mc",
-        "prompt": "The corrections are done and the attorney has approved the package. According to the audit process, what should happen next with the audit itself?",
-        "options": [
-          "Delete the audit notes, since the issues are fixed",
-          "Nothing further; audits are one-time events",
-          "Send the audit report to the client's cousin for transparency",
-          "Schedule a follow-up audit to confirm the corrective actions worked, and keep a record of the audit, findings and actions taken"
-        ],
-        "answer": 3,
-        "explanation": "Follow-up includes reassessment through scheduled follow-up audits, and the firm should keep detailed records of all audits, findings and actions taken for compliance and future reference.",
-        "slideRef": 23
-      }
-    ]
-  },
-  "quiz": [
-    {
-      "q": "A client asks you to email scans of her passport and Social Security card. Your firm offers a secure client portal. What is the best practice?",
-      "options": [
-        "Ask her to text photos of the documents to your personal phone",
-        "Accept them by regular email, since she asked",
-        "Ask her to upload them through the secure client portal or by encrypted email",
-        "Ask her to post paper copies to any staff member's home address"
-      ],
-      "answer": 2,
-      "explanation": "Best practice is to use secure communication methods, such as encrypted email services or secure client portals, when sharing sensitive documents.",
-      "slideRef": 28
-    },
-    {
-      "q": "Which of these actions by a non-attorney VA would most likely be the unauthorized practice of law?",
-      "options": [
-        "Telling a client which immigration benefit they should apply for given their circumstances",
-        "Confirming a client's appointment time with the attorney",
-        "Entering a client's address into the case management system",
-        "Preparing an invoice for hours worked on a matter"
-      ],
-      "answer": 0,
-      "explanation": "UPL typically involves giving legal advice or guidance on legal rights and obligations. Scheduling, data entry and billing are permitted VA tasks.",
-      "slideRef": 44
-    },
-    {
-      "q": "You have a large stack of document reviews and keep getting distracted. You decide to work in focused 25-minute bursts followed by short breaks. Which technique is this?",
-      "options": [
-        "Time blocking",
-        "Delegation",
-        "Milestone tracking",
-        "The Pomodoro Technique"
-      ],
-      "answer": 3,
-      "explanation": "The Pomodoro Technique uses focused bursts, typically 25 minutes, followed by short breaks to enhance concentration and reduce burnout.",
-      "slideRef": 18
-    },
-    {
-      "q": "During an audit you notice that a client's date of birth is typed differently on two forms in the same file. How should you classify and handle this?",
-      "options": [
-        "As a document gap: request a new birth certificate",
-        "As an error or discrepancy: highlight it for correction and include it in the audit findings",
-        "As a compliance issue: report it to the immigration agency",
-        "It is not an issue as long as one of the forms is correct"
-      ],
-      "answer": 1,
-      "explanation": "Errors and discrepancies, such as typographical errors or inconsistent information, must be highlighted for correction and reported in the audit results.",
-      "slideRef": 22
-    },
-    {
-      "q": "An attorney at another firm is found to have violated ethical standards. Which outcome do the slides list as possible disciplinary action by a bar association?",
-      "options": [
-        "A mandatory change of practice area",
-        "Automatic deportation of the attorney's clients",
-        "Reprimand, suspension or disbarment",
-        "Loss of the firm's case management software license"
-      ],
-      "answer": 2,
-      "explanation": "Violating legal or ethical standards can lead to bar discipline including reprimands, suspension or disbarment, plus legal liability or damage to the firm's reputation.",
-      "slideRef": 41
-    },
-    {
-      "q": "The attorney asks you to find out when a response to an agency notice is due. The client then asks you what the notice means for her case. What is the correct approach?",
-      "options": [
-        "Explain the notice's legal effect, since you researched it",
-        "Look up and calendar the deadline, but refer the client's question about meaning to the attorney",
-        "Refuse to look up the deadline because research is an attorney task",
-        "Tell the client not to worry, since most notices are routine"
-      ],
-      "answer": 1,
-      "explanation": "VAs may do preliminary research such as looking up deadlines but must not interpret legal information or advise clients on findings.",
-      "slideRef": 51
-    },
-    {
-      "q": "Intake shows that a prospective new client is on the opposing side of a matter involving an existing firm client. What should the VA do?",
-      "options": [
-        "Flag it to the attorney so the potential conflict of interest can be identified and managed",
-        "Open the new file, since conflicts only matter in court cases",
-        "Tell the prospective client the firm cannot help them because of the existing client",
-        "Share the existing client's file with the prospective client to check for overlap"
-      ],
-      "answer": 0,
-      "explanation": "Attorneys must identify and manage potential conflicts of interest and disclose relationships that may affect impartiality, so the VA escalates the issue. Sharing a client's file would also breach confidentiality.",
-      "slideRef": 36
-    },
-    {
-      "q": "A final package is ready and needs a signature that makes the filing valid. A VA offers to sign it to save time because the attorney is traveling. Why is this wrong?",
-      "options": [
-        "It is not wrong if the VA prepared the documents",
-        "VAs may sign once they have worked at the firm for a year",
-        "Only the client may sign anything in an immigration case",
-        "Only attorneys can sign certain legal documents that require an attorney's signature for validity"
-      ],
-      "answer": 3,
-      "explanation": "Signing certain legal documents, such as court filings or contracts, requires an attorney's signature for validity and is an attorney-only task.",
-      "slideRef": 53
-    },
-    {
-      "q": "A new team member asks which rules govern a legal professional's duty to keep client information confidential. Which answer matches the course?",
-      "options": [
-        "Only the firm's internal email policy",
-        "The ABA Model Rules of Professional Conduct, along with state bar association rules",
-        "Confidentiality is optional unless the client signs a contract",
-        "Rules published by the software vendor that stores the files"
-      ],
-      "answer": 1,
-      "explanation": "Confidentiality is mandated by the ABA Model Rules of Professional Conduct, and staff should know ABA and state bar association rules. Breaches can lead to discipline.",
-      "slideRef": 32
-    },
-    {
-      "q": "Over three months of audits, you find that many files are missing the same type of supporting document at the time of review. What is the most appropriate response?",
-      "options": [
-        "Fix each file individually and take no further action",
-        "Stop auditing those file types",
-        "Develop an action plan to address the systemic issue, such as improving the document collection process",
-        "Ask clients to stop sending supporting documents"
-      ],
-      "answer": 2,
-      "explanation": "Besides fixing individual gaps, the firm should build action plans for systemic issues, such as improving document collection processes or enhancing training.",
-      "slideRef": 23
-    },
-    {
-      "q": "A client keeps calling you 'my lawyer' and asks you to confirm what the attorney 'really thinks' about her chances. What should you do first?",
-      "options": [
-        "Clarify your role and qualifications, and explain that the attorney provides her legal representation",
-        "Go along with it to keep the client comfortable",
-        "Share your personal opinion on her chances",
-        "End the call without explanation"
-      ],
-      "answer": 0,
-      "explanation": "To avoid UPL, always clarify the roles and qualifications of those involved so clients understand who is providing legal representation.",
-      "slideRef": 47
-    },
-    {
-      "q": "The attorney assigns you to assemble a large evidence package due in six weeks. Which task management approach do the slides recommend?",
-      "options": [
-        "Wait until the final week and work overtime",
-        "Set one deadline at six weeks and check progress only then",
-        "Delegate the whole package to the client",
-        "Break the project into smaller milestones, each with its own deadline, and track them in a task management tool"
-      ],
-      "answer": 3,
-      "explanation": "Larger projects should be broken into smaller, manageable milestones with specific deadlines, tracked in tools such as Trello, Asana or Clio.",
-      "slideRef": 16
-    }
-  ],
   "updates": [
     {
       "slides": [
@@ -792,6 +507,685 @@
           "url": "https://www.justice.gov/eoir/recognition-and-accreditation-program"
         }
       ]
+    }
+  ],
+  "practiceLab": {
+    "title": "Practice Lab: The Ruiz Family-Based Package",
+    "role": "Immigration legal assistant at Alvarez Immigration Law",
+    "caseFile": {
+      "client": "Ana Ruiz (petitioner) and her husband, Tomas Ruiz",
+      "matter": "Family-based I-130/I-485 package",
+      "summary": "Ana Ruiz and her husband, Tomas Ruiz, have retained Alvarez Immigration Law for a family-based package that includes Forms I-130 and I-485. Atty. Maya Alvarez wants the full package audited and ready for her review by Monday, December 28, 2026. The file also holds a prior agency notice with a response deadline that must be calendared. This week the file lands on your desk as the new legal assistant. You will plan the work, audit the package against the firm's checklist, protect the family's sensitive information, handle Ana's emails and calls within your role, and sort the attorney's task list between what you can do and what only she can do."
+    },
+    "activities": [
+      {
+        "id": "d5a1",
+        "title": "Planning the Week on the Ruiz File",
+        "minutes": 10,
+        "slideRefs": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "brief": "It is Monday, December 7, 2026. Atty. Alvarez has assigned you the Ruiz package with a review date three weeks out, and you carry four other active files. Read her assignment note and decide how to plan, track and protect time for the work, and how to react when another file's deadline changes mid-week.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Assignment note from Atty. Alvarez",
+            "content": "To: Legal Assistant\nFrom: Atty. Maya Alvarez\nDate: December 7, 2026\nRe: Ruiz, Ana / Ruiz, Tomas\n\nPlease have the full I-130/I-485 package audited and ready for my review by Monday, December 28, 2026. Track it in Clio. The response deadline on the prior agency notice in the file needs to go on the shared calendar today. Keep me posted on progress.\n- MA"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "How should you plan a three-week assignment like the Ruiz package so you can track progress along the way?",
+            "options": [
+              "Set the single December 28 deadline and check progress only on that day",
+              "Wait until the last week, when the other files are quieter",
+              "Break the work into smaller milestones, each with its own specific deadline",
+              "Ask the clients to assemble the package and send it in when ready"
+            ],
+            "answer": 2,
+            "explanation": "The course recommends realistic deadlines based on complexity and urgency, and breaking larger projects into smaller, manageable milestones with specific deadlines to track progress.",
+            "slideRef": 16
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which tools or practices from the course help keep the Ruiz work on track and the team aligned?",
+            "options": [
+              "A Clio task board showing each Ruiz task and its status",
+              "Keeping the agency notice deadline in your head only",
+              "A checklist for the audit so nothing is overlooked",
+              "The shared calendar for the agency notice deadline and the clients' review call",
+              "A private sticky note on your own monitor as the only record",
+              "Quick updates to the team through Slack or Microsoft Teams"
+            ],
+            "answer": [
+              0,
+              2,
+              3,
+              5
+            ],
+            "explanation": "Task management tools such as Clio, checklists, shared calendars and communication platforms such as Slack or Microsoft Teams keep tasks visible and the team aligned. Private or memory-only records are not shared with the team.",
+            "slideRef": 17
+          },
+          {
+            "type": "mc",
+            "prompt": "You keep getting interrupted while auditing. You reserve 9:00 to 11:00 a.m. each day this week only for Ruiz audit work. Which technique is this?",
+            "options": [
+              "Time blocking",
+              "The Pomodoro Technique",
+              "Delegation",
+              "Milestone tracking"
+            ],
+            "answer": 0,
+            "explanation": "Time blocking allocates specific blocks of time in the day to particular tasks or categories of work to improve focus and efficiency.",
+            "slideRef": 18
+          },
+          {
+            "type": "mc",
+            "prompt": "On Wednesday, Atty. Alvarez tells you another client's filing now needs to be ready two days earlier than planned. What does the course recommend?",
+            "options": [
+              "Keep your original plan unchanged, since it was already set",
+              "Drop the Ruiz milestones entirely without telling anyone",
+              "Decide on your own which client's case matters more legally",
+              "Stay flexible: adjust your plan and milestones, update Clio and the shared calendar, and confirm priorities with Atty. Alvarez"
+            ],
+            "answer": 3,
+            "explanation": "Be prepared to adjust task management strategies in response to changes in client needs, deadlines or legal requirements. Priorities between clients are confirmed with the attorney.",
+            "slideRef": 20
+          }
+        ]
+      },
+      {
+        "id": "d5a2",
+        "title": "Auditing the Package Against the Checklist",
+        "minutes": 10,
+        "slideRefs": [
+          21,
+          22
+        ],
+        "brief": "During your Tuesday time block you open the Ruiz package and work through the firm's audit checklist. Your notes are in Exhibit 1. Follow the audit process in the right order, decide which notes are real findings, classify them correctly, and decide how each one is reported to Atty. Alvarez.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Audit checklist notes (Ruiz package)",
+            "content": "FIRM AUDIT CHECKLIST - RUIZ, Ana / RUIZ, Tomas\nAudited: December 8, 2026\n\nApplication forms:\n- Form I-130: present. Petitioner signature: present.\n- Form I-485: present. Applicant signature box: BLANK.\n\nSupporting documentation:\n- Birth certificate (Tomas): present.\n- Marriage certificate: present.\n- Financial records: NOT IN FILE.\n\nCorrespondence with immigration authorities:\n- Prior agency notice: present.\n\nCross-check notes:\n- Tomas's date of birth: 03/14/1990 on the I-130, 03/41/1990 on the I-485.\n- Ana's last name spelled 'Ruis' on the I-485 cover page.\n- File stored in Clio; physical copy in locked cabinet."
+          }
+        ],
+        "tasks": [
+          {
+            "type": "order",
+            "prompt": "Put these steps in the correct order for conducting and reporting the audit of the Ruiz file:",
+            "items": [
+              "Verify each document in the file against the audit checklist",
+              "Assess accuracy: consistent information, correct dates and deadlines, signatures present",
+              "Check compliance with current immigration laws and firm policies",
+              "Note document gaps and any errors or discrepancies",
+              "Prepare the Document Audit Results report summarizing findings and recommendations",
+              "Share the findings with Atty. Alvarez and the team to discuss follow-up actions"
+            ],
+            "explanation": "The audit moves from document verification, accuracy assessment and compliance check to identifying gaps and errors, then reporting the results and communicating them to the team.",
+            "slideRef": 21
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Using Exhibit 1, which items are issues you should record in your audit findings?",
+            "options": [
+              "The applicant signature box on the I-485 is blank",
+              "The prior agency notice is present in the file",
+              "Financial records are not in the file",
+              "Tomas's date of birth differs between the I-130 and the I-485",
+              "The file is stored in Clio with a physical copy in a locked cabinet",
+              "Ana's last name is spelled 'Ruis' on the I-485 cover page"
+            ],
+            "answer": [
+              0,
+              2,
+              3,
+              5
+            ],
+            "explanation": "The accuracy assessment checks that signatures are present and that information and dates are consistent. Missing documents are document gaps, and typos are errors and discrepancies. Correspondence that is present and secure storage are not issues.",
+            "slideRef": 22
+          },
+          {
+            "type": "mc",
+            "prompt": "How should the missing financial records be classified in your audit report?",
+            "options": [
+              "As an error or discrepancy, like a typographical error",
+              "As a document gap: missing documentation that could hinder case processing",
+              "As a confidentiality breach",
+              "As a matter that does not need to be reported until after filing"
+            ],
+            "answer": 1,
+            "explanation": "Document gaps are missing documents or incomplete information that could hinder case processing. Errors and discrepancies are inaccuracies such as typographical errors.",
+            "slideRef": 22
+          },
+          {
+            "type": "mc",
+            "prompt": "Tomas's date of birth reads 03/41/1990 on the I-485. What should you do with this finding?",
+            "options": [
+              "Pick the date that looks right, change it quietly and leave it out of the report",
+              "Ask Tomas by text message which date he prefers to use",
+              "Highlight it as an error or discrepancy in the Document Audit Results report and share it with Atty. Alvarez for corrective action",
+              "Ignore it, since the I-130 already shows a valid date"
+            ],
+            "answer": 2,
+            "explanation": "Errors and discrepancies such as typographical errors are highlighted, summarized in the Document Audit Results report, and shared with the attorney and team to decide follow-up actions.",
+            "slideRef": 22
+          }
+        ]
+      },
+      {
+        "id": "d5a3",
+        "title": "Protecting the Ruiz Family's Information",
+        "minutes": 10,
+        "slideRefs": [
+          26,
+          27,
+          28
+        ],
+        "brief": "While the audit is underway, two confidentiality issues arrive. Ana offers to send sensitive documents by regular email, and a caller who says he is her cousin wants a case update. Decide what information is sensitive, how it should travel, and who may receive it.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Email from Ana Ruiz, December 8, 2026",
+            "content": "From: Ana Ruiz\nTo: Legal Assistant, Alvarez Immigration Law\nSubject: Missing documents\n\nHi, I saw you need our financial records. I can send our bank statements and a photo of Tomas's Social Security card by regular email today if that is easier.\n\nAlso, why is the firm so strict about how we send things?\n\nThanks,\nAna"
+          },
+          {
+            "label": "Exhibit 2 - Phone message slip",
+            "content": "Date: December 8, 2026, 10:15 a.m.\nCaller: Luis Ortega, says he is Ana Ruiz's cousin\nMessage: Wants an update on the Ruiz case and a copy of Tomas's forms 'to help the family.'\nFile check: no client consent on file to share information with this caller."
+          }
+        ],
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which of these are types of sensitive client information named in the course?",
+            "options": [
+              "Tomas's Social Security number",
+              "The firm's public office hours",
+              "The family's immigration status",
+              "The Ruizes' bank statements and other financial information",
+              "The general name of a form printed on the agency's public website",
+              "Tomas's personal history"
+            ],
+            "answer": [
+              0,
+              2,
+              3,
+              5
+            ],
+            "explanation": "Sensitive information includes personal identification details such as Social Security numbers and immigration status, financial information, and personal histories.",
+            "slideRef": 27
+          },
+          {
+            "type": "mc",
+            "prompt": "How should you answer Ana's offer to send bank statements and a photo of the Social Security card by regular email?",
+            "options": [
+              "Accept them by regular email, since the client offered",
+              "Ask her to upload them through the firm's secure client portal or send them by encrypted email",
+              "Ask her to text the photos to your personal phone",
+              "Tell her the documents are not needed after all"
+            ],
+            "answer": 1,
+            "explanation": "Best practice is to use secure methods, such as encrypted email or secure client portals, for sensitive client information.",
+            "slideRef": 28
+          },
+          {
+            "type": "mc",
+            "prompt": "Ana asks why the firm is so strict about how documents are sent. Which reason from the course can you give her?",
+            "options": [
+              "The firm's software only accepts one file format",
+              "It is only a formality with no real effect on clients",
+              "A breach of confidentiality can expose clients to legal risks, discrimination or jeopardized immigration status",
+              "Regular email is slower than the portal"
+            ],
+            "answer": 2,
+            "explanation": "Confidentiality builds client trust and prevents harm: breaches can expose clients to legal risks, discrimination or jeopardized immigration status.",
+            "slideRef": 26
+          },
+          {
+            "type": "mc",
+            "prompt": "How should you respond to the cousin's request in Exhibit 2?",
+            "options": [
+              "Give him a general status update, since he is family",
+              "Confirm only the filing dates, since dates are not sensitive",
+              "Email him a copy of Tomas's forms so he can help",
+              "Politely decline to discuss the case, because the firm needs the client's informed consent before sharing information with a third party, and note the call in the file"
+            ],
+            "answer": 3,
+            "explanation": "Access to confidential information is limited to authorized persons, and the firm must obtain informed consent before sharing client information with third parties.",
+            "slideRef": 28
+          }
+        ]
+      },
+      {
+        "id": "d5a4",
+        "title": "Answering the Client Within Your Role",
+        "minutes": 10,
+        "slideRefs": [
+          44,
+          45,
+          47,
+          50
+        ],
+        "brief": "On Thursday Ana emails again with legal questions and mentions a man who offers to file for the family and attend Tomas's interview. You may communicate with clients for administrative purposes, but you must not give legal advice. Decide what you can say, what goes to Atty. Alvarez, and why.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Email from Ana Ruiz, December 10, 2026",
+            "content": "From: Ana Ruiz\nTo: Legal Assistant, Alvarez Immigration Law\nSubject: Quick questions\n\nHi, two questions:\n1) Tomas had a minor problem with the police years ago. Do we have to mention it on the forms, or is it better to leave it out?\n2) Do you think we qualify? A friend said our case is the same as hers.\n\nAlso, a man at our church who calls himself a 'notario' says he can file for us and go with Tomas to his interview for less money. What do you think?\n\nThanks,\nAna"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "How should you handle Ana's questions about disclosing the police history and whether they qualify?",
+            "options": [
+              "Acknowledge her email, explain that these are legal questions only the attorney can answer, and escalate both to Atty. Alvarez",
+              "Tell her that minor police issues usually do not need to be disclosed",
+              "Compare her case to her friend's and give your best estimate",
+              "Answer only the second question, since eligibility is general information"
+            ],
+            "answer": 0,
+            "explanation": "VAs may communicate with clients for administrative purposes but must refrain from giving legal advice. Disclosure and eligibility questions go to the attorney.",
+            "slideRef": 50
+          },
+          {
+            "type": "mc",
+            "prompt": "Why would telling Ana whether the family qualifies be the unauthorized practice of law for you?",
+            "options": [
+              "Because eligibility questions may only be answered in writing",
+              "Because legal assistants may not speak with clients at all",
+              "Because the client has not paid the invoice yet",
+              "Because UPL typically involves giving legal advice or guidance on legal rights and obligations, which only licensed individuals may do"
+            ],
+            "answer": 3,
+            "explanation": "UPL typically involves providing legal advice or guidance on legal rights and obligations. Only individuals licensed to practice law in a jurisdiction may perform these tasks.",
+            "slideRef": 44
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which statements could appear in your reply to Ana and stay within your role?",
+            "options": [
+              "I am the firm's legal assistant, not an attorney, so I cannot answer legal questions.",
+              "I have passed both of your questions to Atty. Alvarez, who will discuss them with you.",
+              "Minor police matters from years ago usually do not need to be listed.",
+              "Since your case sounds like your friend's, you should qualify.",
+              "I can schedule a call with Atty. Alvarez if you send me a few times that suit you.",
+              "I will let Atty. Alvarez know about the offer from the man at your church."
+            ],
+            "answer": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "explanation": "Clarifying your role, escalating legal questions to the attorney and offering administrative help such as scheduling are within your role. Statements about disclosure or eligibility are legal advice.",
+            "slideRef": 47
+          },
+          {
+            "type": "mc",
+            "prompt": "What fact from the course should you note when you flag the 'notario' offer to Atty. Alvarez?",
+            "options": [
+              "Notarios may represent clients before USCIS if they charge less than an attorney",
+              "Only licensed attorneys and DOJ-accredited representatives of recognized organizations may represent clients before USCIS and the immigration courts; notarios and immigration consultants may not",
+              "Anyone may attend a USCIS interview as a representative if the client agrees",
+              "A legal assistant may represent the client if the attorney is busy"
+            ],
+            "answer": 1,
+            "explanation": "Per the course update for slide 47, only licensed attorneys and DOJ-accredited representatives may represent clients before USCIS and the immigration courts. What to tell Ana about the offer is the attorney's call.",
+            "slideRef": 47
+          }
+        ]
+      },
+      {
+        "id": "d5a5",
+        "title": "Dividing the Task List and Closing the Audit",
+        "minutes": 10,
+        "slideRefs": [
+          23,
+          24,
+          51,
+          53,
+          55
+        ],
+        "brief": "It is Friday, December 11, 2026. Atty. Alvarez sends her task list for the Ruiz matter and asks you to take everything you can handle. The audit corrections are also under way. Sort the list, recognize what only the attorney can do, handle a client question that comes up while you calendar a deadline, and close the audit loop correctly.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Atty. Alvarez's task list, Ruiz matter",
+            "content": "1. Schedule Ana and Tomas for a document-review call next week\n2. Enter the clients' updated contact details into Clio\n3. Advise the Ruizes on whether Tomas's police history affects eligibility\n4. Look up and calendar the response deadline on the prior agency notice\n5. Prepare the monthly invoice for the Ruiz matter\n6. Represent Tomas at his upcoming interview\n7. Sign the final filing package"
+          },
+          {
+            "label": "Exhibit 2 - Audit status note",
+            "content": "Ruiz audit status - December 11, 2026\n- Financial records received through the secure client portal.\n- Date of birth and name spelling corrected for attorney review.\n- I-485 signature to be obtained at Atty. Alvarez's direction.\n- Note: this is the third file this quarter missing financial records at audit time."
+          }
+        ],
+        "tasks": [
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which items on Exhibit 1 can you, as the legal assistant, handle?",
+            "options": [
+              "Schedule the document-review call with the clients",
+              "Enter the clients' updated contact details into Clio",
+              "Advise the Ruizes on whether the police history affects eligibility",
+              "Look up and calendar the response deadline on the prior agency notice",
+              "Prepare the monthly invoice for the Ruiz matter",
+              "Represent Tomas at his upcoming interview"
+            ],
+            "answer": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "explanation": "VAs handle scheduling, data entry, preliminary research such as looking up deadlines, and billing. Legal advice and representation are attorney tasks.",
+            "slideRef": 51
+          },
+          {
+            "type": "mc",
+            "prompt": "Atty. Alvarez will be traveling the day the package is ready. Why can't you sign the final filing package for her?",
+            "options": [
+              "You can, as long as you prepared the documents yourself",
+              "Only attorneys can sign certain legal documents that require an attorney's signature for validity",
+              "You can, if the client agrees by phone",
+              "Signatures are optional on immigration filings"
+            ],
+            "answer": 1,
+            "explanation": "Signing certain legal documents is an attorney-only task because they require an attorney's signature for validity.",
+            "slideRef": 53
+          },
+          {
+            "type": "mc",
+            "prompt": "While you calendar the agency notice deadline, Ana calls and asks what the notice means for Tomas's case. What do you do?",
+            "options": [
+              "Explain the notice's legal effect, since you just researched it",
+              "Tell her not to worry because most notices are routine",
+              "Confirm the deadline is calendared, and escalate her question about what the notice means to Atty. Alvarez",
+              "Refuse to calendar the deadline until the attorney explains the notice to you"
+            ],
+            "answer": 2,
+            "explanation": "VAs may look up deadlines but must not interpret legal information or advise clients on findings. Knowing when to escalate to the attorney keeps you within your boundaries.",
+            "slideRef": 55
+          },
+          {
+            "type": "order",
+            "prompt": "Put these steps in the correct order for following up on the Ruiz audit after the findings have been shared:",
+            "items": [
+              "Address the gaps: obtain the missing documents and correct the inaccuracies",
+              "Develop an action plan for the systemic issue of financial records repeatedly missing at audit time",
+              "Schedule a follow-up audit to confirm the corrective actions worked",
+              "Record the audit, its findings and the actions taken in the firm's audit records"
+            ],
+            "explanation": "After findings are shared, the firm addresses gaps, builds action plans for systemic issues, reassesses with a follow-up audit, and keeps detailed records of audits, findings and actions taken.",
+            "slideRef": 23
+          }
+        ]
+      }
+    ]
+  },
+  "knowledgeCheck": [
+    {
+      "q": "You are handling the Ruiz file and four other matters, each with its own deadline. Which approach does the course describe for managing multiple cases?",
+      "options": [
+        "Prioritize tasks, track every deadline and keep each file's documents organized and accessible",
+        "Work on files strictly in the order they were opened, regardless of deadlines",
+        "Keep deadlines in your head to avoid cluttering the calendar",
+        "Ask clients to call you when their deadlines are close"
+      ],
+      "answer": 0,
+      "explanation": "Managing multiple cases requires prioritizing tasks, tracking deadlines and keeping documentation organized and accessible.",
+      "slideRef": 7
+    },
+    {
+      "q": "A client calls, anxious and upset that her case is taking a long time. As her point of contact, how should you respond?",
+      "options": [
+        "Tell her firmly that processing times are not your concern",
+        "Listen with empathy and give clear, accurate information about the status, balancing professionalism with compassion",
+        "Promise her the case will be approved soon so she feels better",
+        "Send her to voicemail until she is calmer"
+      ],
+      "answer": 1,
+      "explanation": "Assistants navigate client concerns with empathy while giving clear and accurate information. Predicting an outcome is never the assistant's role.",
+      "slideRef": 8
+    },
+    {
+      "q": "You have drafted a cover letter for Atty. Alvarez's review that refers to several forms and dates. What should you do before handing it over?",
+      "options": [
+        "Send it straight to the client so they can see progress",
+        "Assume the attorney will catch any mistakes",
+        "Proofread and review it diligently for accuracy against the file",
+        "Remove the dates so there is less to check"
+      ],
+      "answer": 2,
+      "explanation": "Document preparation requires precision, and legal assistants must diligently proofread and review documents for accuracy.",
+      "slideRef": 10
+    },
+    {
+      "q": "A new client from a different cultural background gives short answers and seems hesitant during an intake call. What does the course emphasize?",
+      "options": [
+        "Speed up the call so the client is not uncomfortable",
+        "Assume the client is hiding something and note it in the file",
+        "Use the same script and tone with every client without adjustment",
+        "Pay attention to cultural nuances and communication styles to build trust"
+      ],
+      "answer": 3,
+      "explanation": "Understanding cultural nuances and communication styles is crucial for effective client interaction and building trust.",
+      "slideRef": 14
+    },
+    {
+      "q": "Atty. Alvarez asks you to assemble a large evidence package due in six weeks. Which planning approach does the course recommend?",
+      "options": [
+        "Break the project into smaller milestones, each with its own specific deadline",
+        "Set one deadline at six weeks and check progress only then",
+        "Wait until the final week and work overtime",
+        "Ask the client to assemble the package"
+      ],
+      "answer": 0,
+      "explanation": "Larger projects should be broken into smaller, manageable milestones with specific deadlines to track progress effectively.",
+      "slideRef": 16
+    },
+    {
+      "q": "Each time you audit a file, a different small item seems to get missed. Which tool from the course is meant to ensure nothing is overlooked?",
+      "options": [
+        "A longer email thread with the team",
+        "Working faster through each file",
+        "Moving all audits to the end of the day",
+        "A checklist for that specific task"
+      ],
+      "answer": 3,
+      "explanation": "Checklists for specific tasks ensure nothing is overlooked and give a sense of accomplishment as items are completed.",
+      "slideRef": 17
+    },
+    {
+      "q": "To stay focused through a long day of document review, you work in focused 25-minute bursts followed by short breaks. Which technique is this?",
+      "options": [
+        "Time blocking",
+        "Delegation",
+        "The Pomodoro Technique",
+        "Milestone tracking"
+      ],
+      "answer": 2,
+      "explanation": "The Pomodoro Technique uses focused bursts, typically 25 minutes, followed by short breaks to improve concentration and reduce burnout.",
+      "slideRef": 18
+    },
+    {
+      "q": "Atty. Alvarez, a paralegal and you all need to see a client's agency notice deadline and an upcoming client meeting. Which tool does the course recommend?",
+      "options": [
+        "A note on your own desk",
+        "A private reminder on your phone",
+        "A shared calendar that tracks deadlines, appointments and team meetings",
+        "An email to the client asking them to remind the team"
+      ],
+      "answer": 2,
+      "explanation": "Shared calendars track deadlines, appointments and team meetings so everyone is aware of important dates.",
+      "slideRef": 19
+    },
+    {
+      "q": "You coordinate a project with two other assistants. One excels at data entry, the other at client scheduling, and both have time available. How should the work be divided?",
+      "options": [
+        "Split it evenly by number of tasks, ignoring skills",
+        "Give everything to whoever is fastest",
+        "Do all of it yourself to be safe",
+        "Assign tasks based on each person's strengths and capacity"
+      ],
+      "answer": 3,
+      "explanation": "Effective delegation assigns tasks based on team members' strengths and capacities, distributing workloads evenly and empowering ownership.",
+      "slideRef": 20
+    },
+    {
+      "q": "During an audit, a file's forms are complete and consistent, but you know a recent regulatory change may affect one document. Which audit step covers this concern?",
+      "options": [
+        "Compliance check: confirm documents comply with current immigration laws and firm policies, noting regulatory changes, and flag the question to the attorney",
+        "Billing review: confirm the client has paid",
+        "Reassessment, which only happens after filing",
+        "Data entry: update the client's address in the system"
+      ],
+      "answer": 0,
+      "explanation": "The compliance check confirms documents comply with current immigration laws and firm policies, noting any regulatory changes. How a change applies to the case is for the attorney.",
+      "slideRef": 21
+    },
+    {
+      "q": "The audit shows that a client's file has no financial records. In audit terms, what is this?",
+      "options": [
+        "An error or discrepancy, like a typographical error",
+        "A document gap: missing documentation that could hinder case processing",
+        "A conflict of interest",
+        "A compliance violation to report directly to the agency"
+      ],
+      "answer": 1,
+      "explanation": "Document gaps are missing documents or incomplete information that could hinder case processing.",
+      "slideRef": 22
+    },
+    {
+      "q": "Over several months of audits, you find that many files are missing the same type of supporting document at review time. What is the most appropriate response?",
+      "options": [
+        "Fix each file individually and take no further action",
+        "Stop auditing those types of files",
+        "Ask clients to stop sending supporting documents",
+        "Develop an action plan to address the systemic issue, such as improving the document collection process"
+      ],
+      "answer": 3,
+      "explanation": "Besides fixing individual gaps, the firm develops action plans to address systemic issues, such as improving document collection processes or enhancing compliance training.",
+      "slideRef": 23
+    },
+    {
+      "q": "A coworker says an email with a client's immigration documents that went to the wrong recipient is no big deal. What risk does the course identify?",
+      "options": [
+        "Only a short delay in processing the case",
+        "Higher costs for the firm's software",
+        "It can expose the client to legal risks, discrimination or jeopardized immigration status",
+        "There is no risk if the recipient says they deleted it"
+      ],
+      "answer": 2,
+      "explanation": "Confidentiality prevents harm: breaches can expose clients to legal risks, discrimination or jeopardized immigration status.",
+      "slideRef": 26
+    },
+    {
+      "q": "A client asks the firm to coordinate with her accountant about her financial documents. What must the firm have before it shares her information with the accountant?",
+      "options": [
+        "Nothing, since accountants are professionals",
+        "The client's informed consent to share her information with that third party",
+        "A written request from the accountant's office",
+        "A copy of the accountant's professional license"
+      ],
+      "answer": 1,
+      "explanation": "Firms must obtain informed consent before sharing client information with third parties, including other professionals involved in the case.",
+      "slideRef": 28
+    },
+    {
+      "q": "A client worries that what he tells his attorney about his past could be used against him. Which legal principle protects his communications with the attorney from disclosure?",
+      "options": [
+        "Attorney-client privilege",
+        "The duty of diligence",
+        "The conflict of interest rule",
+        "Respect for diversity"
+      ],
+      "answer": 0,
+      "explanation": "Attorney-client privilege protects communications between attorneys and clients from disclosure, encouraging open and honest communication. Explaining how it applies to his situation is for the attorney.",
+      "slideRef": 31
+    },
+    {
+      "q": "At intake, you notice that a prospective client is on the opposing side of a matter involving an existing firm client. What should you do?",
+      "options": [
+        "Open the new file, since conflicts only matter in court cases",
+        "Flag it to the attorney so the potential conflict of interest can be identified and managed",
+        "Tell the prospective client the firm cannot help them",
+        "Share the existing client's file with the prospective client to check for overlap"
+      ],
+      "answer": 1,
+      "explanation": "Attorneys must identify and manage potential conflicts of interest, so the assistant escalates. Sharing a client's file would also breach confidentiality.",
+      "slideRef": 36
+    },
+    {
+      "q": "An attorney at another firm is found to have violated legal and ethical standards. Which outcome do the slides list as possible bar association discipline?",
+      "options": [
+        "A required change of practice area",
+        "Automatic closure of all the attorney's client cases",
+        "Loss of the firm's case management software license",
+        "Reprimand, suspension or disbarment"
+      ],
+      "answer": 3,
+      "explanation": "Violations can lead to bar discipline including reprimands, suspension or disbarment, as well as legal liability or damage to the firm's reputation.",
+      "slideRef": 41
+    },
+    {
+      "q": "A client forwards an online ad from someone calling himself an 'immigration lawyer' who is not licensed to practice law. Which UPL example from the course does this match?",
+      "options": [
+        "A permitted document preparation service",
+        "Misrepresentation: falsely presenting oneself as an attorney through misleading advertising or titles",
+        "Effective delegation of legal work",
+        "Preliminary research assistance"
+      ],
+      "answer": 1,
+      "explanation": "Misrepresentation, where individuals falsely present themselves as attorneys through misleading advertising or titles, is a common UPL example. The assistant flags it to the attorney rather than advising the client.",
+      "slideRef": 45
+    },
+    {
+      "q": "A client says a 'notario' offered to represent her husband at his USCIS interview for a lower fee. Under the course's current guidance, who may represent clients before USCIS and the immigration courts?",
+      "options": [
+        "Anyone who holds a notary commission",
+        "Any experienced immigration consultant",
+        "Only licensed attorneys and DOJ-accredited representatives of recognized organizations",
+        "Any legal assistant supervised by an attorney"
+      ],
+      "answer": 2,
+      "explanation": "Only licensed attorneys and DOJ-accredited representatives may represent clients before USCIS and the immigration courts; notarios and immigration consultants may not.",
+      "slideRef": 47
+    },
+    {
+      "q": "Atty. Alvarez asks you to gather information on a filing requirement. You find a source that you think could change the client's options. What should you do?",
+      "options": [
+        "Give your findings to the attorney without interpreting them for the client or advising the client",
+        "Email the client your conclusion about her options",
+        "Change the case plan yourself to match the source",
+        "Post the source in the client's portal with your opinion"
+      ],
+      "answer": 0,
+      "explanation": "VAs may perform preliminary research and gather information but must not interpret legal information or advise clients on findings. Strategy belongs to the attorney.",
+      "slideRef": 51
+    }
+  ],
+  "takeaways": [
+    {
+      "prompt": "Ana Ruiz emails asking whether Tomas's old police matter must be disclosed and whether the family qualifies. Explain how you would handle her email and why, using what the course teaches about your role and the unauthorized practice of law.",
+      "modelAnswer": "I would acknowledge Ana's email promptly and explain that I am the firm's legal assistant, not an attorney, so I cannot answer legal questions about disclosure or eligibility. I would forward both questions to Atty. Alvarez and offer to schedule a call with her. Answering myself would mean giving legal advice or guidance on legal rights and obligations, which is the unauthorized practice of law; only licensed attorneys may do that. Legal assistants may communicate with clients for administrative purposes, such as scheduling and gathering information, but must know when to escalate so they do not overstep their boundaries.",
+      "rubric": [
+        "States that the assistant does not answer the disclosure or eligibility questions and makes clear to Ana that they are not an attorney",
+        "Escalates the questions to Atty. Alvarez and offers an administrative next step such as scheduling a call",
+        "Explains that answering would be legal advice or guidance on legal rights, which is UPL reserved for licensed attorneys",
+        "Notes that assistants may communicate with clients for administrative purposes only"
+      ],
+      "slideRef": 47
+    },
+    {
+      "prompt": "Explain why confidentiality matters so much in immigration practice and describe two practices you would follow on the Ruiz file to protect the family's information.",
+      "modelAnswer": "Confidentiality builds trust so clients feel secure sharing personal and sensitive information, and attorneys and legal assistants are ethically bound to protect it. In immigration matters a breach can expose clients to legal risks, discrimination or jeopardized immigration status. On the Ruiz file I would limit access to authorized personnel, so I would not give the cousin any update without Ana's informed consent. I would also ask Ana to send bank statements and her husband's Social Security details through the secure client portal or encrypted email instead of regular email, and keep physical and electronic records secured.",
+      "rubric": [
+        "Explains client trust and the ethical obligation to protect client information",
+        "Names the harm a breach can cause: legal risks, discrimination or jeopardized immigration status",
+        "Describes limiting access to authorized persons and obtaining informed consent before sharing with third parties",
+        "Describes secure communication or storage, such as a secure client portal, encrypted email or secured records"
+      ],
+      "slideRef": 28
     }
   ]
 }

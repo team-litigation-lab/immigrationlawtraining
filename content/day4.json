@@ -638,290 +638,6 @@
       "text": "Closing slide showing the Legal Support Help logo only."
     }
   ],
-  "lab": {
-    "title": "Practice Lab: Marriage-Based Green Card Filing Package",
-    "role": "Legal assistant (virtual assistant) at an immigration law firm",
-    "scenario": "You support attorney Grace Whitfield at a small immigration firm that uses a cloud case management system. A new client, Ana Lucia Ferreira, is a Brazilian national living in the United States. She married U.S. citizen Daniel Reyes eight months ago. After the consultation, the attorney decided to prepare a family-based package so Daniel can petition for Ana and Ana can adjust status to permanent resident, with Daniel acting as financial sponsor. Ana's English is limited, and she says she feels anxious because a friend's case was delayed for months. Your job is to set up the file: confirm the forms, build the document checklist, review what the clients have uploaded, assemble and submit the filing package, keep the clients informed, and log your time correctly. Use Exhibits A to C. Follow the firm's procedures as taught in Day 4, and escalate legal judgment calls to the attorney.",
-    "exhibits": [
-      {
-        "label": "Exhibit A - Client intake notes",
-        "content": "Matter: Reyes / Ferreira - family-based petition and adjustment of status\nPetitioner: Daniel Reyes, U.S. citizen, employed as a warehouse supervisor\nBeneficiary: Ana Lucia Ferreira, Brazilian national, currently in the U.S.\nMarried: 8 months ago; living together in a leased apartment\nLanguage: Ana prefers Portuguese; Daniel speaks English\nPreferred contact: Ana - text messages; Daniel - email\nAttorney instruction: prepare the family petition, adjustment of status, and affidavit of support. Daniel is the sponsor."
-      },
-      {
-        "label": "Exhibit B - Documents uploaded to the client portal",
-        "content": "1. Ana - passport biographical page and visa stamp\n2. Ana - birth certificate (in Portuguese, no translation)\n3. Ana - I-94 Arrival/Departure Record\n4. Marriage certificate\n5. Daniel - tax returns for the past 3 years\n6. Daniel - pay stubs, last 2 months\n7. Draft Form I-864: sponsor name, address and SSN filled in; sponsor signature blank\n8. No joint financial or residence documents uploaded yet"
-      },
-      {
-        "label": "Exhibit C - Your draft time entries (this week)",
-        "content": "A. 0.8 h - Drafted family petition and adjustment of status forms for Reyes/Ferreira\nB. 0.3 h - Scheduled the attorney's calendar for next week\nC. 0.4 h - Phone call with Daniel responding to his question on case status\nD. 1.0 h - Firm-wide staff meeting on office procedures\nE. 0.6 h - Researched a recent USCIS policy change affecting this case\nF. 0.5 h - Organized general office files"
-      }
-    ],
-    "tasks": [
-      {
-        "type": "mc",
-        "prompt": "Based on the attorney's instruction in Exhibit A, which set of forms should you open in the case management system for this matter?",
-        "options": [
-          "I-130 (family petition), I-485 (adjustment of status), and I-864 (affidavit of support)",
-          "I-485 and I-693 only",
-          "I-130 and I-797 only",
-          "I-864 and I-94 only"
-        ],
-        "answer": 0,
-        "explanation": "The deck gives I-130 for family petitions and I-485 for adjustment of status, and notes that some applications need supplementary forms such as the I-864 affidavit of support. Daniel is the sponsor, so the I-864 is needed. The I-797 is a Notice of Action and the I-94 is an arrival/departure record; neither is an application form you prepare here.",
-        "slideRef": 26
-      },
-      {
-        "type": "multi",
-        "prompt": "Select ALL that apply: Exhibit B shows no joint documents yet. Which items should you add to the checklist as proof of relationship for this family-based application?",
-        "options": [
-          "Joint bank statements",
-          "Lease agreement showing joint residence",
-          "Photos of the couple together",
-          "Affidavits from friends or family confirming the relationship",
-          "Letter from Daniel's employer confirming position and salary",
-          "FBI background check"
-        ],
-        "answer": [
-          0,
-          1,
-          2,
-          3
-        ],
-        "explanation": "The proof-of-relationship list for family-based applications covers the marriage certificate, joint bank statements, lease or mortgage documents showing joint ownership or residence, photos together, and affidavits from friends or family. An employer letter is a financial document (slide 31), and an FBI check falls under criminal and background records (slide 33).",
-        "slideRef": 30
-      },
-      {
-        "type": "mc",
-        "prompt": "Ana's birth certificate (Exhibit B, item 2) is in Portuguese with no translation. What is the correct next step?",
-        "options": [
-          "Accept it as is, because birth certificates are only needed for citizenship applications",
-          "Ask the client for a translation, because birth certificates must be translated if not in English",
-          "Replace it with her national ID card, which makes the birth certificate unnecessary",
-          "Remove it from the package to avoid confusing the reviewing officer"
-        ],
-        "answer": 1,
-        "explanation": "The identity and civil documents checklist says birth certificate (translated if not in English). Work with the client to gather and verify the missing translation.",
-        "slideRef": 28
-      },
-      {
-        "type": "mc",
-        "prompt": "During your internal review you notice the draft I-864 (Exhibit B, item 7) has the sponsor's name, address, and SSN filled in but no signature. What should you do?",
-        "options": [
-          "File it now and send the signature page later if USCIS asks",
-          "Type Daniel's name in the signature field so the package is complete",
-          "Make sure Daniel signs and dates the form before filing, because a missing signature can lead to denial",
-          "Have Ana sign it, since she is the applicant"
-        ],
-        "answer": 2,
-        "explanation": "The I-864 key fields are the sponsor's last name, address, SSN, and signature, and the deck warns to ensure the form is signed to avoid denial. Signatures must come from the client and any co-applicants or sponsors, with correct dates (slide 37). Never sign on a client's behalf.",
-        "slideRef": 42
-      },
-      {
-        "type": "open",
-        "prompt": "All documents are now collected and signed. Describe how you will assemble and submit the filing package, and what you will do immediately afterward. Include your outline for the cover letter.",
-        "modelAnswer": "I will assemble the completed, signed forms (I-130, I-485, I-864) and the supporting documents in a logical order: forms first, then identity and civil documents (passport, translated birth certificate, marriage certificate), proof of status (I-94), relationship evidence (joint bank statements, lease, photos, affidavits), and financial evidence (tax returns, pay stubs, employer letter). I will include a cover letter summarizing the package contents and the purpose of the application. Before submitting, I will confirm we are using the most recent USCIS form versions. If we file electronically, I will follow the e-filing prompts and keep the confirmation email. If we file on paper, I will mail the package to the correct USCIS address and use certified mail. I will keep a complete copy of everything submitted, record the USCIS receipt number in the CMS, and track the case status online.",
-        "rubric": [
-          "Assembles forms and supporting documents in a logical order",
-          "Includes a cover letter summarizing contents and purpose",
-          "Confirms current form versions and the correct filing method or address",
-          "Retains copies and uses a confirmation email or certified mail",
-          "Records the receipt number and tracks status online"
-        ],
-        "slideRef": 38
-      },
-      {
-        "type": "mc",
-        "prompt": "The attorney decides to file this package on paper. Which step best protects the firm and the client?",
-        "options": [
-          "Mail it to the closest USCIS office and keep no copy, to protect client confidentiality",
-          "Send it to the address in the USCIS instructions by certified mail and keep copies of everything submitted",
-          "Email scanned copies to USCIS in place of the paper package",
-          "Send it by regular mail and rely on the client to track it"
-        ],
-        "answer": 1,
-        "explanation": "For paper filing, send forms to the correct address according to USCIS instructions (slide 39), retain copies of all submitted forms and documents, and use certified mail for paper submissions (slide 40).",
-        "slideRef": 40
-      },
-      {
-        "type": "open",
-        "prompt": "Two weeks after filing, there is no news beyond the receipt notice. Ana prefers text and limited English, and she is anxious about delays. Draft a short update message to her, and say how you will document it.",
-        "modelAnswer": "Message (sent in Portuguese through the firm's interpreter or approved translation): 'Hi Ana, this is [name] from attorney Whitfield's office. Your application was received and we are tracking it with the receipt number. There are no new developments yet, which is normal at this stage. Next steps: we will check for any requests for more documents and let you know right away, and we will help you prepare if an interview is scheduled. Your information is kept confidential. Please text me any questions.' I will then save a written summary of the update, the decisions, and the next steps in the CMS case notes, and log the time as client follow-up.",
-        "rubric": [
-          "Gives an update even though there are no significant developments",
-          "Uses the client's preferred channel and an interpreter or translation for cultural and language sensitivity",
-          "Uses plain language without jargon and explains next steps (RFE monitoring, interview preparation)",
-          "Reassures the client with empathy and emphasizes confidentiality",
-          "Documents a written summary in the case file"
-        ],
-        "slideRef": 16
-      },
-      {
-        "type": "multi",
-        "prompt": "Select ALL that apply: Review your draft time entries in Exhibit C. Which entries are billable to the Reyes/Ferreira matter?",
-        "options": [
-          "A. Drafting the family petition and adjustment of status forms",
-          "B. Scheduling the attorney's calendar",
-          "C. Phone call answering Daniel's case-status question",
-          "D. Firm-wide staff meeting on office procedures",
-          "E. Researching a USCIS policy change affecting this case",
-          "F. Organizing general office files"
-        ],
-        "answer": [
-          0,
-          2,
-          4
-        ],
-        "explanation": "Document preparation (slide 71), client follow-up on case status (slide 75), and research on policies that affect a client's case (slide 70) are billable. Scheduling and calendar management and general filing or organizing are non-billable administrative tasks (slide 77). Staff meetings that do not involve a specific client's case are non-billable internal meetings (slide 78).",
-        "slideRef": 77
-      }
-    ]
-  },
-  "quiz": [
-    {
-      "q": "You are preparing three petitions with different deadlines, and last month an oversight caused a filing to be rejected. According to the course, which practice best prevents this kind of error?",
-      "options": [
-        "Relying on memory for recurring form fields",
-        "Using checklists and proofreading strategies while verifying deadlines and submission requirements",
-        "Letting the client complete the forms without review",
-        "Submitting early and correcting errors after USCIS responds"
-      ],
-      "answer": 1,
-      "explanation": "Under attention to detail, the deck says to verify deadlines and submission requirements and to use checklists and proofreading strategies to stay focused and prevent oversights.",
-      "slideRef": 5
-    },
-    {
-      "q": "A client's case has had no developments for six weeks. What does the course recommend?",
-      "options": [
-        "Wait until there is news so the client is not bothered",
-        "Contact the client only if they call first",
-        "Keep the client informed of their case status anyway, using their preferred communication method",
-        "Send the client the full case file every week"
-      ],
-      "answer": 2,
-      "explanation": "Under providing regular updates, the deck says to keep clients informed even if there are no significant developments, using email, phone, or text to suit the client's preference.",
-      "slideRef": 16
-    },
-    {
-      "q": "During an intake call, it becomes clear the client is struggling to understand questions in English. What is the most appropriate step?",
-      "options": [
-        "Use an interpreter to ensure understanding",
-        "Speak more slowly and continue the call in English",
-        "Ask a family member to fill out the forms",
-        "Postpone the case until the client learns more English"
-      ],
-      "answer": 0,
-      "explanation": "Under cultural sensitivity, the deck says to be aware of cultural differences and to use interpreters when necessary to ensure understanding.",
-      "slideRef": 18
-    },
-    {
-      "q": "A new assistant asks why the firm spends so much time making sure forms are accurate. Which answer matches the course?",
-      "options": [
-        "Accurate forms guarantee approval",
-        "Accuracy only matters for paper filings",
-        "USCIS charges extra fees for corrections",
-        "Effective form compliance helps avoid delays, reduce RFEs, and prevent denials"
-      ],
-      "answer": 3,
-      "explanation": "The significance of effective form compliance includes avoiding delays, reducing Requests for Evidence, preventing denials, and enhancing credibility.",
-      "slideRef": 24
-    },
-    {
-      "q": "You find a blank copy of an I-130 saved in the shared drive two years ago. What should you do before completing the client's form?",
-      "options": [
-        "Use it, since form content rarely changes",
-        "Download the most recent version of the form from the USCIS website",
-        "Ask the client which version they prefer",
-        "Use it, but add a note in the cover letter"
-      ],
-      "answer": 1,
-      "explanation": "Under completing the forms, the deck says to always use the most recent version of each form available on the USCIS website.",
-      "slideRef": 35
-    },
-    {
-      "q": "The forms are complete and your internal review found no errors. What step does the course call for next, before signatures and filing?",
-      "options": [
-        "File immediately to save time",
-        "Send the forms to opposing counsel",
-        "Share the forms with the client for review and approval so they can clarify any discrepancies",
-        "Archive the drafts in the CMS"
-      ],
-      "answer": 2,
-      "explanation": "Review and edit has two parts: an internal review to catch errors or omissions, then a client review and approval in which the client can clarify discrepancies.",
-      "slideRef": 36
-    },
-    {
-      "q": "A client was granted asylum and asks when they can apply for a Green Card. Based on the course material, what is the answer?",
-      "options": [
-        "Immediately upon the asylum grant",
-        "After five years",
-        "Only through the Diversity Visa Lottery",
-        "After one year"
-      ],
-      "answer": 3,
-      "explanation": "The deck states that individuals granted asylum or refugee status can apply for a Green Card after one year. Eligibility questions should still go to the attorney.",
-      "slideRef": 43
-    },
-    {
-      "q": "A U.S. citizen wants to sponsor her 19-year-old unmarried son. Under the categories presented, which category applies?",
-      "options": [
-        "Immediate Relative Immigrant Visa",
-        "Family Preference Immigrant Visa",
-        "Diversity Visa Lottery",
-        "Employment-based priority worker"
-      ],
-      "answer": 0,
-      "explanation": "Immediate Relative Immigrant Visas cover close family members of U.S. citizens: spouses, unmarried children under 21, and parents. Family preference covers relatives such as siblings and married children.",
-      "slideRef": 43
-    },
-    {
-      "q": "Before the attorney cites a court decision you found in a research memo, what should you do to make sure the decision can still be relied on?",
-      "options": [
-        "Check how often the case appears on legal blogs",
-        "Shepardize or KeyCite it to confirm it is still good law",
-        "Reformat the citation in Zotero",
-        "Ask the client whether they have heard of the case"
-      ],
-      "answer": 1,
-      "explanation": "Under updating research, the deck says to regularly check the validity of cases and statutes using citation tools (Shepardizing/KeyCiting) to make sure they are still good law. Citation managers such as Zotero only handle formatting.",
-      "slideRef": 51
-    },
-    {
-      "q": "A firm wants a case management system specialized for immigration law, with document assembly tools, e-filing, and compliance tracking and reporting. Which platform from the course matches that feature list?",
-      "options": [
-        "MyCase",
-        "Filevine",
-        "LawLogix",
-        "Clio"
-      ],
-      "answer": 2,
-      "explanation": "LawLogix is described as specialized for immigration law, with case management tailored to immigration forms, document assembly tools, e-filing, and compliance tracking and reporting.",
-      "slideRef": 56
-    },
-    {
-      "q": "Which of the following activities is billable to the client, according to the course?",
-      "options": [
-        "Managing the attorney's calendar",
-        "Attending a firm-wide staff meeting",
-        "Processing the firm's payroll",
-        "Preparing a response to a Request for Evidence on the client's case"
-      ],
-      "answer": 3,
-      "explanation": "Correspondence, including preparing RFE responses, is listed as billable. Calendar management is non-billable administration (slide 77), staff meetings are non-billable internal meetings (slide 78), and payroll is non-billable firm management (slide 79).",
-      "slideRef": 72
-    },
-    {
-      "q": "A client disputes an invoice, saying they cannot tell what they were charged for. Which practice from the course would most likely have prevented this?",
-      "options": [
-        "Transparent invoices that itemize billable hours with dates, descriptions, and rates, together with explaining billing practices upfront",
-        "Switching the client to a retainer after the dispute",
-        "Combining all time into a single monthly line item",
-        "Recording time once a month from memory"
-      ],
-      "answer": 0,
-      "explanation": "Under setting up client billing, the deck calls for invoices that itemize billable hours with dates, descriptions, and rates, and for telling clients upfront what counts as billable hours to avoid misunderstandings.",
-      "slideRef": 66
-    }
-  ],
   "updates": [
     {
       "slides": [
@@ -969,6 +685,687 @@
           "url": "https://cerenade.com/eimmigration"
         }
       ]
+    }
+  ],
+  "practiceLab": {
+    "title": "Practice Lab: Reyes / Ferreira Marriage-Based Green Card Filing",
+    "role": "Immigration legal assistant at Alvarez Immigration Law",
+    "caseFile": {
+      "client": "Ana Lucia Ferreira (beneficiary) and Daniel Reyes (petitioner and financial sponsor)",
+      "matter": "I-130/I-485 concurrent filing with I-864 affidavit of support",
+      "summary": "Ana Lucia Ferreira, a Brazilian national living in the United States, married U.S. citizen Daniel Reyes in April 2026. At a consultation on November 30, 2026, Atty. Maya Alvarez decided to prepare a family-based package: Daniel will petition for Ana, Ana will apply to adjust status to permanent resident, and Daniel will act as financial sponsor. Ana prefers Portuguese and texts; Daniel prefers email. Ana is anxious because a friend's case was delayed for months. The file is now on your desk: set it up, review what the clients upload, keep them informed within your role, assemble and file the package, and log your time correctly. Legal judgment calls go to Atty. Alvarez."
+    },
+    "activities": [
+      {
+        "id": "d4a1",
+        "title": "Opening the File: Forms and Document Checklist",
+        "minutes": 10,
+        "slideRefs": [
+          26,
+          27,
+          30,
+          36,
+          43
+        ],
+        "brief": "Atty. Maya Alvarez met Daniel Reyes and Ana Lucia Ferreira on November 30, 2026 and left her intake notes in the case management system. Before you request a single document, set up the file correctly: open the forms the attorney instructed, record the visa category she noted, build the relationship-evidence part of the checklist, and lay out the filing workflow you will follow for this matter.",
+        "exhibits": [
+          {
+            "label": "Exhibit 1 - Intake notes (Atty. Maya Alvarez, November 30, 2026)",
+            "content": "Matter: Reyes / Ferreira - family-based petition and adjustment of status\nPetitioner: Daniel Reyes, U.S. citizen, warehouse supervisor\nBeneficiary: Ana Lucia Ferreira, Brazilian national, currently in the U.S.\nMarried: April 2026; living together in a leased apartment\nCategory: spouse of a U.S. citizen\nLanguage: Ana prefers Portuguese; Daniel speaks English\nPreferred contact: Ana - text messages; Daniel - email\nInstruction: prepare the family petition, the adjustment of status application and the affidavit of support. Daniel is the financial sponsor. - M.A."
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "Based on Atty. Alvarez's instruction in Exhibit 1, which set of forms should you open for this matter?",
+            "options": [
+              "I-485 and I-693 only",
+              "I-130 and I-797 only",
+              "I-130 (family petition), I-485 (adjustment of status) and I-864 (affidavit of support)",
+              "I-864 and I-94 only"
+            ],
+            "answer": 2,
+            "explanation": "The deck lists the I-130 for family petitions and the I-485 for adjustment of status, and notes that some applications need supplementary forms such as the I-864 affidavit of support. Daniel is the sponsor, so the I-864 is needed. The I-797 is a Notice of Action and the I-94 is an arrival/departure record, not forms you prepare here.",
+            "slideRef": 26
+          },
+          {
+            "type": "mc",
+            "prompt": "The intake notes record the category as 'spouse of a U.S. citizen'. Which category from the course covers this relationship?",
+            "options": [
+              "Family Preference Immigrant Visa",
+              "Immediate Relative Immigrant Visa",
+              "Diversity Visa Lottery",
+              "Employment-based skilled worker"
+            ],
+            "answer": 1,
+            "explanation": "Immediate Relative Immigrant Visas cover close family members of U.S. citizens: spouses, unmarried children under 21 and parents. The attorney determines the category; you record what she noted.",
+            "slideRef": 43
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which items belong on the proof-of-relationship section of the checklist for this family-based application?",
+            "options": [
+              "Joint bank statements",
+              "Letter from Daniel's employer confirming position and salary",
+              "Lease agreement showing joint residence",
+              "Photos of the couple together",
+              "FBI background check",
+              "Affidavits from friends or family confirming the relationship"
+            ],
+            "answer": [
+              0,
+              2,
+              3,
+              5
+            ],
+            "explanation": "The proof-of-relationship list covers the marriage certificate, joint bank statements, lease or mortgage documents showing joint ownership or residence, photos together and affidavits from friends or family. An employer letter is a financial document (slide 31) and an FBI check is a criminal and background record (slide 33).",
+            "slideRef": 30
+          },
+          {
+            "type": "order",
+            "prompt": "Put these steps in the correct order for preparing the Reyes/Ferreira filing:",
+            "items": [
+              "Identify the required forms, including supplementary forms such as the I-864",
+              "Create a checklist of required supporting documents",
+              "Work with the clients to gather and verify the documents",
+              "Complete the forms accurately and consistently with the supporting documents",
+              "Conduct an internal review to catch errors or omissions",
+              "Share the forms with the clients for review and approval"
+            ],
+            "explanation": "The deck's workflow runs from determining eligibility and forms (slide 26), to the document checklist and client collaboration (slide 27), to completing the forms accurately (slide 35), then internal review followed by client review and approval (slide 36).",
+            "slideRef": 36
+          }
+        ]
+      },
+      {
+        "id": "d4a2",
+        "title": "Reviewing the Clients' Uploaded Documents",
+        "minutes": 10,
+        "slideRefs": [
+          27,
+          28,
+          31,
+          37,
+          42
+        ],
+        "brief": "By December 4, 2026 the clients have uploaded their first documents to the firm's client portal. Review each upload against your checklist for completeness and accuracy. Decide what needs follow-up before anything can go into the package, and remember that you never complete or sign anything on a client's behalf.",
+        "exhibits": [
+          {
+            "label": "Exhibit 2 - Client portal uploads (as of December 4, 2026)",
+            "content": "1. Ana - passport biographical page and visa stamp\n2. Ana - birth certificate (in Portuguese, no translation)\n3. Ana - I-94 Arrival/Departure Record\n4. Marriage certificate\n5. Daniel - tax returns for the past 3 years\n6. Daniel - pay stubs, last 2 months only\n7. Draft Form I-864: sponsor last name, address and SSN filled in; sponsor signature blank\n8. No joint financial or residence documents uploaded yet"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "Ana's birth certificate (item 2) is in Portuguese with no translation. What is the correct next step?",
+            "options": [
+              "Accept it as is, because the reviewing officer can request a translation later",
+              "Replace it with her national ID card, which makes the birth certificate unnecessary",
+              "Remove it from the package to avoid confusing the reviewing officer",
+              "Ask the clients for a translation, because birth certificates must be translated if not in English"
+            ],
+            "answer": 3,
+            "explanation": "The identity and civil documents checklist reads 'birth certificate (translated if not in English)'. Work with the client to gather and verify the missing translation.",
+            "slideRef": 28
+          },
+          {
+            "type": "mc",
+            "prompt": "Daniel uploaded pay stubs for the last 2 months only (item 6). What should you ask him for?",
+            "options": [
+              "Pay stubs covering the recent 3-6 months",
+              "Nothing more; 2 months of pay stubs is enough when tax returns are included",
+              "Tax returns for the past 10 years in place of pay stubs",
+              "A personal letter explaining why he has only 2 months of pay stubs"
+            ],
+            "answer": 0,
+            "explanation": "The financial documents list calls for pay stubs (recent 3-6 months), bank statements (recent 3-6 months), tax returns (past 3 years) and an employer letter. Two months falls short.",
+            "slideRef": 31
+          },
+          {
+            "type": "mc",
+            "prompt": "The draft I-864 (item 7) has the sponsor's last name, address and SSN, but no signature. What should you do?",
+            "options": [
+              "Type Daniel's name in the signature field so the package is complete",
+              "Make sure Daniel signs and dates the form himself before filing, because a missing signature can lead to denial",
+              "Have Ana sign it, since she is the applicant",
+              "File it now and send the signature page later if USCIS asks"
+            ],
+            "answer": 1,
+            "explanation": "The I-864 key fields are the sponsor's last name, address, SSN and signature, and the deck warns to ensure the form is signed to avoid denial. Signatures must come from the client and any sponsors, with correct dates (slide 37). Never sign on a client's behalf.",
+            "slideRef": 42
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Based on Exhibit 2, which items need follow-up with the clients before the package can be assembled?",
+            "options": [
+              "Ana's passport biographical page and visa stamp",
+              "A translation of Ana's birth certificate",
+              "Additional recent pay stubs from Daniel",
+              "Ana's I-94 Arrival/Departure Record",
+              "Daniel's signature on the I-864",
+              "Joint financial or residence documents proving the relationship"
+            ],
+            "answer": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "explanation": "The passport page and I-94 are already on file. The birth certificate needs a translation (slide 28), the pay stubs must cover 3-6 months (slide 31), the I-864 must be signed by the sponsor (slide 42) and relationship evidence such as joint bank statements or a lease is still missing (slide 30). Gathering and verifying these with the client is part of the checklist step.",
+            "slideRef": 27
+          }
+        ]
+      },
+      {
+        "id": "d4a3",
+        "title": "Answering an Anxious Client by Text",
+        "minutes": 10,
+        "slideRefs": [
+          4,
+          16,
+          18,
+          19,
+          22
+        ],
+        "brief": "On December 9, 2026 Ana sends a text in Portuguese, which the firm's interpreter has translated (Exhibit 3). She is worried about delays and asks two questions that call for legal judgment. Decide how to respond within your role, which communication practices to use, and how to document the exchange.",
+        "exhibits": [
+          {
+            "label": "Exhibit 3 - Text from Ana (translated by the firm's interpreter), December 9, 2026",
+            "content": "Hello, this is Ana. My friend's case was delayed for months and I am very nervous. Is my green card going to be approved? Also, my sister is getting married in Brazil in January. Is it OK for me to travel? Please tell me what to do. Thank you."
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "How should you handle Ana's questions about approval and travel?",
+            "options": [
+              "Acknowledge her concern, explain that Atty. Alvarez must answer questions about the outcome and travel, and route both questions to the attorney right away",
+              "Tell her that marriage cases like hers are usually approved, so she should not worry",
+              "Tell her that short trips are generally fine as long as she returns before any interview",
+              "Ignore the questions and reply only with a status update"
+            ],
+            "answer": 0,
+            "explanation": "The assistant supports clients and staff so attorneys can concentrate on legal strategy and representation. Predicting outcomes and advising on travel are legal judgments for the supervising attorney; the assistant validates the client's feelings and escalates.",
+            "slideRef": 4
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which practices from the course should you use in your reply to Ana?",
+            "options": [
+              "Reply by text, her preferred channel",
+              "Use the firm's interpreter or an approved Portuguese translation",
+              "Use precise legal terms so the message is technically complete",
+              "Validate her feelings and offer reassurance and empathy",
+              "Promise a specific approval date to calm her down",
+              "Explain in plain language what happens next and that her information is kept confidential"
+            ],
+            "answer": [
+              0,
+              1,
+              3,
+              5
+            ],
+            "explanation": "The deck says to use the client's preferred communication method (slide 16), validate feelings with empathy (slide 17), use interpreters when necessary (slide 18), emphasize confidentiality (slide 21) and avoid legal jargon (slide 22). Promising dates or outcomes is not something the assistant can do.",
+            "slideRef": 22
+          },
+          {
+            "type": "mc",
+            "prompt": "Atty. Alvarez calls Ana with the interpreter and answers her questions. What should you do after the call?",
+            "options": [
+              "Nothing; the attorney's call is enough",
+              "Forward the attorney's internal case notes to Ana",
+              "Send Ana a written summary of the conversation, the decisions made and the next steps, and save it in the case file",
+              "Ask Ana to write her own summary of the call"
+            ],
+            "answer": 2,
+            "explanation": "The deck calls for written summaries of conversations, decisions made and next steps, and for helping clients understand the importance of documentation in their cases.",
+            "slideRef": 19
+          }
+        ]
+      },
+      {
+        "id": "d4a4",
+        "title": "Assembling and Filing the Package",
+        "minutes": 10,
+        "slideRefs": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "brief": "All documents are in, and Atty. Alvarez has approved filing (Exhibit 4). Before the package leaves the office you notice two problems: the I-485 draft was prepared on a form downloaded in August 2026, and Daniel wants to pay the filing fees by personal check. Resolve both, then put the final filing steps in order and plan your follow-up.",
+        "exhibits": [
+          {
+            "label": "Exhibit 4 - Filing memo (Atty. Maya Alvarez, December 14, 2026)",
+            "content": "Reyes / Ferreira: approved for filing.\nForms: I-130, I-485, I-864.\nMethod: paper filing, mailed to the address in the current USCIS instructions.\nPlease confirm the current form editions and fee payment method before mailing.\nNote from file: I-485 draft prepared on a form downloaded August 2026.\nNote from Daniel (email): 'I will drop off a personal check for the fees.'"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "The I-485 draft was prepared on a form downloaded in August 2026. What should you do?",
+            "options": [
+              "Re-prepare it on the current edition from the USCIS website, because the I-485 changed on September 18, 2026",
+              "File it as is, because the form was downloaded this year",
+              "Attach a cover note explaining that an older edition was used",
+              "Ask Ana which edition she prefers"
+            ],
+            "answer": 0,
+            "explanation": "The deck says to always use the most recent version of each form available on the USCIS website, and the course update notes that the I-485 changed on September 18, 2026. A form downloaded in August 2026 is an older edition.",
+            "slideRef": 35
+          },
+          {
+            "type": "mc",
+            "prompt": "How should you respond to Daniel's offer to pay the fees by personal check?",
+            "options": [
+              "Accept the check, since it is from the sponsor",
+              "Ask him for a money order instead",
+              "Explain that paper filings are paid by ACH debit (Form G-1650) or credit card (Form G-1450), because checks are rejected",
+              "Mail the check separately from the package"
+            ],
+            "answer": 2,
+            "explanation": "Since October 28, 2025, USCIS accepts only ACH debit (Form G-1650) or credit card (Form G-1450) for paper filings; checks and money orders are rejected.",
+            "slideRef": 39
+          },
+          {
+            "type": "order",
+            "prompt": "Put these final steps in the correct order:",
+            "items": [
+              "Conduct an internal review of the completed forms",
+              "Share the forms with the clients for review and approval",
+              "Obtain all required signatures and confirm all dates",
+              "Assemble the forms and documents in a logical order with a cover letter",
+              "Mail the package to the correct USCIS address by certified mail",
+              "Retain copies and track the case online with the USCIS receipt number"
+            ],
+            "explanation": "Review and edit comes first (internal, then client, slide 36), then signatures and dates (slide 37), then organizing the package with a cover letter (slide 38), then paper filing to the correct address (slide 39) by certified mail, and finally retaining copies and tracking with the receipt number (slide 40).",
+            "slideRef": 38
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: After the receipt notice arrives, which follow-up steps does the course call for?",
+            "options": [
+              "Keep copies of all submitted forms and documents",
+              "Shred the file copies to protect the clients' confidentiality",
+              "Track the application status online using the receipt number",
+              "Check for Requests for Evidence and tell the clients about any developments",
+              "Tell the clients the expected approval date",
+              "Prepare the clients for any interview related to the application"
+            ],
+            "answer": [
+              0,
+              2,
+              3,
+              5
+            ],
+            "explanation": "The deck says to retain copies, track status with the receipt number (slide 40), monitor for RFEs, inform the client of developments and prepare the client for interviews (slide 41). Predicting approval is not the assistant's role.",
+            "slideRef": 41
+          }
+        ]
+      },
+      {
+        "id": "d4a5",
+        "title": "Checking Research and Logging Your Time",
+        "minutes": 10,
+        "slideRefs": [
+          48,
+          51,
+          59,
+          65,
+          70,
+          77
+        ],
+        "brief": "It is Friday, December 18, 2026. Atty. Alvarez asks you to confirm that a court decision cited in a research memo is still good law and to check a USCIS policy point at the right source. She is also comparing immigration case management platforms. Finish those requests, then review your draft time entries for the week (Exhibit 5) before they go into the case management system.",
+        "exhibits": [
+          {
+            "label": "Exhibit 5 - Your draft time entries (week of December 14, 2026)",
+            "content": "A. 0.8 h - Re-prepared the I-485 on the current edition for Reyes/Ferreira\nB. 0.3 h - Scheduled appointments on the attorney's calendar for next week\nC. 0.4 h - Phone call with Daniel answering his question on case status\nD. 1.0 h - Firm-wide staff meeting on office procedures\nE. 0.6 h - Researched a recent USCIS policy change affecting the Reyes/Ferreira case\nF. 0.5 h - Organized general office files"
+          }
+        ],
+        "tasks": [
+          {
+            "type": "mc",
+            "prompt": "Before Atty. Alvarez relies on a court decision cited in the research memo, what should you do?",
+            "options": [
+              "Reformat the citation in a citation manager such as Zotero",
+              "Shepardize or KeyCite it to confirm it is still good law",
+              "Check how often it is discussed on legal blogs",
+              "Ask a client whether they have heard of the case"
+            ],
+            "answer": 1,
+            "explanation": "The deck says to regularly check the validity of cases and statutes using citation tools (Shepardizing/KeyCiting) to ensure they are still good law. Citation managers only handle formatting.",
+            "slideRef": 51
+          },
+          {
+            "type": "mc",
+            "prompt": "For an up-to-date USCIS procedure, which source should you check first?",
+            "options": [
+              "An immigration blog post from a few years ago",
+              "A client's summary of what a friend was told",
+              "A discussion thread on a general forum",
+              "The official USCIS website"
+            ],
+            "answer": 3,
+            "explanation": "The deck points to official government websites such as USCIS, ICE and the Department of State for up-to-date immigration policies and procedures, and says to prioritize sources that are authoritative and current (slide 53).",
+            "slideRef": 48
+          },
+          {
+            "type": "mc",
+            "prompt": "Atty. Alvarez wants a platform built for immigration practices with a USCIS form library with auto-fill, client questionnaires and portal, and deadline and compliance reporting. Which platform from the course matches that feature list?",
+            "options": [
+              "INSZoom (Mitratech)",
+              "MyCase",
+              "Clio",
+              "Filevine"
+            ],
+            "answer": 0,
+            "explanation": "INSZoom (Mitratech) is presented as built for immigration practices, with case management for petitions and applications, a USCIS form library with auto-fill, client questionnaires and portal, and deadline and compliance reporting.",
+            "slideRef": 59
+          },
+          {
+            "type": "multi",
+            "prompt": "Select ALL that apply: Which entries in Exhibit 5 are billable to the Reyes/Ferreira matter?",
+            "options": [
+              "A. Re-preparing the I-485",
+              "B. Scheduling the attorney's calendar",
+              "C. Phone call answering Daniel's case-status question",
+              "D. Firm-wide staff meeting on office procedures",
+              "E. Researching a USCIS policy change affecting this case",
+              "F. Organizing general office files"
+            ],
+            "answer": [
+              0,
+              2,
+              4
+            ],
+            "explanation": "Document preparation (slide 71), client follow-up on case status (slide 75) and research on policies that affect a client's case (slide 70) are billable. Scheduling and general filing are non-billable administration (slide 77), and staff meetings that do not involve a specific client's case are non-billable (slide 78).",
+            "slideRef": 77
+          },
+          {
+            "type": "mc",
+            "prompt": "Which version of entry E best follows the course's time-tracking practices?",
+            "options": [
+              "Research",
+              "Researched USCIS policy change affecting the Reyes/Ferreira I-485 filing; summarized findings for Atty. Alvarez (0.6 h), logged the same day",
+              "Misc. work, Reyes file (0.6 h), logged at month end",
+              "USCIS stuff (about an hour)"
+            ],
+            "answer": 1,
+            "explanation": "The deck says to log hours in real time and to give detailed descriptions of the task performed and the time spent, so entries are clear for clients and internal records.",
+            "slideRef": 65
+          }
+        ]
+      }
+    ]
+  },
+  "knowledgeCheck": [
+    {
+      "q": "A client asks you whether he should file for asylum or wait for a family petition. What should you do?",
+      "options": [
+        "Recommend the option that seems faster",
+        "Tell him to research both options online",
+        "Refer the question to the supervising attorney, since choosing a legal strategy is the attorney's role",
+        "Choose the option with fewer forms"
+      ],
+      "answer": 2,
+      "explanation": "The assistant supports clients and staff so attorneys can concentrate on legal strategy and client representation. Strategy questions go to the attorney.",
+      "slideRef": 4
+    },
+    {
+      "q": "Last month an oversight caused a filing to be rejected. Which practice from the course best prevents a repeat?",
+      "options": [
+        "Using checklists and proofreading strategies while verifying deadlines and submission requirements",
+        "Relying on memory for recurring form fields",
+        "Letting clients complete forms without review",
+        "Filing early and fixing errors after USCIS responds"
+      ],
+      "answer": 0,
+      "explanation": "Under attention to detail, the deck says to verify deadlines and submission requirements and to use checklists and proofreading strategies to prevent oversights.",
+      "slideRef": 5
+    },
+    {
+      "q": "A coworker saves a client's passport scan to a personal folder on her laptop so it is easy to find. Which skill area from the course does this conflict with?",
+      "options": [
+        "Organization and multi-tasking",
+        "Cultural sensitivity",
+        "Legal research",
+        "Data management: confidentiality, organized files and data security protocols"
+      ],
+      "answer": 3,
+      "explanation": "Data management calls for confidentiality best practices, organized electronic and physical files, case management software and data security protocols.",
+      "slideRef": 8
+    },
+    {
+      "q": "Atty. Alvarez asks you to make sure a new matter's progress and deadlines can be tracked. Which task from the course does this describe?",
+      "options": [
+        "Billing support",
+        "Database management: maintaining and updating the case management system and client databases",
+        "Transcription",
+        "Compliance monitoring"
+      ],
+      "answer": 1,
+      "explanation": "Database management means maintaining and updating case management systems and client databases to track case progress and deadlines.",
+      "slideRef": 12
+    },
+    {
+      "q": "A client's case has had no developments for six weeks. What does the course recommend?",
+      "options": [
+        "Wait until there is news so the client is not bothered",
+        "Keep the client informed of the case status anyway, using the client's preferred method",
+        "Contact the client only if they call first",
+        "Send the full case file every week"
+      ],
+      "answer": 1,
+      "explanation": "The deck says to keep clients informed even if there are no significant developments, using email, phone or text to suit the client's preference.",
+      "slideRef": 16
+    },
+    {
+      "q": "During an intake call, it becomes clear the client struggles to understand questions in English. What is the most appropriate step?",
+      "options": [
+        "Speak more slowly and continue in English",
+        "Ask a family member to fill out the forms",
+        "Postpone the case until the client's English improves",
+        "Use an interpreter to ensure understanding"
+      ],
+      "answer": 3,
+      "explanation": "The deck says to be aware of cultural differences and to use interpreters when necessary to ensure understanding.",
+      "slideRef": 18
+    },
+    {
+      "q": "After a call in which the attorney and client agreed on next steps, what should you send the client?",
+      "options": [
+        "A written summary of the conversation, the decisions made and the next steps",
+        "Nothing, since the client was on the call",
+        "The attorney's internal notes",
+        "A blank checklist"
+      ],
+      "answer": 0,
+      "explanation": "The deck calls for written summaries of conversations, decisions made and next steps, and for helping clients understand why documentation matters.",
+      "slideRef": 19
+    },
+    {
+      "q": "A client is confused by your message saying USCIS issued an 'RFE'. What is the best fix?",
+      "options": [
+        "Repeat the term in capital letters",
+        "Send the client the regulation that governs RFEs",
+        "Explain in simple language that USCIS has asked for more evidence",
+        "Tell the client the attorney will explain at the next consultation"
+      ],
+      "answer": 2,
+      "explanation": "The deck says to avoid legal jargon and explain terms in simple language so clients fully understand.",
+      "slideRef": 22
+    },
+    {
+      "q": "A new assistant asks why the firm spends so much time making sure forms are accurate. Which answer matches the course?",
+      "options": [
+        "Accurate forms guarantee approval",
+        "Accuracy only matters for paper filings",
+        "USCIS charges extra for corrections",
+        "Effective form compliance helps avoid delays, reduce RFEs and prevent denials"
+      ],
+      "answer": 3,
+      "explanation": "The significance of effective form compliance includes avoiding delays, reducing Requests for Evidence, preventing denials and enhancing credibility.",
+      "slideRef": 24
+    },
+    {
+      "q": "A U.S. citizen will sponsor her husband's green card, and the attorney has said she will be the financial sponsor. Which supplementary form should be on your list?",
+      "options": [
+        "Form I-864, Affidavit of Support",
+        "Form I-797, Notice of Action",
+        "Form I-94, Arrival/Departure Record",
+        "Form G-1450"
+      ],
+      "answer": 0,
+      "explanation": "The deck notes that some applications require supplementary forms, giving the I-864 affidavit of support as the example.",
+      "slideRef": 26
+    },
+    {
+      "q": "A sponsor gives you tax returns for one year and bank statements for one month. What do the financial document guidelines call for?",
+      "options": [
+        "Tax returns for the past year only",
+        "Tax returns for the past 3 years and bank statements for the recent 3-6 months",
+        "Bank statements for the past 5 years",
+        "No financial documents if an employer letter is provided"
+      ],
+      "answer": 1,
+      "explanation": "The financial documents list calls for tax returns (past 3 years), bank statements and pay stubs (recent 3-6 months) and an employer letter.",
+      "slideRef": 31
+    },
+    {
+      "q": "In December 2026 you find an I-485 you started on a form downloaded in August 2026. What should you do?",
+      "options": [
+        "Use it, since it was downloaded this year",
+        "Use it and mention the edition in the cover letter",
+        "Transfer the answers to the current edition from the USCIS website, since the I-485 changed on September 18, 2026",
+        "Ask the client which edition to use"
+      ],
+      "answer": 2,
+      "explanation": "The deck says to always use the most recent version of each form from the USCIS website, and the update notes the I-485 changed on September 18, 2026.",
+      "slideRef": 35
+    },
+    {
+      "q": "A client wants to pay a paper filing fee with a personal check. What should you tell the attorney?",
+      "options": [
+        "Checks are fine if they are certified",
+        "A money order should be used instead",
+        "The check should be mailed separately",
+        "USCIS accepts only ACH debit (Form G-1650) or credit card (Form G-1450) for paper filings; checks are rejected"
+      ],
+      "answer": 3,
+      "explanation": "Since October 28, 2025, USCIS accepts only Form G-1650 (ACH) or Form G-1450 (credit card) for paper filings; checks and money orders are rejected.",
+      "slideRef": 39
+    },
+    {
+      "q": "You mailed a paper filing package today. Which step best protects the firm and the client?",
+      "options": [
+        "Using certified mail, keeping copies of everything submitted and tracking the case with the USCIS receipt number",
+        "Keeping no copies, to protect confidentiality",
+        "Asking the client to track the package",
+        "Emailing scanned copies to USCIS as a backup"
+      ],
+      "answer": 0,
+      "explanation": "The deck says to retain copies of all submitted forms and documents, use certified mail for paper submissions and track status online with the receipt number.",
+      "slideRef": 40
+    },
+    {
+      "q": "A U.S. citizen wants to sponsor her 19-year-old unmarried son. Under the categories presented, which category applies?",
+      "options": [
+        "Family Preference Immigrant Visa",
+        "Immediate Relative Immigrant Visa",
+        "Diversity Visa Lottery",
+        "Employment-based priority worker"
+      ],
+      "answer": 1,
+      "explanation": "Immediate Relative Immigrant Visas cover spouses, unmarried children under 21 and parents of U.S. citizens. The attorney confirms eligibility.",
+      "slideRef": 43
+    },
+    {
+      "q": "A slide lists L-1, P and R-1 visas under the heading 'Types of Permanent Visas'. How should you classify them?",
+      "options": [
+        "As permanent (green card) categories",
+        "As Diversity Visa categories",
+        "As temporary (nonimmigrant) classifications",
+        "As asylum categories"
+      ],
+      "answer": 2,
+      "explanation": "The course update corrects the heading: L-1, P and R-1 are temporary (nonimmigrant) classifications.",
+      "slideRef": 45
+    },
+    {
+      "q": "Before the attorney cites a court decision from a research memo, what should you do to confirm it can still be relied on?",
+      "options": [
+        "Reformat the citation in Zotero",
+        "Check how often it appears on legal blogs",
+        "Ask the client whether they know the case",
+        "Shepardize or KeyCite it to confirm it is still good law"
+      ],
+      "answer": 3,
+      "explanation": "The deck says to regularly check the validity of cases and statutes with citation tools (Shepardizing/KeyCiting). Citation managers only handle formatting.",
+      "slideRef": 51
+    },
+    {
+      "q": "A firm wants an immigration platform with 300+ USCIS, DOL and DOS forms, e-filing with the agencies, a multilingual client portal and Visa Bulletin tracking. Which platform from the course matches?",
+      "options": [
+        "Clio",
+        "MyCase",
+        "eImmigration (Cerenade)",
+        "Filevine"
+      ],
+      "answer": 2,
+      "explanation": "eImmigration (Cerenade) offers 300+ USCIS, DOL and DOS forms, e-filing directly with the agencies, a multilingual client portal (13 languages), AI-assisted intake and case status and Visa Bulletin tracking.",
+      "slideRef": 60
+    },
+    {
+      "q": "At the end of the week you plan to recreate your time entries from memory, using short notes like 'Reyes file'. What does the course recommend instead?",
+      "options": [
+        "Log hours in real time with detailed descriptions of the task performed and the time spent",
+        "Log time monthly to save effort",
+        "Leave descriptions off to protect confidentiality",
+        "Let the attorney estimate your time"
+      ],
+      "answer": 0,
+      "explanation": "The deck says to log hours in real time to reduce errors and omissions, and to require detailed descriptions for each entry.",
+      "slideRef": 65
+    },
+    {
+      "q": "Which of these activities is non-billable, according to the course?",
+      "options": [
+        "Preparing a response to a Request for Evidence on the client's case",
+        "Scheduling appointments and managing the attorney's calendar",
+        "Researching a policy change that affects the client's case",
+        "A follow-up call answering a client's status question"
+      ],
+      "answer": 1,
+      "explanation": "General office administration, including scheduling and managing calendars, is non-billable. RFE responses, case-specific research and client follow-up are billable.",
+      "slideRef": 77
+    }
+  ],
+  "takeaways": [
+    {
+      "prompt": "A client texts you: 'Will my green card be approved, and can I travel next month?' Explain how you would respond and why, using what Day 4 teaches about the assistant's role and client communication.",
+      "modelAnswer": "I would not answer either question myself, because predicting outcomes and advising on travel are legal judgments for the supervising attorney, Atty. Alvarez. The assistant's role is to support the client and staff so the attorney can focus on strategy and representation. I would reply promptly through the client's preferred channel, using an interpreter if needed, acknowledge her worry with empathy, and explain in plain language that I have passed her questions to the attorney. After the attorney responds, I would send a written summary of what was decided and the next steps and save it in the case file.",
+      "rubric": [
+        "Does not predict the outcome or give travel or legal advice; routes the questions to the supervising attorney",
+        "Responds through the client's preferred channel, with an interpreter or translation if needed",
+        "Validates the client's concern and uses plain language without jargon",
+        "Documents the exchange with a written summary of decisions and next steps"
+      ],
+      "slideRef": 4
+    },
+    {
+      "prompt": "Explain the difference between billable and non-billable time, and describe how you would record your time so that invoices are accurate and transparent. Give one example of each kind of task.",
+      "modelAnswer": "Billable hours are hours spent working on a specific client's case that can be charged to that client, such as drafting an I-485 or researching a policy change that affects the case. Non-billable time includes general administration such as scheduling, staff meetings not about a specific case, and firm management such as payroll. I would log time in real time in the firm's time tracking or case management software, categorize each entry as billable or non-billable, and write a detailed description of the task and time spent. Entries should be accurate and reviewed regularly, and descriptions should respect client confidentiality, so invoices can itemize dates, descriptions and rates clearly.",
+      "rubric": [
+        "Defines billable hours as work on a client's case that can be charged to that client",
+        "Gives a correct example of a billable task and of a non-billable task",
+        "Describes real-time logging with detailed descriptions and billable/non-billable categorization",
+        "Connects accurate entries to transparent, itemized invoices (dates, descriptions, rates)"
+      ],
+      "slideRef": 65
     }
   ]
 }

@@ -1,25 +1,31 @@
 # US Immigration Law Training (Legal Support Help)
 
-A static, five-day training portal. Each day has four parts:
+A static, five-day training portal in the Legal Support Help house card style: charcoal lesson cards, slate and terracotta ribbon, SH monogram, numbered task rows and white instruction panels. Each day has these parts:
 
-1. **Lesson**: the full slide deck (`assets/slides/dayN/`), with a section index and the text of each slide.
-2. **Key points**: the day's objective and learning outcomes, a summary of each section, and a glossary.
-3. **Practice Lab**: a fictional client case file with exhibits and 7-8 workflow tasks. Multiple-choice and select-all tasks are graded automatically. Written tasks are self-assessed against a model answer and a rubric.
-4. **Knowledge Check**: 12 scenario questions. Passing score is 80%. Each explanation links back to the slide it relies on.
+1. **Lesson Card** (the day's landing page): the Activity & Task Sequence, Today's Focus, the learning outcomes, the activity instructions, and the Process Questions / Key Takeaways.
+2. **Slides**: the full deck (`assets/slides/dayN/`), with a section index and the text of each slide.
+3. **Key Points**: a summary of each section, plus the glossary.
+4. **Practice Lab**: five graded Skill Activities on one running client file at the fictional Alvarez Immigration Law firm. Each takes about 10 minutes and uses single-choice, select-all and ordering tasks. The latest attempt counts.
+5. **Knowledge Check**: 20 questions, shown one at a time on a question ladder. **70% passes and opens the next day**; the best score counts. Two written **Takeaways** follow. They are AI-graded against a rubric, with a self-assessment fallback when AI grading is unavailable.
 
-The **Final assessment** draws 25 random questions from all five days.
+The **Final Assessment** draws 25 random questions from all five Knowledge Checks.
 
-Learner progress (slides viewed, lab score, quiz score) is saved in the browser's localStorage.
+## Scorecards (same model as the Case Management training)
+There are four grading systems, each weighted the same: Knowledge Checks, Takeaways, Skill Activities and the Final Assessment. The overall score is the average of the systems that have a score. Tints are green at 85% and above, amber at 70–84%, and red under 70%.
+- **Trainees** see their own scorecard and can enter a Batch ID.
+- **Trainers** (the artifact owner or editors) see every trainee in one sheet. The sheet is sortable and can be filtered by batch, each row opens that trainee's detail, and a Download .csv button exports it.
+
+Scores are saved in the browser. When the course is opened as a published artifact, they also sync to its shared `scorecards` database: each trainee writes only their own record, and only trainers can read the whole collection. Trainees must be shared as **Contributors** for their scores to save there.
 
 ## Run
 Open `index.html` in a browser. To serve it instead, run `python3 -m http.server` and visit http://localhost:8000. No build step is needed to view.
 
 ## Edit content
-Each day's content is stored in `content/dayN.json`. That covers slide text, sections, glossary, lab and quiz. After editing, rebuild the bundle the page loads:
+Each day's content is stored in `content/dayN.json`. That covers slide text, sections, glossary, `practiceLab`, `knowledgeCheck` (20) and `takeaways` (2). After editing, rebuild the bundle the page loads:
 
     python3 scripts/build_course.py
 
-The script validates slide counts and answer indexes, then writes `data/course.js`.
+The script validates slide counts, question and activity counts, slide references and answer indexes, then writes `data/course.js`.
 
 ## Legal review and slide revisions (as of December 2, 2026)
 Slides with outdated rules or errors were corrected **in the original deck design**. Only the wording changed; layout, fonts, colours and photos are kept.

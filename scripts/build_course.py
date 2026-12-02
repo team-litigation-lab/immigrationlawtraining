@@ -8,10 +8,21 @@ for f in sorted((root / "content").glob("day*.json"), key=lambda p: int(p.stem[3
     count = len(list((root / f"assets/slides/day{n}").glob("*.webp")))
     if len(d["slides"]) != count:
         errors.append(f"day{n}: {len(d['slides'])} slide entries vs {count} images")
-    for q in d["quiz"] + [t for t in d["lab"]["tasks"] if t["type"] != "open"]:
+    lab, kc, tk = d.get("practiceLab"), d.get("knowledgeCheck", []), d.get("takeaways", [])
+    if len(kc) != 20: errors.append(f"day{n}: knowledgeCheck has {len(kc)} questions, expected 20")
+    if len(tk) != 2: errors.append(f"day{n}: takeaways has {len(tk)} prompts, expected 2")
+    if not lab or len(lab.get("activities", [])) != 5: errors.append(f"day{n}: practiceLab needs 5 activities")
+    items = kc + [t for a in (lab or {}).get("activities", []) for t in a["tasks"]]
+    for q in items:
+        refs = [q.get("slideRef")] if q.get("slideRef") else []
+        if any(not 1 <= r <= len(d["slides"]) for r in refs): errors.append(f"day{n}: slideRef out of range in {q.get('q') or q.get('prompt')}")
+        if q.get("type") == "order":
+            if len(q["items"]) < 3: errors.append(f"day{n}: order task too short: {q['prompt']}")
+            continue
         ans = q["answer"] if isinstance(q["answer"], list) else [q["answer"]]
         if any(a >= len(q["options"]) for a in ans):
             errors.append(f"day{n}: answer out of range in {q.get('q') or q.get('prompt')}")
+    d.pop("quiz", None); d.pop("lab", None)
     for u in d.get("updates", []):
         if any(not 1 <= s <= len(d["slides"]) for s in u["slides"]):
             errors.append(f"day{n}: update '{u['title']}' points at a missing slide")
