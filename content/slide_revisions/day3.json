@@ -1,0 +1,29 @@
+{
+  "day": 3,
+  "slides": [
+    {
+      "day": 3,
+      "n": 8,
+      "patches": [
+        {
+          "x": 905,
+          "y": 630,
+          "w": 990,
+          "h": 150,
+          "bg": "#da782e",
+          "style": "font-size:33px;font-weight:500;padding-left:22px",
+          "html": "<ul><li>Foreign investors who invest $1,050,000 (or $800,000 in a targeted employment area or infrastructure project) in a U.S. business that creates 10 full-time jobs. Amounts adjust for inflation on Jan. 1, 2027.</li></ul>"
+        },
+        {
+          "x": 905,
+          "y": 905,
+          "w": 990,
+          "h": 150,
+          "bg": "#da782e",
+          "style": "font-size:33px;font-weight:500;padding-left:22px",
+          "html": "<ul><li>File Form I-526E (regional center) or I-526 (standalone) for a conditional green card; file Form I-829 in the 90 days before the 2-year anniversary to remove conditions.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

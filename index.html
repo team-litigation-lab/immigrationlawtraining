@@ -176,8 +176,9 @@ const D = C.days;
 const app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tagOf = k => k === 'Slide error' ? 'err' : k === 'Clarification' ? 'note' : '';
-const updHTML = (d, u, showSlides) => `<div class="upd"><span class="tag ${tagOf(u.kind)}">${esc(u.kind)}</span><b>${esc(u.title)}</b>${showSlides ? `<span class="sl">${u.slides.length > 1 ? 'Slides' : 'Slide'} ${u.slides.map(n => `<a href="#day-${d.day}-s${n}">${n}</a>`).join(', ')}</span>` : ''}<p>${esc(u.text)}</p>${u.sources.length ? `<div class="src">Sources: ${u.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join('')}</div>` : ''}</div>`;
-const nUpd = () => D.reduce((a, d) => a + (d.updates || []).length, 0);
+const kindLabel = k => ({'Outdated': 'Rule updated', 'Slide error': 'Error corrected', 'Clarification': 'Context added'})[k] || k;
+const updHTML = (d, u, showSlides) => `<div class="upd"><span class="tag ${tagOf(u.kind)}">${esc(kindLabel(u.kind))}</span><b>${esc(u.title)}</b>${showSlides ? `<span class="sl">${u.slides.length > 1 ? 'Slides' : 'Slide'} ${u.slides.map(n => `<a href="#day-${d.day}-s${n}">${n}</a>`).join(', ')}</span>` : ''}<p>${esc(u.text)}</p>${u.sources.length ? `<div class="src">Sources: ${u.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join('')}</div>` : ''}</div>`;
+const nRev = () => D.reduce((a, d) => a + new Set((d.updates || []).flatMap(u => u.slides)).size, 0);
 const KEY = 'lsh-immig-progress-v1';
 let P = {};
 try { P = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { P = {}; }
@@ -205,7 +206,7 @@ function overview() {
       <span class="pips"><span class="pip">Slides<span class="meter"><i style="width:${s}%"></i></span><b>${s}%</b></span>
       <span class="pip">Lab<span class="meter"><i style="width:${p.lab ?? 0}%"></i></span><b>${p.lab == null ? '–' : p.lab + '%'}</b></span>
       <span class="pip">Check<span class="meter"><i style="width:${p.quiz ?? 0}%"></i></span><b>${p.quiz == null ? '–' : p.quiz + '%'}</b></span></span></span></a>`; }).join('')}</div>
-    <div class="review"><p><b>Reviewed against current law on ${esc(C.reviewedOn || '')}.</b> ${nUpd()} slide updates, corrections and clarifications are shown next to the affected slides, and the labs and quizzes follow current rules.</p><a class="btn" href="#updates">See all updates</a></div>
+    <div class="review"><p><b>Reviewed against current law on ${esc(C.reviewedOn || '')}.</b> ${nRev()} slides were revised in the original deck design, and the labs and quizzes follow the current rules.</p><a class="btn" href="#updates">Revision log</a></div>
     <div class="how"><div><b>1. Lesson</b><p>The full slide deck with a section index, slide text and key points for review.</p></div>
     <div><b>2. Practice Lab</b><p>A case file with exhibits. Answer workflow questions and draft written work, then compare with a model answer.</p></div>
     <div><b>3. Knowledge Check</b><p>Twelve scenario questions with explanations that point back to the slide that covers each one.</p></div></div>
@@ -223,11 +224,10 @@ function dayHead(d, tab) {
 function lesson(d, start) {
   const secOf = n => d.sections.findIndex(s => n >= s.start && n <= s.end);
   app.innerHTML = dayHead(d, '') + `<section class="band"><div class="wrap lesson">
-    <div class="stage"><div class="dw"><button class="flag" id="flag" hidden></button><div class="deck" id="deck" tabindex="0" aria-label="Slides">${d.slides.map(s => `<figure><img src="${img(d.day, s.n)}" alt="${esc(s.title + '. ' + s.text)}" loading="lazy" decoding="async" width="1920" height="1080"></figure>`).join('')}</div></div>
+    <div class="stage"><div class="dw"><div class="deck" id="deck" tabindex="0" aria-label="Slides">${d.slides.map(s => `<figure><img src="${img(d.day, s.n)}" alt="${esc(s.title + '. ' + s.text)}" loading="lazy" decoding="async" width="1920" height="1080"></figure>`).join('')}</div></div>
       <div class="ctl"><button class="btn" id="prev">Previous</button><span class="count" id="cnt"></span><input type="range" id="rng" min="1" max="${d.slides.length}" value="1" aria-label="Go to slide"><button class="btn pri" id="next">Next</button></div>
-      <div class="ups" id="ups"></div>
       <div class="cap" id="cap"></div></div>
-    <aside class="index"><h3>Sections</h3>${d.sections.map((s,i) => `<div class="sec" data-i="${i}"><button data-go="${s.start}"><span>${esc(s.title)}${(() => { const c = (d.updates || []).filter(u => u.slides.some(n => n >= s.start && n <= s.end)).length; return c ? `<em>${c} update${c > 1 ? 's' : ''}</em>` : ''; })()}</span><span>${s.start}–${s.end}</span></button></div>`).join('')}</aside>
+    <aside class="index"><h3>Sections</h3>${d.sections.map((s,i) => `<div class="sec" data-i="${i}"><button data-go="${s.start}"><span>${esc(s.title)}</span><span>${s.start}–${s.end}</span></button></div>`).join('')}</aside>
   </div></section>`;
   const deck = document.getElementById('deck'), rng = document.getElementById('rng'), N = d.slides.length;
   let cur = 1;
@@ -238,10 +238,7 @@ function lesson(d, start) {
     document.getElementById('prev').disabled = n === 1;
     const nx = document.getElementById('next'); nx.textContent = n === N ? 'Start the lab' : 'Next';
     document.getElementById('cap').innerHTML = `<h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>`;
-    const here = (d.updates || []).filter(u => u.slides.includes(n));
-    document.getElementById('ups').innerHTML = here.map(u => updHTML(d, u, false)).join('');
-    const fl = document.getElementById('flag'); fl.hidden = !here.length;
-    fl.textContent = here.length ? `${here[0].kind}: see note below` : '';
+
     const si = secOf(n); document.querySelectorAll('.sec').forEach(e => e.classList.toggle('on', +e.dataset.i === si));
     if (!p.seen.includes(n)) { p.seen.push(n); save(); document.querySelector('.tabs a span').textContent = seenPct(d) + '%'; }
     try { history.replaceState(null, '', `#day-${d.day}-s${n}`); } catch (e) {}
@@ -250,7 +247,7 @@ function lesson(d, start) {
   document.getElementById('prev').onclick = () => go(cur - 1);
   document.getElementById('next').onclick = () => cur === N ? (location.hash = `day-${d.day}-lab`) : go(cur + 1);
   rng.oninput = () => go(+rng.value, false);
-  document.getElementById('flag').onclick = () => document.getElementById('ups').scrollIntoView({block: 'center'});
+
   document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(+b.dataset.go));
   deck.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); } });
   const ro = new ResizeObserver(() => go(cur, false)); ro.observe(deck);
@@ -261,7 +258,6 @@ function lesson(d, start) {
 function notes(d) {
   app.innerHTML = dayHead(d, 'notes') + `<section class="band"><div class="wrap" style="display:grid;gap:26px">
     <div class="objective"><div><h3>Objective</h3><p>${esc(d.objective)}</p></div><div><h3>You will be able to</h3><ul>${d.learningOutcomes.map(o => `<li>${esc(o)}</li>`).join('')}</ul></div></div>
-    ${(d.updates || []).length ? `<div><h2 style="margin-bottom:6px">Updates to this deck</h2><p class="muted" style="margin:0 0 12px">Reviewed ${esc(C.reviewedOn || '')}. Where a slide conflicts with these notes, follow the notes, then confirm with the attorney and the linked sources.</p><div class="ups">${d.updates.map(u => updHTML(d, u, true)).join('')}</div></div>` : ''}
     <div class="cols">${d.sections.map(s => `<div class="kp"><div class="k"><a href="#day-${d.day}-s${s.start}">Slides ${s.start}–${s.end}</a></div><h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p><ul>${s.keyPoints.map(k => `<li>${esc(k)}</li>`).join('')}</ul></div>`).join('')}</div>
     <div><h2 style="margin-bottom:12px">Glossary</h2><dl class="gl">${d.glossary.map(g => `<dt>${esc(g.term)}</dt><dd>${esc(g.definition)}</dd>`).join('')}</dl></div>
   </div></section>`;
@@ -359,8 +355,8 @@ function final() {
 }
 
 function updatesPage() {
-  app.innerHTML = `<section class="band"><div class="wrap" style="display:grid;gap:26px"><div><h1>Course updates</h1><p class="muted" style="max-width:70ch">Every place where the slides are outdated, wrong or need context, as reviewed on ${esc(C.reviewedOn || '')}. Immigration rules change often: check the linked sources before relying on a figure.</p></div>
-  ${D.map(d => `<div><h2 style="margin-bottom:12px">Day ${d.day}: ${esc(d.title)}</h2><div class="ups">${(d.updates || []).map(u => updHTML(d, u, true)).join('') || '<p class="muted">No updates.</p>'}</div></div>`).join('')}</div></section>`;
+  app.innerHTML = `<section class="band"><div class="wrap" style="display:grid;gap:26px"><div><h1>Revision log</h1><p class="muted" style="max-width:70ch">The slides below were revised on ${esc(C.reviewedOn || '')} to correct outdated rules and errors in the original deck. Each slide keeps its original design; only the wording changed. The original slides are archived in the course files. Immigration rules change often, so re-check the linked sources before each new cohort.</p></div>
+  ${D.map(d => `<div><h2 style="margin-bottom:12px">Day ${d.day}: ${esc(d.title)}</h2><div class="ups">${(d.updates || []).map(u => updHTML(d, u, true)).join('') || '<p class="muted">No revisions.</p>'}</div></div>`).join('')}</div></section>`;
 }
 
 function route() {
