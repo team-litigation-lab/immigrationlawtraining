@@ -2,7 +2,9 @@
 
 A static, five-day training portal in the Legal Support Help course dashboard design, the same system as the Case Management Training. It uses League Spartan type, LSH navy and orange, gold buttons, white day cards in the navy-to-gold frame and a stats band. Each day has these parts:
 
-1. **Lesson Deck** (the day's landing page): one deck in the LSH lesson-deck pattern. Slide 0 is the Lesson Card, with the Activity & Task Sequence, Today's Focus, the Objective and the Key Takeaways. It is followed by the original slides (with the legal updates), each under its section band. A bottom bar holds Previous, Map, a progress row, Next up and Next.
+1. **Lesson Deck** (the day's landing page): one deck in the LSH lesson-deck pattern. Slide 0 is the Lesson Card, with the Activity & Task Sequence, Today's Focus, the Objective and the Key Takeaways. It is followed by the original slides (with the legal updates), each under its section band. A bottom bar holds Previous, 🗺 Roadmap, a progress row, Next up and Next.
+
+**One screen fits all:** on laptops and desktops (1001×480 and up) the window never scrolls. The top bar and footer stay in place. The dashboard and the lesson deck fit the screen exactly, with each slide sized to the room left. Longer pages (Practice Lab, Knowledge Check, Scorecards) scroll inside the area between the bar and the footer. **The 🗺 Roadmap is a pop-up** that lists every day's sections, labs and checks; it opens from the dashboard and from the deck.
 2. **Key Points**: a summary of each section, plus the glossary.
 3. **Practice Lab**: five graded Skill Activities on one running client file at the fictional Alvarez Immigration Law firm. Each takes about 10 minutes and uses single-choice, select-all and ordering tasks. The latest attempt counts.
 4. **Knowledge Check**: 20 questions, shown one at a time on a question ladder. **70% passes and opens the next day**; the best score counts. Two written **Takeaways** follow. They are AI-graded against a rubric, with a self-assessment fallback when AI grading is unavailable.

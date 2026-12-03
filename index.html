@@ -217,6 +217,12 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;p
 .dk::before{top:10px;right:10px;border-width:1px 1px 0 0;border-radius:0 6px 0 0}
 .dk::after{bottom:10px;left:10px;border-width:0 0 1px 1px;border-radius:0 0 0 6px}
 .dk-t{padding:2px 4px 10px}
+.dk-tr{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dk-tr h1{flex:1 1 auto}
+.dk-tr .lc-tabs{padding:4px;gap:6px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);box-shadow:none}
+.dk-tr .lc-tabs a{padding:6px 12px;font-size:13.5px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#E4E6F0}
+.dk-tr .lc-tabs a:hover{background:rgba(255,255,255,.16);color:#fff}
+.dk-tr .lc-tabs a[aria-current=page]{background:var(--gold);border-color:#e0a43a;color:var(--navy-deep)}
 .dk-t h1{font-size:clamp(24px,2.4vw,34px);font-weight:800;letter-spacing:-.01em;color:#fff;text-shadow:0 2px 0 rgba(219,132,55,.35)}
 .dk-bar{margin-top:8px;height:4px;border-radius:3px;background:rgba(255,255,255,.18);position:relative}
 .dk-bar::before{content:"";position:absolute;left:0;top:-1px;height:6px;width:120px;border-radius:3px;background:var(--orange)}
@@ -252,9 +258,25 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;p
 .nextup small{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#F0C08A}
 .nextup b{font-size:14px;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 [hidden]{display:none!important}
-.dk-map{position:fixed;inset:0;z-index:40;background:rgba(20,24,48,.55);display:grid;place-items:center;padding:16px}
-.dk-mapc{width:min(640px,100%);max-height:85vh;overflow:auto;background:#fff;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:7px;color:var(--ink)}
-.dk-mapc b{font-size:18px;color:var(--navy-deep)}
+.rm{position:fixed;inset:0;z-index:50;background:rgba(20,24,48,.6);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px 16px}
+.rm-c{width:min(1500px,100%);max-height:calc(100vh - 32px);display:flex;flex-direction:column;background:linear-gradient(#fff,#fff) padding-box,var(--frame) border-box;border:6px solid transparent;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.rm-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:var(--hero);color:#fff}
+.rm-h h2{font-size:26px;font-weight:800}
+.rm-b{flex:1;min-height:0;overflow:auto;padding:14px 16px 16px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start}
+.rm-d{border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:5px;background:#fff}
+.rm-d.cur{border:2px solid var(--orange);background:var(--cream)}
+.rm-dh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-bottom:6px;border-bottom:1px solid var(--line);margin-bottom:2px}
+.rm-dh b{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick)}
+.rm-dh>span:last-child{flex-basis:100%;font-size:15px;font-weight:700;color:var(--navy-deep);line-height:1.2}
+.rm-i{display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border-radius:8px;text-decoration:none;color:var(--navy-deep);font-size:13.5px;font-weight:600;line-height:1.25;background:var(--tile)}
+.rm-i:hover{background:#E2E8F0}
+.rm-i.on{background:#0F2148;color:#fff}
+.rm-i.on small{color:#C9CDE3}
+.rm-i .n{flex:none;min-width:20px;font-weight:800;color:var(--orange-deep)}
+.rm-i small{display:block;font-size:12px;font-weight:500;color:var(--ink-soft)}
+.rm-i.off{opacity:.5}
+@media(max-width:1100px){.rm-b{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.rm-b{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.dk-lc{grid-template-columns:minmax(0,1fr)}.dk-slide img{max-height:none}}
 @media(max-width:600px){.dk{padding:12px 10px 14px}.dk::before,.dk::after{display:none}.dk-lc{padding:10px}.dk-focus .kt{columns:1}.dk-nav{flex-wrap:nowrap;gap:6px;padding:8px}.dk-nav .dots,.dk-nav .count,.nextup{display:none}.dk-nav .btn{flex:1;padding:9px 10px}.lr .lp{display:none}.dk-band{white-space:normal}}
 
@@ -304,6 +326,70 @@ dl.gl dt{font-weight:700;color:var(--navy-deep)}
 @media(max-width:900px){.lc-body,.lc-body.r{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.daygrid{grid-template-columns:repeat(2,minmax(0,1fr))}.secs{max-height:none}nav.days{margin-left:0;width:100%;justify-content:flex-start}}
 @media(max-width:600px){nav.days{overflow-x:auto;flex-wrap:nowrap}.hero,.lc-h{grid-template-columns:minmax(0,1fr);padding:18px 16px;gap:12px}.hero .logo{width:110px}.lc-h .logo,.lc-h .seal{display:none}.lc-b,.col,.wp{padding-left:14px;padding-right:14px}.lc-tabs{flex-wrap:nowrap;overflow-x:auto}.daygrid,.statband,.systems{grid-template-columns:minmax(0,1fr)}.tools{padding:16px}dl.gl{grid-template-columns:minmax(0,1fr)}dl.gl dt{border-bottom:0;padding-bottom:0}.ordl li{grid-template-columns:auto minmax(0,1fr)}.ordl li .mv{grid-column:1/-1;justify-content:flex-end}.ba{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dcard{transition:none}}
+/* ONE SCREEN FITS ALL (laptops and up, as on the LSH courses): the window never scrolls. The top bar and footer keep their
+   place and <main> takes the height between them. The dashboard and the lesson deck fit it exactly; longer pages scroll inside it. */
+@media(min-width:1001px) and (min-height:480px){
+  html,body{height:100%;overflow:hidden}
+  body{display:flex;flex-direction:column}
+  .bar{flex:none;position:relative;padding-top:8px;padding-bottom:8px}
+  main#app{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+  footer.foot{flex:none;padding-block:6px;font-size:12.5px}
+  main.fit{overflow:hidden;display:flex}
+  main.fit>section{flex:1;display:flex;min-height:0;padding-block:12px}
+  main.fit>section>.wrap{flex:1;display:flex;flex-direction:column;min-height:0;width:100%}
+  /* dashboard */
+  main.fit .wrap.stack{gap:10px}
+  main.fit .hero{padding:10px 24px;gap:18px}
+  main.fit .hero .logo{width:min(120px,12vh)}
+  main.fit .hero .seal{width:min(56px,7vh)}
+  main.fit .hero h1{font-size:clamp(20px,3.1vh,30px)}
+  main.fit .hero p{font-size:clamp(13px,1.8vh,15px);margin-top:3px}
+  main.fit .eyebrow{margin-bottom:4px}
+  main.fit .tools{padding:8px 24px;gap:16px}
+  main.fit .tools .ic{font-size:clamp(22px,3.4vh,34px)}
+  main.fit .tools b{font-size:clamp(17px,2.4vh,23px)}
+  main.fit .tools span{font-size:clamp(13px,1.8vh,15px)}
+  main.fit .tools .btn{min-height:38px;padding:6px 18px}
+  main.fit .daygrid{flex:1;min-height:0}
+  main.fit .dcard{min-height:0}
+  main.fit .dcard .kick{padding-top:clamp(8px,1.6vh,18px)}
+  main.fit .dcard .icon{margin:clamp(6px,1.8vh,22px) 0 clamp(6px,1.4vh,14px);font-size:clamp(22px,3.2vh,30px)}
+  main.fit .dcard .theme{min-height:0;font-size:clamp(14px,2vh,17px);padding:6px 10px}
+  main.fit .dcard .kcl{padding:8px 14px}
+  main.fit .dcard .main{padding:clamp(8px,1.3vh,13px) 10px}
+  main.fit .dcard .two a{padding:clamp(6px,1vh,10px) 6px}
+  main.fit .dcard .vid{padding:clamp(7px,1.2vh,12px) 6px}
+  main.fit .statband{padding:8px;gap:10px}
+  main.fit .st{padding:7px 14px}
+  main.fit .st .num{font-size:clamp(17px,2.4vh,22px)}
+  main.fit .st .lbl em{display:none}
+  /* lesson deck */
+  main.fit .dk{flex:1;min-height:0;display:flex;flex-direction:column;padding:10px 16px 12px}
+  main.fit .dk-t{padding-bottom:8px}
+  main.fit .dk-t h1{font-size:clamp(20px,3vh,32px)}
+  main.fit .dk-stage{flex:1;min-height:0;margin-top:10px;overflow:auto}
+  main.fit .dk-slide{height:100%}
+  main.fit .dk-slide img{height:100%;max-height:none;min-height:0}
+  main.fit .dk-nav{position:static;margin-top:10px;padding:7px 10px}
+  main.fit .dk-nav .btn{min-height:38px}
+  main.fit .dk-band{padding:6px 14px;font-size:clamp(13px,1.8vh,15.5px)}
+  main.fit .dk-lc{min-height:100%;padding:clamp(8px,1.4vh,18px);gap:16px}
+  main.fit .dk-seq{gap:clamp(3px,.6vh,9px)}
+  main.fit .dk-lbl{font-size:clamp(13px,1.9vh,17px);margin:0 0 2px}
+  main.fit .lr{padding:clamp(3px,.55vh,11px) 12px}
+  main.fit .lr .n{font-size:clamp(16px,2.3vh,22px)}
+  main.fit .lr .tt{font-size:clamp(14px,2vh,20px)}
+  main.fit .lr .lp{padding:clamp(3px,.6vh,6px) 12px;font-size:clamp(10.5px,1.4vh,13px)}
+  main.fit .dk-focus{padding:clamp(10px,1.8vh,20px) 20px;gap:clamp(3px,.7vh,8px)}
+  main.fit .dk-focus .fl{font-size:clamp(11.5px,1.6vh,14px)}
+  main.fit .dk-focus .focus span{font-size:clamp(15px,2.2vh,20px)}
+  main.fit .dk-focus .obj{font-size:clamp(14px,2vh,19px)}
+  main.fit .dk-focus .kt{font-size:clamp(13px,1.85vh,16.5px)}
+  main.fit .dk-focus .kt li{margin-bottom:clamp(1px,.4vh,6px)}
+  main.fit .dk-focus .fbox{font-size:clamp(12.5px,1.7vh,14.5px);padding:6px 12px}
+}
+@media(min-width:1001px) and (min-height:480px) and (max-height:900px){main.fit .dk-focus .fbox,main.fit .dk-focus hr{display:none}main.fit .dk-focus .kt li{margin-bottom:0}}
+
 </style>
 
 <header class="bar">
@@ -438,7 +524,7 @@ function overview() {
       <div><span class="eyebrow">US Immigration Law Accelerator</span>
       <h1><span class="spark" aria-hidden="true">✦</span>US Immigration Law Professional Training Workshop<span class="spark" aria-hidden="true">✦</span></h1>
       <p>Five days for immigration legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.</p></div>
-      <div class="act">${r ? `<a class="btn pri" href="#day-${r.day}">▶ ${dp(r.day).seen.length ? 'Continue' : 'Start'} Day ${r.day}</a>` : '<a class="btn pri" href="#final">🎓 Final Assessment</a>'}</div>
+      <div class="act"><button class="btn lt" type="button" onclick="openRoadmap(0, -1)">🗺 Roadmap</button>${r ? `<a class="btn pri" href="#day-${r.day}">▶ ${dp(r.day).seen.length ? 'Continue' : 'Start'} Day ${r.day}</a>` : '<a class="btn pri" href="#final">🎓 Final Assessment</a>'}</div>
     </div>
     <div class="tools"><span class="ic" aria-hidden="true">📜</span><div class="tx"><b>Reviewed Against Current Law</b><span>${nRev()} slides were revised in the original deck design as of ${esc(C.reviewedOn || '')}, with sources for every change.</span></div><a class="btn" href="#updates">Review</a></div>
     <div class="daygrid">${D.map(d => { const p = dp(d.day), u = unlocked(d.day), kb = p.kc?.best, passed = kb != null && kb >= PASS;
@@ -502,29 +588,49 @@ function lessonCardSlide(d) {
       <div class="fbox"><strong>Case file:</strong> ${esc(L.caseFile.client)} · ${esc(L.caseFile.matter)}. Anything that needs legal judgment goes to Atty. Maya Alvarez.</div>
     </div></div>`;
 }
+/* ---------- 🗺 Roadmap: a pop-up of every day's topics, as on the LSH courses ---------- */
+function openRoadmap(curDay, curSlide) {
+  closeRoadmap();
+  const back = document.activeElement;
+  const w = document.createElement('div'); w.id = 'rm'; w.className = 'rm';
+  w.innerHTML = `<div class="rm-c" role="dialog" aria-modal="true" aria-labelledby="rmh">
+    <div class="rm-h"><div><span class="eyebrow">US Immigration Law · five days</span><h2 id="rmh">🗺 Roadmap</h2></div><button class="btn lt" id="rmx">✕ Close</button></div>
+    <div class="rm-b">${D.map(d => { const u = unlocked(d.day), p = dp(d.day), kb = p.kc?.best;
+      const it = (h, n, t, sm, on) => u ? `<a class="rm-i ${on ? 'on' : ''}" href="#day-${d.day}${h}"><span class="n">${n}</span><span>${esc(t)}${sm ? `<small>${esc(sm)}</small>` : ''}</span></a>` : `<div class="rm-i off"><span class="n">${n}</span><span>${esc(t)}</span></div>`;
+      return `<div class="rm-d ${d.day === curDay ? 'cur' : ''}"><div class="rm-dh"><b>Day ${d.day}</b>${u ? (kb != null ? chip(kb) : '') : '<span class="pill lock">🔒 Locked</span>'}<span>${esc(d.title)}</span></div>
+        ${it('', '00', 'Lesson Card', 'Task sequence and focus', d.day === curDay && curSlide === 0)}
+        ${d.sections.map((x, i) => it('-s' + x.start, two(i + 1), x.title, `Slides ${x.start}–${x.end}`, d.day === curDay && curSlide >= x.start && curSlide <= x.end)).join('')}
+        ${it('-lab', '🧪', 'Practice Lab', '5 Skill Activities')}${it('-quiz', '✅', 'Knowledge Check', '20 questions · 70% to pass')}</div>`; }).join('')}</div></div>`;
+  document.body.appendChild(w);
+  const close = () => { closeRoadmap(); back?.focus?.(); };
+  w.querySelector('#rmx').onclick = close;
+  w.onclick = e => { if (e.target === w || e.target.closest('a.rm-i')) closeRoadmap(); };
+  w._key = e => { if (e.key === 'Escape') close(); };
+  addEventListener('keydown', w._key);
+  w.querySelector('#rmx').focus();
+  w.querySelector('.rm-d.cur')?.scrollIntoView({block: 'nearest', inline: 'center'});
+}
+window.openRoadmap = openRoadmap;
+function closeRoadmap() { const w = document.getElementById('rm'); if (w) { removeEventListener('keydown', w._key); w.remove(); } }
+addEventListener('hashchange', closeRoadmap);
+
 function deckPage(d, start) {
   const N = d.slides.length, secOf = n => d.sections.find(s => n >= s.start && n <= s.end);
   const label = k => k === 0 ? 'Lesson Card' : `Slide ${k}: ${d.slides[k - 1].title}`;
   app.innerHTML = `<section class="band"><div class="wrap lc">
-    ${dayTabs(d, '')}
     <div class="dk" id="dk">
-      <div class="dk-t"><h1>${esc(d.title)}</h1><div class="dk-bar"><i id="dkbar"></i></div></div>
+      <div class="dk-t"><div class="dk-tr"><h1>${esc(d.title)}</h1>${dayTabs(d, '')}</div><div class="dk-bar"><i id="dkbar"></i></div></div>
       <div class="dk-band" id="dkband"></div>
       <div class="dk-stage" id="dkstage" tabindex="-1"></div>
     </div>
     <div class="dk-nav">
       <button class="btn lt" id="dkprev">← Previous</button>
-      <button class="btn lt" id="dkmap" aria-haspopup="dialog">🗺 Map</button>
+      <button class="btn lt" id="dkmap" aria-haspopup="dialog">🗺 Roadmap</button>
       <div class="dots" id="dkdots" aria-hidden="true"></div>
       <span class="count" id="dkcnt"></span>
       <div class="nextup" id="dknu"><small>Next up</small><b></b></div>
       <button class="btn pri" id="dknext">Next →</button>
     </div>
-    <div class="dk-map" id="dkmapw" hidden><div class="dk-mapc" role="dialog" aria-label="Lesson deck map">
-      <div class="ctl" style="justify-content:space-between"><b>Day ${d.day} · Lesson Deck Map</b><button class="btn lt" id="dkmapx">Close</button></div>
-      <button class="row" data-go="0"><span class="n">00</span><span class="tt">Lesson Card<small>Activity &amp; task sequence, today's focus</small></span></button>
-      ${d.sections.map((s, i) => `<button class="row" data-go="${s.start}"><span class="n">${two(i + 1)}</span><span class="tt">${esc(s.title)}<small>Slides ${s.start}–${s.end}</small></span></button>`).join('')}
-    </div></div>
   </div></section>`;
   const $ = id => document.getElementById(id);
   let cur = 0;
@@ -550,13 +656,10 @@ function deckPage(d, start) {
   };
   $('dkprev').onclick = () => show(cur - 1);
   $('dknext').onclick = () => cur === N ? (location.hash = `day-${d.day}-lab`) : show(cur + 1);
-  const map = $('dkmapw');
-  $('dkmap').onclick = () => { map.hidden = false; map.querySelector('button.row').focus(); };
-  $('dkmapx').onclick = () => { map.hidden = true; $('dkmap').focus(); };
-  map.onclick = e => { const b = e.target.closest('[data-go]'); if (b) { map.hidden = true; show(+b.dataset.go); } else if (e.target === map) map.hidden = true; };
+  $('dkmap').onclick = () => openRoadmap(d.day, cur);
   const onKey = e => { if (!document.getElementById('dk')) return removeEventListener('keydown', onKey);
     if (e.target.closest && e.target.closest('input,textarea,select')) return;
-    if (e.key === 'Escape' && !map.hidden) { map.hidden = true; return; }
+    if (document.getElementById('rm')) return;
     if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); } };
   addEventListener('keydown', onKey);
   let x0 = null; const st = $('dkstage');
@@ -808,6 +911,7 @@ function updatesPage() {
 /* ---------- router ---------- */
 function route() {
   const h = (location.hash || '#overview').slice(1);
+  app.classList.toggle('fit', /^(overview|day-\d(-slides|-s\d+)?)$/.test(h) || !/^(day-|final|scorecards|updates)/.test(h));
   nav(h);
   const m = h.match(/^day-(\d)(?:-(slides|notes|lab|quiz|quiz-tk|s(\d+)|lab-(\d)))?$/);
   const d = m && D.find(x => x.day === +m[1]);
