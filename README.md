@@ -12,11 +12,31 @@ A static, five-day training portal in the Legal Support Help course dashboard de
 The **Final Assessment** draws 25 random questions from all five Knowledge Checks.
 
 ## Scorecards (same model as the Case Management training)
-There are four grading systems, each weighted the same: Knowledge Checks, Takeaways, Skill Activities and the Final Assessment. The overall score is the average of the systems that have a score. Tints are green at 85% and above, amber at 70–84%, and red under 70%.
-- **Trainees** see their own scorecard and can enter a Batch ID.
-- **Trainers** (the artifact owner or editors) see every trainee in one sheet. The sheet is sortable and can be filtered by batch, each row opens that trainee's detail, and a Download .csv button exports it.
+There are six grading systems, each weighted the same. The overall score is the average of the systems that have a score. A trainee is **Ready** at 80% or more overall with all five days passed. Tints are green at 85% and above, amber at 70–84%, and red under 70%.
 
-Scores are saved in the browser. When the course is opened as a published artifact, they also sync to its shared `scorecards` database: each trainee writes only their own record, and only trainers can read the whole collection. Trainees must be shared as **Contributors** for their scores to save there.
+| Grading system | Grader | What it counts |
+|---|---|---|
+| Knowledge Checks | Automatic | Each day's 20-question check; 70% passes and opens the next day (best score) |
+| Takeaways | AI Grader | The two written answers after each check, graded against a rubric |
+| Skill Activities | Automatic | Each activity's tasks on the day's case file (latest attempt) |
+| AI Grader | AI Grader | Each activity's written work note, graded against the case file (latest of 3 attempts) |
+| Trainer Review | Trainer | The trainer's 0–100 score and note on each day's work |
+| Final Assessment | Automatic | 25 questions across all five days (best attempt) |
+
+**The AI Grader** sits at the end of every Skill Activity. The trainee writes the note they would leave on the file for the attorney. The grader is given the activity's brief, exhibits and every task's correct answer as its answer key, and it scores four dimensions:
+- Accuracy (35%);
+- Completeness (30%);
+- Scope and escalation (20%): stays within a legal assistant's role;
+- File-ready writing (15%).
+
+The page computes the total from those four scores. The result shows a coach's note, what went well, each challenge (what happened, why it matters, how to fix it) and one thing to try next time. Trainees get 3 graded attempts. The answer key opens only when no attempt is left or the trainee chooses "I'm done". If the grader can't be reached, no attempt is used. Where AI isn't available at all, the trainee self-assesses against the answer key.
+
+- **Trainees** see their own scorecard, including the Trainer Review notes, and can enter a Batch ID.
+- **Trainers** (the artifact owner or editors) see every trainee in one sheet. The sheet is sortable and can be filtered by batch, and a Download .csv button exports it.
+  - It has columns for each grading system, the Overall and the Result.
+  - Clicking a trainee opens their card: every graded work note and a Trainer Review box per day (score and note).
+
+Scores are saved in the browser. When the course is opened as a published artifact, they also sync to its shared database. In `scorecards`, each trainee writes only their own record, and only trainers can read the whole collection. In `reviews`, only trainers write, and each trainee can read only their own review. Trainees must be shared as **Contributors** for their scores to save there.
 
 ## Run
 Open `index.html` in a browser. To serve it instead, run `python3 -m http.server` and visit http://localhost:8000. No build step is needed to view.

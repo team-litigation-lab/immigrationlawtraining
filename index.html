@@ -284,8 +284,39 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;p
 @media(max-width:900px){.dk-lc{grid-template-columns:minmax(0,1fr)}.dk-slide img{max-height:none}}
 @media(max-width:600px){.dk{padding:12px 10px 14px}.dk::before,.dk::after{display:none}.dk-lc{padding:10px}.dk-focus .kt{columns:1}.dk-nav{flex-wrap:nowrap;gap:6px;padding:8px}.dk-nav .dots,.dk-nav .count,.nextup{display:none}.dk-nav .btn{flex:1;padding:9px 10px}.lr .lp{display:none}.dk-band{white-space:normal}}
 
+/* AI grader */
+.aig{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.aig-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.aig-h b{font-size:17px;color:var(--navy)}
+.aig-h .pill{margin-left:auto}
+.aig textarea{min-height:150px}
+.aig textarea:disabled{background:var(--tile);color:var(--ink-soft)}
+.aig-r{border-radius:12px;background:var(--tile);padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.aig-top{display:flex;align-items:center;gap:14px}
+.aig-top .big{font-size:40px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.aig-top .big.t-g{color:#15803D}.aig-top .big.t-a{color:#B45309}.aig-top .big.t-r{color:#B91C1C}
+.aig-top b{display:block;font-size:17px;color:var(--navy)}
+.aig-top span{font-size:14px;color:var(--ink-soft)}
+.dims{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.dim{font-size:13px;font-weight:700;color:var(--ink)}
+.dim i{display:block;height:7px;border-radius:9px;background:#E3E6EE;margin-top:4px;overflow:hidden}
+.dim i b{display:block;height:100%;background:var(--orange)}
+.aig-r ul{margin:4px 0 0;padding-left:20px}
+.gap{border-left:3px solid var(--orange);padding:4px 0 4px 10px;margin-top:6px;font-size:15px}
+.gap b{display:block;color:var(--navy)}
+.gap span{display:block;color:var(--ink)}
+.key{border-radius:12px;border:1px dashed var(--orange);padding:10px 14px}
+.key ol{margin:6px 0 0;padding-left:20px}
+.key li{margin:4px 0}
+.trv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;margin-top:6px}
+.trv input,.trv textarea{font:15px "League Spartan",sans-serif;padding:7px 9px;border:1px solid var(--line);border-radius:8px;min-height:0;width:100%}
+.trv textarea{height:58px;grid-column:1/-1;resize:vertical}
+.res{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.res.ok{background:#DCFCE7;color:#166534}.res.mid{background:#FEF3C7;color:#92400E}.res.no{background:#E5E7EB;color:#374151}
+details.wk{margin-top:6px}details.wk summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details.wk p{white-space:pre-wrap;font-size:14px;margin:6px 0}
 /* scorecards */
-.systems{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;border-radius:16px;padding:12px;background:linear-gradient(180deg,var(--navy) 0%,var(--navy-soft) 100%)}
+.systems{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;border-radius:16px;padding:12px;background:linear-gradient(180deg,var(--navy) 0%,var(--navy-soft) 100%)}
 .sys{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;color:#fff}
 .sys .k{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#C9CCDD}
 .sys .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
@@ -423,26 +454,35 @@ const save = () => { P.rev = (P.rev || 0) + 1; try { localStorage.setItem(KEY, J
 const avg = a => a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length) : null;
 const tint = v => v == null ? '' : v >= 85 ? 't-g' : v >= 70 ? 't-a' : 't-r';
 const chip = (v, txt) => `<span class="chip ${tint(v)}">${v == null ? '–' : esc(txt ?? v + '%')}</span>`;
-function systems(S) {
+const fin = v => typeof v === 'number' && isFinite(v);
+const READY = 80, MAX_TRIES = 3;
+function systems(S, R) {
+  if (R === undefined && S === P) R = RT.myRev;
   const days = D.map(d => S.days?.[d.day] || {});
-  const kc = days.map(x => x.kc?.best).filter(v => v != null);
-  const tk = days.flatMap(x => Object.values(x.tk || {}).map(t => t.score)).filter(v => v != null);
-  const act = days.flatMap(x => Object.values(x.act || {}).map(a => a.score)).filter(v => v != null);
-  const s = {kc: avg(kc), tk: avg(tk), act: avg(act), final: S.final?.best ?? null};
-  s.overall = avg([s.kc, s.tk, s.act, s.final].filter(v => v != null));
+  const kc = days.map(x => x.kc?.best).filter(fin);
+  const tk = days.flatMap(x => Object.values(x.tk || {}).map(t => t.score)).filter(fin);
+  const act = days.flatMap(x => Object.values(x.act || {}).map(a => a.score)).filter(fin);
+  const aig = days.flatMap(x => Object.values(x.aig || {}).map(a => a.score)).filter(fin);
+  const tr = D.map(d => R?.days?.[d.day]?.score).filter(fin);
+  const s = {kc: avg(kc), tk: avg(tk), act: avg(act), aig: avg(aig), tr: avg(tr), final: fin(S.final?.best) ? S.final.best : null};
+  s.overall = avg(SYS.map(([k]) => s[k]).filter(fin));
   s.passed = D.filter(d => (S.days?.[d.day]?.kc?.best ?? -1) >= PASS).length;
   s.complete = s.passed === D.length;
+  s.result = s.overall == null ? 'Not started' : s.complete && s.overall >= READY ? 'Ready' : s.complete ? 'Below standard' : 'In progress';
   return s;
 }
+const resChip = r => `<span class="res ${r === 'Ready' ? 'ok' : r === 'Below standard' ? 'mid' : 'no'}">${esc(r)}</span>`;
 const SYS = [
   ['kc', 'Knowledge Checks', "Each day's 20-question check; 70% passes and opens the next day"],
   ['tk', 'Takeaways', 'The written Knowledge Check answers, AI-graded against a rubric'],
-  ['act', 'Skill Activities', "Each graded activity on the day's case file, latest attempt"],
+  ['act', 'Skill Activities', "Each activity's tasks on the day's case file, latest attempt"],
+  ['aig', 'AI Grader', "Each activity's written work note, graded against the case file; latest of 3 attempts"],
+  ['tr', 'Trainer Review', "Your trainer's score on each day's work, with their note"],
   ['final', 'Final Assessment', 'Twenty-five questions across all five days, best attempt'],
 ];
 
 /* ---------- runtime: identity, shared scorecards, AI grading ---------- */
-const RT = {user: null, db: null, uid: null, trainer: false, rows: [], names: {}};
+const RT = {user: null, db: null, uid: null, trainer: false, rows: [], names: {}, rev: {}, myRev: null};
 let chain = Promise.resolve();
 function sync() {
   if (!RT.db || !RT.uid) return;
@@ -465,12 +505,19 @@ async function boot() {
       const r = snap.exists ? snap.data() : null;
       if (r?.state && (r.rev || 0) > (P.rev || 0)) { P = JSON.parse(JSON.stringify(r.state)); P.days ||= {}; try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} }
       else if (P.rev) sync();
+      await loadMyReview();
     }
     if (RT.db && RT.trainer) {
       RT.db.collection('scorecards').onSnapshot(q => { RT.rows = q.docs.map(x => ({id: x.id, ...x.data()})); if (location.hash === '#scorecards') scorecards(); }, () => {});
+      RT.db.collection('reviews').onSnapshot(q => { RT.rev = {}; q.docs.forEach(x => RT.rev[x.id] = x.data()); if (location.hash === '#scorecards' && !document.activeElement?.closest?.('.trv')) scorecards(); }, () => {});
     }
   } catch (e) {}
   route();
+}
+
+async function loadMyReview() {
+  if (!RT.db || !RT.uid) return;
+  try { const r = await RT.db.doc('reviews/' + RT.uid).get(); RT.myRev = r.exists ? r.data() : null; } catch (e) {}
 }
 
 /* ---------- gating ---------- */
@@ -728,14 +775,14 @@ function gradeChoice(box, q, multi) {
 function labHome(d) {
   const L = d.practiceLab, p = dp(d.day), lp = labPct(d);
   app.innerHTML = dayShell(d, 'lab',
-    `<div class="x"><b>${esc(L.title)}</b><span>Five graded Skill Activities on one client file. Latest attempt counts; all five feed your Scorecard.</span></div>${lp == null ? '' : chip(lp, 'Lab ' + lp + '%')}`,
+    `<div class="x"><b>${esc(L.title)}</b><span>Five graded Skill Activities on one client file, each with an AI-graded work note. Latest attempt counts; all feed your Scorecard.</span></div>${lp == null ? '' : chip(lp, 'Lab ' + lp + '%')}`,
     `<div class="col"><div class="lbl">Skill Activities</div>
-      ${L.activities.map((a, i) => { const r = p.act[a.id]; return `<a class="row" href="#day-${d.day}-lab-${i + 1}"><span class="n">${two(i + 1)}</span><span class="tt">${esc(a.title)}<small>${a.minutes || 10} min · ${a.tasks.length} tasks${r ? ` · ${r.attempts} attempt${r.attempts > 1 ? 's' : ''}` : ''}</small></span>${r ? chip(r.score) : '<span class="pill">Skill Activity</span>'}</a>`; }).join('')}
+      ${L.activities.map((a, i) => { const r = p.act[a.id]; return `<a class="row" href="#day-${d.day}-lab-${i + 1}"><span class="n">${two(i + 1)}</span><span class="tt">${esc(a.title)}<small>${a.minutes || 10} min · ${a.tasks.length} tasks${r ? ` · ${r.attempts} attempt${r.attempts > 1 ? 's' : ''}` : ''}${p.aig?.[a.id]?.score != null ? ` · AI Grader ${p.aig[a.id].score}%` : ''}</small></span>${r ? chip(r.score) : '<span class="pill">Skill Activity</span>'}</a>`; }).join('')}
       <a class="row" href="#day-${d.day}-quiz"><span class="n">${two(L.activities.length + 1)}</span><span class="tt">Knowledge Check<small>20 questions · 70% to pass</small></span><span class="pill hot">Next</span></a></div>
     <div class="wp"><div><div class="lbl k">Case File</div><div class="focus"><span>${esc(L.caseFile.client)}: ${esc(L.caseFile.matter)}</span></div></div><hr>
       <div><div class="lbl">Situation</div><p>${esc(L.caseFile.summary)}</p></div>
       <div><div class="lbl">Your Role</div><p>${esc(L.role)}. Atty. Maya Alvarez supervises the file and makes every legal call.</p></div>
-      <div style="margin-top:auto"><div class="lbl">Scoring</div><ul><li>Each Skill Activity is scored on its latest attempt: the share of tasks you get right.</li><li>Ordering tasks give partial credit for each step in the right place.</li><li>Scores are tinted green at 85% and up, amber 70 to 84%, red under 70%.</li></ul></div></div>`);
+      <div style="margin-top:auto"><div class="lbl">Scoring</div><ul><li>Each Skill Activity is scored on its latest attempt: the share of tasks you get right.</li><li>Then the AI Grader scores your written work note against the case file: accuracy, completeness, scope and writing. Three attempts; the latest counts.</li><li>Ordering tasks give partial credit for each step in the right place.</li><li>Scores are tinted green at 85% and up, amber 70 to 84%, red under 70%.</li></ul></div></div>`);
 }
 function activity(d, k) {
   const L = d.practiceLab, a = L.activities[k - 1];
@@ -749,7 +796,9 @@ function activity(d, k) {
     <div class="wp" id="act"><div class="lbl k">Tasks · answer all, then submit</div>
       ${a.tasks.map((t, i) => `<div class="q" data-i="${i}"><div class="qn"><span>Task ${i + 1} of ${a.tasks.length}</span><span>${t.type === 'multi' ? 'Select all that apply' : t.type === 'order' ? 'Put in order' : 'Choose one'}</span></div><div class="p">${esc(t.prompt)}</div>
       ${t.type === 'order' ? '<ul class="ordl"></ul>' : optList(`t${i}`, t, t.type === 'multi')}<div class="out"></div></div>`).join('')}
-      <div class="ctl" id="actctl"><button class="btn pri" id="sub">Submit activity</button><span id="msg" style="color:var(--wlbl)"></span></div></div>`);
+      <div class="ctl" id="actctl"><button class="btn pri" id="sub">Submit activity</button><span id="msg" style="color:var(--wlbl)"></span></div>
+      <div class="aig" id="aig"></div></div>`);
+  drawGrader(d, a);
   const box = document.getElementById('act');
   const graders = {};
   a.tasks.forEach((t, i) => { if (t.type === 'order') graders[i] = orderWidget(box.querySelector(`.q[data-i="${i}"]`), t.items, 97 + i * 13 + k); });
@@ -761,10 +810,99 @@ function activity(d, k) {
       q.querySelector('.out').innerHTML = `<div class="fb ${v === 1 ? 'ok' : 'no'}"><b>${v === 1 ? 'Correct.' : t.type === 'order' ? `${Math.round(v * 100)}% in the right place.` : 'Not quite.'}</b> ${esc(t.explanation)}${ref(d.day, t.slideRef)}</div>`; });
     const sc = Math.round(100 * sum / a.tasks.length);
     p.act[a.id] = {score: sc, attempts: (r?.attempts || 0) + 1, at: new Date().toISOString()}; save();
+    drawGrader(d, a);
     const nx = k < L.activities.length ? `<a class="btn pri" href="#day-${d.day}-lab-${k + 1}">Next activity</a>` : `<a class="btn pri" href="#day-${d.day}-quiz">Knowledge Check</a>`;
-    document.getElementById('actctl').innerHTML = `<span class="chip ${tint(sc)}">${sc}%</span><button class="btn lt" id="again">Retry activity</button>${nx}<span style="color:var(--wlbl)">Saved to your Scorecard. Your latest attempt counts.</span>`;
+    document.getElementById('actctl').innerHTML = `<span class="chip ${tint(sc)}">${sc}%</span><button class="btn lt" id="again">Retry activity</button>${nx}<span style="color:var(--wlbl)">Saved to your Scorecard. Now write your work note for the AI Grader below.</span>`;
     document.getElementById('again').onclick = () => { activity(d, k); window.scrollTo(0, 0); };
   };
+}
+
+
+/* ---------- AI Grader: each Skill Activity's written work note ----------
+   The trainee writes the note they would leave on the file for the attorney. The grader is handed the activity's brief,
+   exhibits and every task's correct answer and explanation as its answer key, and scores four weighted dimensions;
+   the page works out the total. Three graded attempts, the latest counts. The answer key opens once no attempt is left
+   or the trainee chooses "I'm done", so it can't be copied into a resubmission. Saved on the trainee's record
+   (days[n].aig[activityId]) with their other scores, so the trainer sees it on the Scorecard. */
+const DIMS = [['accuracy', 'Accuracy', 35, 'Facts, dates, forms and categories match the file and the answer key'], ['completeness', 'Completeness', 30, 'Covers what every task in the activity required'], ['scope', 'Scope and escalation', 20, "Stays within a legal assistant's role and flags legal judgment for the attorney"], ['writing', 'File-ready writing', 15, 'Clear, organized, professional, ready to go on the file']];
+const tierOf = v => v >= 85 ? 'Strong work' : v >= 70 ? 'Meets the standard' : 'Needs another pass';
+const keyAnswer = t => t.type === 'order' ? t.items.map((x, i) => `${i + 1}. ${x}`).join('  ') : t.type === 'multi' ? t.answer.map(i => t.options[i]).join('; ') : t.options[t.answer];
+const aigBusy = {};
+function answerKeyHTML(d, a) {
+  return `<div class="key"><div class="lbl k">Answer key</div><ol>${a.tasks.map(t => `<li><b>${esc(keyAnswer(t))}</b><br>${esc(t.explanation)}${ref(d.day, t.slideRef)}</li>`).join('')}</ol></div>`;
+}
+function resultHTML(r) {
+  if (r.by === 'self') return `<div class="aig-r"><div class="aig-top"><span class="big ${tint(r.score)}">${r.score}%</span><div><b>Self-assessed</b><span>${esc(r.summary || '')}</span></div></div></div>`;
+  return `<div class="aig-r"><div class="aig-top"><span class="big ${tint(r.score)}">${r.score}%</span><div><b>${tierOf(r.score)}</b><span>Attempt ${r.tries} of ${MAX_TRIES} · your latest attempt counts</span></div></div>
+    <div class="dims">${DIMS.map(([k, l, w]) => `<div class="dim">${l} · ${r.dims?.[k] ?? '–'}%<small style="font-weight:500;color:var(--ink-soft)"> (${w}%)</small><i><b style="width:${r.dims?.[k] || 0}%"></b></i></div>`).join('')}</div>
+    ${r.summary ? `<div><div class="lbl">Coach's note</div><p style="margin:2px 0 0">${esc(r.summary)}</p></div>` : ''}
+    <div class="two" style="gap:14px">${r.strengths?.length ? `<div><div class="lbl">What went well</div><ul>${r.strengths.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+    ${r.gaps?.length ? `<div><div class="lbl">Challenges</div>${r.gaps.map(g => `<div class="gap"><b>${esc(g.what)}</b><span><i>Why it matters:</i> ${esc(g.why)}</span><span><i>How to fix it:</i> ${esc(g.fix)}</span></div>`).join('')}</div>` : ''}</div>
+    ${r.next ? `<div><div class="lbl">Next time</div><p style="margin:2px 0 0">${esc(r.next)}</p></div>` : ''}</div>`;
+}
+function drawGrader(d, a) {
+  const box = document.getElementById('aig'); if (!box) return;
+  const p = dp(d.day); p.aig ||= {};
+  const r = p.aig[a.id] || {tries: 0}, L = d.practiceLab;
+  const left = MAX_TRIES - (r.tries || 0), closed = r.done || left <= 0, taskDone = !!p.act[a.id];
+  box.innerHTML = `<div class="aig-h"><b>AI Grader · Work Note</b>${r.score != null ? chip(r.score) : ''}<span class="pill">${closed ? 'Closed' : `${left} of ${MAX_TRIES} attempts left`}</span></div>
+    <p style="margin:0">Write the note you would leave on the ${esc(L.caseFile.client)} file for Atty. Alvarez: what you checked, what you found for each task, and what needs her decision. 4 to 10 sentences. The AI Grader scores it against the case file.${taskDone ? '' : ' Submit the tasks above first for the best result.'}</p>
+    <textarea id="aigta" aria-label="Your work note" placeholder="Work note: ..." ${closed || aigBusy[a.id] ? 'disabled' : ''}>${esc(r.draft || '')}</textarea>
+    <div class="ctl">${closed ? '' : `<button class="btn pri" id="aiggo" ${aigBusy[a.id] ? 'disabled' : ''}>${aigBusy[a.id] ? 'Grading…' : r.score != null ? `Resubmit to AI Grader` : 'Submit to AI Grader'}</button>${r.score != null ? `<button class="btn lt" id="aigdone">I'm done · show the answer key</button>` : ''}`}<span id="aigmsg" style="color:var(--ink-soft)"></span></div>
+    ${r.score != null ? resultHTML(r) : ''}${closed ? answerKeyHTML(d, a) : ''}`;
+  const ta = document.getElementById('aigta'); let t;
+  ta.oninput = () => { clearTimeout(t); t = setTimeout(() => { (p.aig[a.id] ||= {tries: 0}).draft = ta.value; save(); }, 700); };
+  const done = document.getElementById('aigdone');
+  if (done) done.onclick = () => { p.aig[a.id].done = true; save(); drawGrader(d, a); };
+  const go = document.getElementById('aiggo');
+  if (go) go.onclick = () => gradeNote(d, a, ta.value.trim());
+}
+async function gradeNote(d, a, note) {
+  const msg = document.getElementById('aigmsg'), p = dp(d.day), L = d.practiceLab;
+  if (note.split(/\s+/).length < 25) { msg.textContent = 'Write at least a few full sentences (25 words or more) first.'; return; }
+  const rec = (p.aig[a.id] ||= {tries: 0}); rec.draft = note; save();
+  aigBusy[a.id] = true; drawGrader(d, a);
+  let g = null, why = '';
+  let sample = null; try { sample = await window.claude?.use?.('sample'); } catch (e) {}
+  if (sample?.json) {
+    try {
+      g = await sample.json(`You are the AI Grader for a US immigration law firm's legal assistant training. Grade the trainee's work note for one Skill Activity against the answer key below. A legal assistant must not give legal advice or make legal decisions: a note that does loses Scope points, and flagging those items for the attorney earns them. Grade only what the note says; be fair and specific.
+Case file: ${L.caseFile.client}, ${L.caseFile.matter}. ${L.caseFile.summary}
+Trainee's role: ${L.role}. Atty. Maya Alvarez supervises and makes every legal call.
+Activity: ${a.title}
+Brief: ${a.brief}
+${(a.exhibits || []).map(x => `${x.label}:\n${String(x.content).slice(0, 1800)}`).join('\n\n')}
+Answer key (the correct result of each task):
+${a.tasks.map((t, i) => `${i + 1}. ${t.prompt}\n   Correct: ${keyAnswer(t)}\n   Why: ${t.explanation}`).join('\n')}
+The trainee's score on the auto-graded tasks: ${p.act[a.id] ? p.act[a.id].score + '%' : 'not submitted yet'}.
+Trainee's work note: """${note.slice(0, 4000)}"""
+Score each dimension 0-100:
+- accuracy (35%): ${DIMS[0][3]}
+- completeness (30%): ${DIMS[1][3]}
+- scope (20%): ${DIMS[2][3]}
+- writing (15%): ${DIMS[3][3]}
+Return JSON only: {"dims":{"accuracy":0,"completeness":0,"scope":0,"writing":0},"summary":"coach's note to the trainee, 2 sentences","strengths":["up to 3 short points"],"gaps":[{"what":"what happened","why":"why it matters on a real file","fix":"how to fix it"}],"next":"one thing to try next time"}`, {modelTier: 'default', cache: false});
+    } catch (e) { why = e?.code === 'rate_limited' ? 'The grading service is busy right now. Wait a minute and try again.' : e?.code === 'not_granted' ? 'AI grading was not allowed in this browser.' : 'The AI Grader could not be reached.'; g = null; }
+  }
+  aigBusy[a.id] = false;
+  const ok = g && g.dims && DIMS.every(([k]) => fin(+g.dims[k]));
+  if (ok) {
+    const dims = {}; DIMS.forEach(([k]) => dims[k] = Math.max(0, Math.min(100, Math.round(+g.dims[k]))));
+    const sc = Math.round(DIMS.reduce((x, [k, , w]) => x + dims[k] * w, 0) / 100);
+    const arr = (v, n) => (Array.isArray(v) ? v : []).slice(0, n);
+    Object.assign(rec, {score: sc, dims, by: 'ai', tries: (rec.tries || 0) + 1, at: new Date().toISOString(),
+      summary: String(g.summary || '').slice(0, 500), strengths: arr(g.strengths, 3).map(x => String(x).slice(0, 240)),
+      gaps: arr(g.gaps, 4).filter(x => x && x.what).map(x => ({what: String(x.what).slice(0, 240), why: String(x.why || '').slice(0, 300), fix: String(x.fix || '').slice(0, 300)})), next: String(g.next || '').slice(0, 300)});
+    save(); drawGrader(d, a); return;
+  }
+  drawGrader(d, a);
+  const m = document.getElementById('aigmsg');
+  if (sample?.json) { m.textContent = (why || 'The grade came back incomplete.') + ' Your note is saved and no attempt was used.'; return; }
+  // no AI here: mark the note against the answer key yourself
+  const box = document.getElementById('aig');
+  box.insertAdjacentHTML('beforeend', `<div class="fb"><b>AI grading isn't available here.</b> Mark your note against the answer key: tick each task your note gets right.<div class="rub">${a.tasks.map(t => `<label><input type="checkbox"> ${esc(keyAnswer(t))}</label>`).join('')}</div><button class="btn pri" style="margin-top:6px" id="aigself">Save my self-assessment</button></div>`);
+  document.getElementById('aigself').onclick = () => { const rb = [...box.querySelectorAll('.rub input')], n = rb.filter(x => x.checked).length;
+    Object.assign(rec, {score: Math.round(100 * n / rb.length), by: 'self', done: true, tries: (rec.tries || 0) + 1, summary: `${n} of ${rb.length} task results covered.`, at: new Date().toISOString()}); save(); drawGrader(d, a); };
 }
 
 /* ---------- knowledge check: one question at a time ---------- */
@@ -879,47 +1017,69 @@ function finalPage() {
 
 /* ---------- scorecards ---------- */
 let scSort = {k: 'batch', dir: 1}, scSel = null, scBatch = '';
-function personDetail(S, name) {
-  const s = systems(S);
-  return `<div class="systems">${SYS.map(([k, t, x]) => `<div class="sys"><span class="k">${t}</span><span class="v ${tint(s[k])}">${s[k] == null ? '–' : s[k] + '%'}</span><small>${x}</small></div>`).join('')}<div class="sys ov"><span class="k">Overall</span><span class="v">${s.overall == null ? '–' : s.overall + '%'}</span><small>Average of the grading systems that have a score · ${s.passed}/${D.length} days passed</small></div></div>
-  <div class="wp"><div class="lbl k">${esc(name)} · by day</div><div class="dgrid">${D.map(d => { const x = S.days?.[d.day] || {};
+function personDetail(S, name, R, editId) {
+  if (R === undefined && S === P) R = RT.myRev;
+  const s = systems(S, R);
+  return `<div class="systems">${SYS.map(([k, t, x]) => `<div class="sys"><span class="k">${t}</span><span class="v ${tint(s[k])}">${s[k] == null ? '–' : s[k] + '%'}</span><small>${x}</small></div>`).join('')}<div class="sys ov"><span class="k">Overall · ${esc(s.result)}</span><span class="v">${s.overall == null ? '–' : s.overall + '%'}</span><small>Average of the grading systems that have a score · ${s.passed}/${D.length} days passed · Ready at ${READY}% with every day passed</small></div></div>
+  <div class="wp"><div class="lbl k">${esc(name)} · by day</div><div class="dgrid">${D.map(d => { const x = S.days?.[d.day] || {}, rv = R?.days?.[d.day];
     return `<div class="dd"><h3>Day ${d.day}</h3><div class="kv">Knowledge Check ${chip(x.kc?.best ?? null)}</div><div class="kv">Attempts <span>${x.kc?.attempts || 0}</span></div>
-    ${d.practiceLab.activities.map((a, i) => `<div class="kv"><span>${two(i + 1)} ${esc(a.title)}</span>${chip(x.act?.[a.id]?.score ?? null)}</div>`).join('')}
-    ${d.takeaways.map((t, i) => `<div class="kv"><span>Takeaway ${i + 1}${x.tk?.[i]?.by === 'self' ? ' (self)' : ''}</span>${chip(x.tk?.[i]?.score ?? null)}</div>`).join('')}</div>`; }).join('')}</div></div>`;
+    ${d.practiceLab.activities.map((a, i) => `<div class="kv"><span>${two(i + 1)} ${esc(a.title)}</span><span style="display:flex;flex-direction:column;gap:3px;align-items:flex-end">${chip(x.act?.[a.id]?.score ?? null, x.act?.[a.id] ? 'Tasks ' + x.act[a.id].score + '%' : null)}${chip(x.aig?.[a.id]?.score ?? null, x.aig?.[a.id] ? (x.aig[a.id].by === 'self' ? 'Self ' : 'AI ') + x.aig[a.id].score + '%' : null)}</span></div>`).join('')}
+    ${d.takeaways.map((t, i) => `<div class="kv"><span>Takeaway ${i + 1}${x.tk?.[i]?.by === 'self' ? ' (self)' : ''}</span>${chip(x.tk?.[i]?.score ?? null)}</div>`).join('')}
+    <div class="kv"><span>Trainer Review</span>${chip(rv?.score ?? null)}</div>${rv?.note && !editId ? `<p style="font-size:14px;margin:4px 0 0"><b>Trainer:</b> ${esc(rv.note)}</p>` : ''}
+    ${editId ? `<div class="trv" data-day="${d.day}"><input type="number" min="0" max="100" inputmode="numeric" aria-label="Day ${d.day} trainer score" placeholder="Score 0–100" value="${rv?.score ?? ''}"><button class="btn pri" type="button">Save</button><textarea aria-label="Day ${d.day} trainer note" placeholder="Note to the trainee">${esc(rv?.note || '')}</textarea></div>` : ''}
+    ${Object.keys(x.aig || {}).length ? `<details class="wk"><summary>Graded work notes</summary>${d.practiceLab.activities.filter(a => x.aig?.[a.id]?.draft).map(a => { const g = x.aig[a.id]; return `<p><b>${esc(a.title)} · ${g.score ?? '–'}%</b>${g.summary ? `\n${esc(g.summary)}` : ''}\n<i>${esc(g.draft)}</i></p>`; }).join('')}</details>` : ''}</div>`; }).join('')}</div></div>`;
+}
+function wireReviews(id) {
+  document.querySelectorAll('.trv').forEach(box => {
+    const day = +box.dataset.day, inp = box.querySelector('input'), ta = box.querySelector('textarea'), btn = box.querySelector('button');
+    btn.onclick = async () => {
+      const v = inp.value.trim() === '' ? null : Math.max(0, Math.min(100, Math.round(+inp.value)));
+      if (v != null && !fin(v)) { inp.focus(); return; }
+      const cur = JSON.parse(JSON.stringify(RT.rev[id] || {days: {}})); cur.days ||= {};
+      if (v == null && !ta.value.trim()) delete cur.days[day]; else cur.days[day] = {score: v, note: ta.value.trim().slice(0, 1000), at: new Date().toISOString()};
+      btn.disabled = true; btn.textContent = 'Saving…';
+      try { await RT.db.doc('reviews/' + id).set(cur); RT.rev[id] = cur; btn.textContent = 'Saved'; setTimeout(() => scorecards(), 500); }
+      catch (e) { btn.disabled = false; btn.textContent = 'Not saved · retry'; }
+    };
+  });
 }
 async function scorecards() {
+  if (!RT.trainer && RT.db && RT.uid) await loadMyReview();
+  if (location.hash !== '#scorecards') return;
   const head = (band, body) => { app.innerHTML = `<section class="band"><div class="wrap"><div class="lc">${pageHead(`Scorecards`, `US Immigration Law · grading systems`)}<div class="lc-b">${band}</div><div class="lc-body wide"><div class="stack">${body}</div></div></div></div></section>`; };
   const legend = `<div class="legend"><span class="chip t-g">85%+</span><span class="chip t-a">70–84%</span><span class="chip t-r">Under 70%</span><span>The overall is the average of the grading systems that have a score, so each counts the same.</span></div>`;
-  const sysTable = `<div class="wp"><div class="lbl k">Grading systems</div><div class="tbl"><table><thead><tr><th>Grading system</th><th>What it counts</th></tr></thead><tbody>${SYS.map(([, t, x]) => `<tr><td><b>${t}</b></td><td style="white-space:normal">${x}</td></tr>`).join('')}</tbody></table></div>${legend}</div>`;
+  const sysTable = `<div class="wp"><div class="lbl k">Grading systems and graders</div><p style="margin-top:0">Knowledge Checks and Skill Activity tasks are graded automatically. Takeaways and work notes are graded by the AI Grader against a rubric and the case file. Your trainer adds a Trainer Review for each day. The overall is the average of the systems with a score; you are <b>Ready</b> at ${READY}% or more with all five days passed.</p><div class="tbl"><table><thead><tr><th>Grading system</th><th>What it counts</th></tr></thead><tbody>${SYS.map(([, t, x]) => `<tr><td><b>${t}</b></td><td style="white-space:normal">${x}</td></tr>`).join('')}</tbody></table></div>${legend}</div>`;
   if (!RT.trainer) {
-    head(`<div class="x"><b>Your Scorecard</b><span>${RT.db && RT.uid ? 'Saved to the course and visible to your trainer.' : 'Saved in this browser. Open the course from its shared link to send scores to your trainer.'}</span></div>
+    const ms = systems(P);
+    head(`<div class="x"><b>Your Scorecard · ${ms.overall == null ? '–' : ms.overall + '%'} ${resChip(ms.result)}</b><span>${RT.db && RT.uid ? 'Saved to the course and visible to your trainer.' : 'Saved in this browser. Open the course from its shared link to send scores to your trainer.'}</span></div>
       <label class="toolbar" style="color:var(--navy);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase">Batch ID <input id="batch" value="${esc(P.batch || '')}" maxlength="24" placeholder="e.g. IMM-2026-12"></label>`,
       personDetail(P, 'Your scores') + sysTable);
     const b = document.getElementById('batch'); let bt; b.oninput = () => { clearTimeout(bt); bt = setTimeout(() => { P.batch = b.value.trim(); save(); }, 600); };
     return;
   }
-  const rows = RT.rows.filter(r => r.summary);
+  const rows = RT.rows.filter(r => r.summary).map(r => ({...r, sys: systems(r.state || {days: {}}, RT.rev[r.id] || null)}));
   const ids = rows.map(r => r.id).filter(id => !(id in RT.names));
   if (ids.length && RT.user?.profiles) { try { const ps = await RT.user.profiles(ids); ids.forEach(id => RT.names[id] = ps[id]?.name || ''); } catch (e) {} }
   if (location.hash !== '#scorecards') return;
   const nm = r => RT.names[r.id] || (r.id === RT.uid ? 'You' : 'Trainee ' + r.id.slice(-4));
   const batches = [...new Set(rows.map(r => r.batch || ''))].sort();
   const list = rows.filter(r => !scBatch || (r.batch || '') === scBatch);
-  const val = (r, k) => k === 'name' ? nm(r).toLowerCase() : k === 'batch' ? (r.batch || '~') : /^d\d$/.test(k) ? (r.summary.days?.[+k.slice(1) - 1] ?? -1) : (r.summary[k] ?? -1);
+  const val = (r, k) => k === 'name' ? nm(r).toLowerCase() : k === 'batch' ? (r.batch || '~') : /^d\d$/.test(k) ? (r.summary.days?.[+k.slice(1) - 1] ?? -1) : k === 'result' ? r.sys.result : (r.sys[k] ?? -1);
   list.sort((a, b) => { const x = val(a, scSort.k), y = val(b, scSort.k); return ((x > y ? 1 : x < y ? -1 : 0) * scSort.dir) || nm(a).localeCompare(nm(b)); });
-  const cols = [['name', 'Trainee'], ['batch', 'Batch'], ...D.map(d => ['d' + d.day, 'KC D' + d.day]), ['kc', 'Knowledge Checks'], ['tk', 'Takeaways'], ['act', 'Skill Activities'], ['final', 'Final'], ['overall', 'Overall'], ['passed', 'Days passed']];
+  const cols = [['name', 'Trainee'], ['batch', 'Batch'], ...D.map(d => ['d' + d.day, 'KC D' + d.day]), ['kc', 'Knowledge Checks'], ['tk', 'Takeaways'], ['act', 'Skill Activities'], ['aig', 'AI Grader'], ['tr', 'Trainer'], ['final', 'Final'], ['overall', 'Overall'], ['passed', 'Days passed'], ['result', 'Result']];
   const sel = list.find(r => r.id === scSel);
   head(`<div class="x"><b>Every trainee in one sheet</b><span>${rows.length} trainee${rows.length === 1 ? '' : 's'} · updates live as they work. Click a trainee for the detail.</span></div>
     <div class="toolbar"><select id="bsel" aria-label="Batch"><option value="">All batches</option>${batches.map(b => `<option value="${esc(b)}" ${b === scBatch ? 'selected' : ''}>${esc(b || 'No batch')}</option>`).join('')}</select><button class="btn pri" id="csv">Download .csv</button></div>`,
     `<div class="wp"><div class="tbl"><table><thead><tr>${cols.map(([k, l]) => `<th class="${k === 'name' || k === 'batch' ? '' : 'c'}"><button data-k="${k}">${l}${scSort.k === k ? (scSort.dir > 0 ? ' ▲' : ' ▼') : ''}</button></th>`).join('')}</tr></thead>
-    <tbody>${list.map(r => { const s = r.summary; return `<tr class="rw ${r.id === scSel ? 'on' : ''}" data-id="${esc(r.id)}" tabindex="0"><td><b>${esc(nm(r))}</b></td><td>${esc(r.batch || '–')}</td>${D.map((d, i) => `<td class="c">${chip(s.days?.[i] ?? null)}</td>`).join('')}<td class="c">${chip(s.kc)}</td><td class="c">${chip(s.tk)}</td><td class="c">${chip(s.act)}</td><td class="c">${chip(s.final)}</td><td class="c">${chip(s.overall)}</td><td class="c">${s.passed}/${D.length}</td></tr>`; }).join('') || `<tr><td colspan="${cols.length}" style="white-space:normal">No trainee scores yet. Trainees appear here once they open the course from its shared link and start working. Share it with them as Contributors so their scores can save.</td></tr>`}</tbody></table></div>${legend}</div>
-    ${sel ? personDetail(sel.state || {days: {}}, nm(sel)) : ''}${sysTable}`);
+    <tbody>${list.map(r => { const s = {...r.sys, days: r.summary.days}; return `<tr class="rw ${r.id === scSel ? 'on' : ''}" data-id="${esc(r.id)}" tabindex="0"><td><b>${esc(nm(r))}</b></td><td>${esc(r.batch || '–')}</td>${D.map((d, i) => `<td class="c">${chip(s.days?.[i] ?? null)}</td>`).join('')}<td class="c">${chip(s.kc)}</td><td class="c">${chip(s.tk)}</td><td class="c">${chip(s.act)}</td><td class="c">${chip(s.aig)}</td><td class="c">${chip(s.tr)}</td><td class="c">${chip(s.final)}</td><td class="c">${chip(s.overall)}</td><td class="c">${s.passed}/${D.length}</td><td class="c">${resChip(s.result)}</td></tr>`; }).join('') || `<tr><td colspan="${cols.length}" style="white-space:normal">No trainee scores yet. Trainees appear here once they open the course from its shared link and start working. Share it with them as Contributors so their scores can save.</td></tr>`}</tbody></table></div>${legend}</div>
+    ${sel ? `<div class="wp"><div class="lbl k">Trainer Review · ${esc(nm(sel))}</div><p style="margin:0">Score each day's work 0–100 and leave a note. It counts as the Trainer Review grading system and the trainee sees it on their Scorecard.</p></div>` + personDetail(sel.state || {days: {}}, nm(sel), RT.rev[sel.id] || null, sel.id) : ''}${sysTable}`);
+  if (sel) wireReviews(sel.id);
   document.querySelectorAll('.tbl th button[data-k]').forEach(b => b.onclick = () => { const k = b.dataset.k; scSort = {k, dir: scSort.k === k ? -scSort.dir : (k === 'name' || k === 'batch' ? 1 : -1)}; scorecards(); });
   document.querySelectorAll('tr.rw').forEach(tr => { const f = () => { scSel = scSel === tr.dataset.id ? null : tr.dataset.id; scorecards(); }; tr.onclick = f; tr.onkeydown = e => { if (e.key === 'Enter') f(); }; });
   document.getElementById('bsel').onchange = e => { scBatch = e.target.value; scorecards(); };
   document.getElementById('csv').onclick = async () => {
     const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
-    const lines = [cols.map(c => q(c[1])).join(','), ...list.map(r => { const s = r.summary; return [nm(r), r.batch || '', ...D.map((d, i) => s.days?.[i] ?? ''), s.kc ?? '', s.tk ?? '', s.act ?? '', s.final ?? '', s.overall ?? '', `${s.passed}/${D.length}`].map(q).join(','); })];
+    const lines = [cols.map(c => q(c[1])).join(','), ...list.map(r => { const s = r.sys; return [nm(r), r.batch || '', ...D.map((d, i) => r.summary.days?.[i] ?? ''), s.kc ?? '', s.tk ?? '', s.act ?? '', s.aig ?? '', s.tr ?? '', s.final ?? '', s.overall ?? '', `${s.passed}/${D.length}`, s.result].map(q).join(','); })];
     try { const dl = await window.claude?.use?.('downloads'); if (!dl) throw 0; await dl.save({filename: 'immigration-training-scorecards.csv', data: lines.join('\n')}); } catch (e) { const b = document.getElementById('csv'); if (e === 0) { b.textContent = 'Download unavailable here'; b.disabled = true; } }
   };
 }
