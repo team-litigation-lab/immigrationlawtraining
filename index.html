@@ -43,6 +43,23 @@ h1,h2,h3{margin:0;font-weight:700;line-height:1.15}
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#1E2340;z-index:21}
 .bar .in{max-width:1760px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .brand{color:#fff;text-decoration:none;font-weight:800;font-size:16px;letter-spacing:.075em;text-transform:uppercase;white-space:nowrap;display:inline-flex;align-items:center;gap:12px}
+.brand{font-weight:900;letter-spacing:.09em;background:linear-gradient(180deg,#ffffff 0%,#fde7b0 45%,#f5c451 75%,#e0a43a 100%);-webkit-background-clip:text;background-clip:text;color:#f5c451;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px rgba(245,196,81,.30)) drop-shadow(0 2px 2px rgba(0,0,0,.45))}
+/* Admin: CM's banner rows (navy, orange edge, white title, outlined button) */
+.adm-rows{display:flex;flex-direction:column;gap:12px}
+.kt-card{display:flex;align-items:center;gap:22px;padding:18px 28px;min-height:96px;border-radius:16px;background:linear-gradient(135deg,#1E2340 0%,#343C66 100%);border:1px solid #2C335A;border-left:7px solid #DB8437;box-shadow:0 10px 24px -16px rgba(38,43,69,.4);color:#fff}
+.kt-card .ic{font-size:40px;line-height:1;flex:none;width:52px;text-align:center}
+.kt-card .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.kt-card b{font-weight:800;font-size:23px;color:#fff}
+.kt-card small{font-size:15.5px;font-weight:600;line-height:1.45;color:#D9DCEA}
+.kt-card small b{font-size:inherit;color:#F6C08F}
+.kt-card .lk{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.kt-card .lk a{color:#E3E7F1;text-decoration:none;font-size:14px;font-weight:700;padding:7px 12px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);white-space:nowrap}
+.kt-card .lk a:hover{background:rgba(255,255,255,.16);color:#fff}
+.kt-card .go{flex:none;min-width:150px;text-align:center;padding:12px 26px;font-family:inherit;font-weight:800;font-size:17px;border-radius:12px;color:#fff;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.75);text-decoration:none;cursor:pointer}
+.kt-card .go:hover{background:#fff;color:#1E2340}
+.kt-card .go.live{border-color:#4ADE80;color:#BBF7D0}.kt-card .go.off{border-color:#F6C08F;color:#F6C08F}
+@media(max-width:900px){.kt-card{flex-wrap:wrap;padding:16px 18px;gap:14px}.kt-card .tx{flex-basis:calc(100% - 70px)}.kt-card .lk{justify-content:flex-start;flex:1}.kt-card .go{min-width:0}}
+@media(max-width:600px){.kt-card .lk{flex-basis:100%}.kt-card .go{width:100%}}
 .brand img{width:62px;height:auto;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
 nav.days .navb{flex:none;font:inherit;color:#fff;padding:8px 15px;border-radius:999px;font-weight:600;font-size:14.5px;white-space:nowrap;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);cursor:pointer}
 nav.days .navb:hover{background:rgba(255,255,255,.13)}
@@ -554,19 +571,19 @@ async function graderStatus() {
 }
 function adminPage() {
   const nRows = RT.rows.filter(r => r.summary).length;
-  const card = (icon, kick, theme, kcl, main, href, two) => `<div class="dcard"><div class="kick">${kick}</div><span class="icon" aria-hidden="true">${icon}</span><div class="theme">${theme}</div><div class="kcl"><span>${kcl}</span></div>${href ? `<a class="main" href="${href}">${main}</a>` : main}<div class="two">${two}</div></div>`;
+  const row = (icon, title, sub, links, btn) => `<div class="kt-card"><span class="ic" aria-hidden="true">${icon}</span><div class="tx"><b>${title}</b><small>${sub}</small></div><div class="lk">${links}</div>${btn}</div>`;
   app.innerHTML = `<section class="band"><div class="wrap stack">
     ${pageHead('Admin', 'Trainer tools')}
-    <div class="daygrid adm">
-      ${card('🏅', 'Grading', 'Trainee Scorecards', RT.trainer ? `Every trainee in one sheet · <b>${nRows}</b> so far` : 'Trainers see every trainee here', 'Open', '#scorecards', `<a href="#scorecards">⬇ Download .csv</a><a href="#scorecards">📐 Trainer Review</a>`)}
-      ${card('🤖', 'Grading', 'Autograders', `<span id="gstat">Checking the grader…</span>`, `<span class="main" id="gbtn">Checking…</span>`, '', `<a href="#practice">🧪 Practice Lab</a><a href="#checks">✍ Takeaways</a>`)}
-      ${card('📜', 'Content', 'Revision Log', `<b>${nRev()}</b> slides revised against current law, with sources`, 'Review', '#updates', `<a href="#updates">Before / after</a><a href="#updates">Sources</a>`)}
-      ${card('🗺', 'Course', 'Roadmap', 'Every day\'s sections, labs and checks', `<button type="button" class="main" id="admrm">Open</button>`, '', `<a href="#overview">📊 Dashboard</a><a href="#final">🎓 Final</a>`)}
+    <div class="adm-rows">
+      ${row('🏅', 'Trainee Scorecards', RT.trainer ? `Every trainee in one sheet, with AI Grader, Trainer Review and Result · <b>${nRows}</b> so far` : 'Trainers see every trainee here: six grading systems, Trainer Review and the result.', `<a href="#scorecards">⬇ Download .csv</a><a href="#scorecards">📐 Trainer Review</a>`, `<a class="go" href="#scorecards">Open</a>`)}
+      ${row('🤖', 'Autograders', `<span id="gstat">Checking the grader…</span>`, `<a href="#practice">🧪 Practice Lab</a><a href="#checks">✍ Takeaways</a>`, `<span class="go" id="gbtn">Checking…</span>`)}
+      ${row('📜', 'Revision Log', `<b>${nRev()}</b> slides revised against current law, each with its sources.`, `<a href="#updates">Before / after</a><a href="#updates">Sources</a>`, `<a class="go" href="#updates">Review</a>`)}
+      ${row('🗺', 'Roadmap', 'Every day\'s sections, Skill Activities and Knowledge Checks in one view.', `<a href="#overview">📊 Dashboard</a><a href="#final">🎓 Final</a>`, `<button type="button" class="go" id="admrm">Open</button>`)}
     </div>
     <div class="statband"><a class="st" href="#scorecards"><span class="num">${RT.trainer ? nRows : '–'}</span><span class="lbl">Trainees with scores</span></a><div class="st"><span class="num">6</span><span class="lbl">Grading systems</span></div><div class="st"><span class="num">${D.length * 5}</span><span class="lbl">AI-graded work notes</span></div><div class="st"><span class="num">${D.length * 2}</span><span class="lbl">AI-graded Takeaways</span></div><a class="st" href="#updates"><span class="num">${nRev()}</span><span class="lbl">Slides revised</span></a></div>
   </div></section>`;
   document.getElementById('admrm').onclick = () => openRoadmap(0, -1);
-  graderStatus().then(g => { const a = document.getElementById('gstat'), b = document.getElementById('gbtn'); if (!a) return; a.textContent = g.txt; b.textContent = g.on ? '● Live' : '○ Not connected'; });
+  graderStatus().then(g => { const a = document.getElementById('gstat'), b = document.getElementById('gbtn'); if (!a) return; a.textContent = g.txt; b.textContent = g.on ? '● Live' : '○ Not connected'; b.classList.add(g.on ? 'live' : 'off'); });
 }
 
 /* ---------- section pages: Practice Lab and Knowledge Checks, as day cards ---------- */
