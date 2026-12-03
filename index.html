@@ -400,6 +400,25 @@ dl.gl dt{font-weight:700;color:var(--navy-deep)}
 .kt-sheet dt{font-weight:800;font-size:17px;color:#1E2340}.kt-sheet dd{margin:0;font-weight:600;font-size:17px;line-height:1.5}
 .kt-tip{margin:0 0 16px;padding:12px 18px;border-left:5px solid #DB8437;background:#FFF4E6;border-radius:0 10px 10px 0;font-weight:700;font-size:16.5px}
 @media(max-width:900px){.kt-body{grid-template-columns:minmax(0,1fr)}.kt-sheet dl{grid-template-columns:minmax(0,1fr)}.kt-sheet{padding:16px}.kt-sheet h3{font-size:24px}}
+/* 🔎 Case Status Online simulator */
+.cs{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
+.cs-card,.cs-dir{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 24px;min-width:0;overflow:auto;box-shadow:0 12px 30px -22px rgba(20,24,48,.5)}
+.cs-card h2{margin:0 0 6px;font-size:26px;font-weight:800;color:var(--navy-deep)}.cs-card p{margin:0 0 10px;font-size:15.5px;line-height:1.5}
+.cs-rule{font-style:italic;color:#333}.cs-card label{display:block;font-weight:700;margin:4px 0 6px}
+.cs-in{display:flex;gap:10px;flex-wrap:wrap}.cs-in input{flex:0 1 260px;min-width:0;font:600 17px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;padding:11px 12px;border:1.5px solid #8a90a6;border-radius:8px;text-transform:uppercase}
+.cs-in .btn[disabled]{background:#cfd2da;border-color:#cfd2da;color:#4b5064;cursor:not-allowed;box-shadow:none}
+.cs-out{margin:14px 0 8px}.cs-err{padding:12px 16px;border-left:5px solid #B42318;background:#FEF3F2;border-radius:0 10px 10px 0;font-weight:600}
+.cs-res h3{margin:4px 0 8px;font-size:24px;font-weight:800;color:var(--navy-deep)}
+.cs-h{margin:10px 0 12px}.cs-h ol{list-style:none;margin:6px 0 0;padding:0;border-left:3px solid var(--orange)}.cs-h li{padding:4px 0 4px 14px;font-size:15px}.cs-h li span{display:inline-block;min-width:96px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--navy-deep)}
+.cs-note{font-size:13.5px!important;color:#555}
+.cs-dir{display:flex;flex-direction:column;gap:10px}.cs-dh b{display:block;font-size:18px;color:var(--navy-deep)}.cs-dh span{font-size:14px;color:#555}
+.cs-dir input{padding:10px 12px;border:1.5px solid #8a90a6;border-radius:10px;font-size:15px}
+.cs-list{display:flex;flex-direction:column;gap:6px;overflow:auto;min-height:0}
+.cs-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;text-align:left;width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#F7F8FB;font:inherit;color:inherit;cursor:pointer}
+.cs-row:hover{border-color:var(--orange);background:#FFF4E6}.cs-row.off{cursor:default;opacity:.75;background:#fff}.cs-row.off:hover{border-color:var(--line);background:#fff}
+.cs-rn{font:700 14px ui-monospace,Menlo,Consolas,monospace;color:var(--navy-deep);padding-top:2px}.cs-w{font-size:14.5px;line-height:1.4}.cs-w small{display:block;color:#A4470F;font-weight:700;margin-top:2px}
+.cs-none{color:#555}
+@media(max-width:900px){.cs{grid-template-columns:minmax(0,1fr)}.cs-card,.cs-dir{padding:16px}.cs-row{grid-template-columns:minmax(0,1fr)}}
 .fnav:empty{display:none}
 .foot .fnav{margin-bottom:8px}
 .foot .dk-nav .btn{min-height:38px}
@@ -727,7 +746,7 @@ function seal() {
 }
 function backTo() {   // "← Back to …" above every inner page, as in CM / EA-PA
   const h = location.hash.slice(1), m = h.match(/^day-(\d)-/);
-  return m ? [`#day-${m[1]}`, `Back to Day ${m[1]}`] : /^updates/.test(h) ? ['#admin-control', 'Back to Admin'] : ['#overview', 'Back to Dashboard'];
+  return m ? [`#day-${m[1]}`, `Back to Day ${m[1]}`] : /^updates/.test(h) ? ['#admin-control', 'Back to Admin'] : /^case-status/.test(h) ? ['#tools-2', 'Back to Know Your Tools'] : ['#overview', 'Back to Dashboard'];
 }
 // a day's own pages carry "Back to Day N" in their bottom card instead (see flowBar)
 const backPill = () => { if (/^#day-\d-/.test(location.hash)) return ''; const [href, t] = backTo(); return `<a class="backp" href="${href}">← ${t}</a>`; };
@@ -1335,9 +1354,9 @@ const TOOLS = [
     what: "Each day's client file: the intake notes, notices, emails and exhibits you work from in the five Skill Activities.",
     where: '🧪 Practice Lab in the top bar, or Next from the last slide of the deck.', when: 'Every day, after the lesson deck: five Skill Activities on one client file.',
     tip: 'Quote the exhibit, never your memory.'},
-  {icon: '🔎', name: 'USCIS Case Status Online', daily: true, href: 'https://egov.uscis.gov/',
+  {icon: '🔎', name: 'USCIS Case Status Online', daily: true, href: '#case-status',
     what: 'Checks a pending case by its 13-character receipt number (for example IOE, EAC, WAC, LIN, SRC, MSC, NBC).',
-    where: 'egov.uscis.gov, from the receipt number on the Form I-797C.', when: 'Days 2 and 4: logging receipt notices and answering “where is my case?” calls.',
+    where: 'egov.uscis.gov, from the receipt number on the Form I-797C. Practise it here first: the simulator holds the Practice Lab’s fictional cases.', when: 'Days 2 and 4: logging receipt notices and answering “where is my case?” calls.',
     tip: 'Log the receipt number and the date you checked it on the file.'},
   {icon: '📅', name: 'Visa Bulletin', daily: true, href: 'https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html',
     what: "The State Department's monthly chart of which priority dates can move forward, by preference category and country.",
@@ -1399,10 +1418,92 @@ function toolsPage(n) {
   </div></section>`;
 }
 
+/* ---------- 🔎 Case Status Online, simulated: the Practice Lab's fictional cases, searchable by receipt number (#case-status, #case-status-RECEIPT) ---------- */
+const CASES = [
+  {r: 'IOE0999123456', day: 1, form: 'I-130, Petition for Alien Relative', who: 'Daniel Okafor (petitioner) for Samuel Okafor (son, 24)',
+    status: 'Case Was Received and A Receipt Notice Was Sent',
+    text: 'On September 14, 2026, we received your Form I-130, Petition for Alien Relative, Receipt Number IOE0999123456, and sent you the receipt notice that describes how we will process your case. Please follow the instructions in the notice. If you move, go to the change-of-address page to give us your new mailing address.',
+    hist: [['09/14/2026', 'Petition received'], ['09/21/2026', 'Receipt notice (Form I-797C) mailed']],
+    tip: 'Log the receipt number, the received date (09/14/2026, which is also the priority date) and the date you checked on the Okafor file.'},
+  {r: 'LIN0999204511', day: 3, form: 'I-140, Immigrant Petition for Alien Worker (EB-3 Professional)', who: 'Brightline Analytics LLC (petitioner) for Daniel Okafor',
+    status: 'Case Was Approved',
+    text: 'On October 27, 2026, we approved your Form I-140, Immigrant Petition for Alien Worker, Receipt Number LIN0999204511. We sent you an approval notice. Please follow the instructions in the notice.',
+    hist: [['06/02/2026', 'Petition received'], ['06/09/2026', 'Receipt notice mailed'], ['10/27/2026', 'Petition approved; approval notice (Form I-797) mailed']],
+    tip: 'An approved I-140 does not file the I-485s. Daniel’s, Amara’s and Tobi’s I-485s wait for a visa number: take the Visa Bulletin chart to Atty. Alvarez and let her decide.'},
+  {r: 'ZHN0999308817', day: 3, form: 'I-589, Application for Asylum and for Withholding of Removal', who: 'Chidi Okafor (applicant, filed pro se)',
+    status: 'Case Was Referred to Immigration Court',
+    text: 'On November 20, 2026, we referred your Form I-589, Application for Asylum and for Withholding of Removal, Receipt Number ZHN0999308817, to an immigration judge for adjudication in removal proceedings. We mailed you a Notice to Appear (Form I-862). Please follow the instructions in the notice.',
+    hist: [['08/03/2026', 'Application received'], ['09/18/2026', 'Change of address received (Houston to Dallas); case transfer requested'], ['10/06/2026', 'Biometrics appointment missed'], ['10/27/2026', 'Biometrics appointment rescheduled'], ['11/20/2026', 'Referred to immigration court; Notice to Appear (Form I-862) mailed']],
+    tip: 'The case is now before the immigration court. Send the Notice to Appear to Atty. Alvarez the same day and calendar it; do not tell Chidi what the hearing means for him.'},
+  {r: 'IOE0999451207', day: 4, form: 'I-130, Petition for Alien Relative', who: 'Daniel Reyes (petitioner) for Ana Lucia Ferreira (spouse)',
+    status: 'Case Was Received and A Receipt Notice Was Sent',
+    text: 'On December 17, 2026, we received your Form I-130, Petition for Alien Relative, Receipt Number IOE0999451207, and sent you the receipt notice that describes how we will process your case. Please follow the instructions in the notice.',
+    hist: [['12/17/2026', 'Petition received (paper filing)'], ['12/22/2026', 'Receipt notice (Form I-797C) mailed']],
+    tip: 'Email Daniel the receipt number; it is filed together with Ana’s I-485 (IOE0999451208).'},
+  {r: 'IOE0999451208', day: 4, form: 'I-485, Application to Register Permanent Residence or Adjust Status', who: 'Ana Lucia Ferreira (applicant), with Form I-864 from Daniel Reyes',
+    status: 'Biometrics Appointment Was Scheduled',
+    text: 'On December 29, 2026, we scheduled a biometrics appointment for your Form I-485, Application to Register Permanent Residence or Adjust Status, Receipt Number IOE0999451208. We mailed you a biometrics appointment notice with the date, time and location of your appointment. Please follow the instructions in the notice.',
+    hist: [['12/17/2026', 'Application received (filed with Form I-130 and Form I-864)'], ['12/22/2026', 'Receipt notice (Form I-797C) mailed'], ['12/29/2026', 'Biometrics appointment notice mailed: 01/12/2027']],
+    tip: 'Text Ana the appointment in Portuguese, with what to bring. Her question about travelling to Brazil in January goes to Atty. Alvarez.'},
+  {r: 'EAC0999187334', day: 5, form: 'I-765, Application for Employment Authorization', who: 'Tomas Ruiz (applicant)',
+    status: 'Request for Additional Evidence Was Sent',
+    text: 'On December 1, 2026, we sent a request for evidence for your Form I-765, Application for Employment Authorization, Receipt Number EAC0999187334. The request explains what we need and the deadline to respond, February 26, 2027. If we do not receive the evidence by the deadline, we may deny your case. Please follow the instructions in the request.',
+    hist: [['08/11/2026', 'Application received'], ['08/18/2026', 'Receipt notice mailed'], ['12/01/2026', 'Request for evidence mailed; response due 02/26/2027']],
+    tip: 'This is the prior agency notice in the Ruiz file. Put the 02/26/2027 response deadline on the shared calendar today, as Atty. Alvarez asked; she decides what the response says.'},
+];
+const UNFILED = [
+  {day: 1, form: 'I-130 ×3', who: 'Daniel Okafor for Grace (wife), Ruth (married daughter) and Peter (brother)', note: 'Being prepared by the firm: no receipt numbers yet'},
+  {day: 2, form: 'I-130 + I-485 + I-864', who: 'Daniel Whitfield and Ana Lucia Ferreira', note: 'Package being assembled: not filed'},
+  {day: 3, form: 'I-485 ×3', who: 'Daniel, Amara and Tobi Okafor', note: 'Waiting for a visa number: not filed'},
+  {day: 5, form: 'I-130 + I-485', who: 'Ana Ruiz and Tomas Ruiz', note: 'Package in audit: not filed'},
+];
+function caseStatusPage(q) {
+  const row = c => `<button type="button" class="cs-row" data-r="${c.r}"><span class="cs-rn">${c.r}</span><span class="cs-w"><b>${esc(c.form.split(',')[0])}</b> · ${esc(c.who)}<small>Day ${c.day} · ${esc(c.status)}</small></span></button>`;
+  const un = u => `<div class="cs-row off"><span class="cs-rn">— no receipt —</span><span class="cs-w"><b>${esc(u.form)}</b> · ${esc(u.who)}<small>Day ${u.day} · ${esc(u.note)}</small></span></div>`;
+  app.innerHTML = `<section class="band"><div class="wrap stack">${pageHead('Case Status Online', 'Practice simulator · the Practice Lab’s fictional cases')}
+    <div class="cs">
+      <div class="cs-card">
+        <h2>Check Case Status</h2>
+        <p>Use this tool to track the status of an immigration application, petition or request.</p>
+        <p class="cs-rule">The receipt number is a unique 13-character identifier that consists of three letters and 10 numbers. Omit dashes (“-”) when entering a receipt number. <b>When a receipt number is entered, the “Check Status” button will be enabled and you can check the status.</b></p>
+        <form id="csf" autocomplete="off"><label for="csr">Enter a Receipt Number</label>
+          <div class="cs-in"><input id="csr" name="csr" maxlength="20" placeholder="IOE0999123456" spellcheck="false"><button class="btn pri" id="csb" type="submit" disabled>Check Status</button></div></form>
+        <div id="csout" class="cs-out" aria-live="polite"></div>
+        <p class="cs-note">Practice only: these are the course’s fictional client files, not real USCIS records. For a real case, use <a href="https://egov.uscis.gov/" target="_blank" rel="noopener">egov.uscis.gov ↗</a>.</p>
+      </div>
+      <div class="cs-dir">
+        <div class="cs-dh"><b>Practice Lab case directory</b><span>Search by name, form, receipt number or day; pick a case to check it.</span></div>
+        <input id="csq" type="search" placeholder="Search: Okafor, I-485, EAC, Day 4 …" aria-label="Search the practice cases">
+        <div class="cs-list" id="csl"></div>
+      </div>
+    </div></div></section>`;
+  const inp = document.getElementById('csr'), btn = document.getElementById('csb'), out = document.getElementById('csout'), list = document.getElementById('csl'), qi = document.getElementById('csq');
+  const show = raw => {
+    const v = raw.trim().toUpperCase(); let c;
+    if (/-/.test(v)) out.innerHTML = `<div class="cs-err">Omit dashes (“-”) when entering a receipt number.</div>`;
+    else if (!/^[A-Z]{3}[0-9*]{10}$/.test(v.replace(/\s/g, ''))) out.innerHTML = `<div class="cs-err">The receipt number entered is invalid. A receipt number is three letters followed by 10 numbers, as printed on the Form I-797C.</div>`;
+    else if (!(c = CASES.find(x => x.r === v.replace(/\s/g, '')))) out.innerHTML = `<div class="cs-err"><b>No case found for ${esc(v)}.</b> Check every character against the Form I-797C (the letter O and zero, I and one). A case the firm has not filed yet has no receipt number.</div>`;
+    else {
+      out.innerHTML = `<div class="cs-res"><p class="kt-k">${esc(c.form)} · Day ${c.day}</p><h3>${esc(c.status)}</h3><p>${esc(c.text)}</p>
+        <div class="cs-h"><b>Case history</b><ol>${c.hist.map(([d, t]) => `<li><span>${d}</span>${esc(t)}</li>`).join('')}</ol></div>
+        <p class="kt-tip">💡 On the file: ${esc(c.tip)}</p></div>`;
+      history.replaceState(null, '', '#case-status-' + c.r);
+    }
+  };
+  const draw = () => { const t = qi.value.trim().toLowerCase(), hit = s => !t || s.toLowerCase().includes(t);
+    const a = CASES.filter(c => hit(`${c.r} ${c.form} ${c.who} ${c.status} day ${c.day}`)), b = UNFILED.filter(u => hit(`${u.form} ${u.who} ${u.note} day ${u.day}`));
+    list.innerHTML = a.map(row).join('') + b.map(un).join('') || '<p class="cs-none">No practice case matches that search.</p>'; };
+  inp.addEventListener('input', () => { btn.disabled = !inp.value.trim(); });
+  document.getElementById('csf').addEventListener('submit', e => { e.preventDefault(); show(inp.value); });
+  list.addEventListener('click', e => { const b = e.target.closest('.cs-row[data-r]'); if (!b) return; inp.value = b.dataset.r; btn.disabled = false; show(b.dataset.r); });
+  qi.addEventListener('input', draw); draw();
+  if (q) { inp.value = q; btn.disabled = false; show(q); }
+}
+
 /* ---------- router ---------- */
 function route() {
   const h = (location.hash || '#overview').slice(1);
-  app.classList.toggle('fit', /^(overview|practice|checks|admin-control|tools(-\d+)?|day-\d(-slides|-s\d+)?)$/.test(h) || !/^(day-|final|scorecards|updates|practice|checks|admin|tools)/.test(h));
+  app.classList.toggle('fit', /^(overview|practice|checks|admin-control|tools(-\d+)?|case-status(-\w+)?|day-\d(-slides|-s\d+)?)$/.test(h) || !/^(day-|final|scorecards|updates|practice|checks|admin|tools)/.test(h));
   nav(h);
   const m = h.match(/^day-(\d)(?:-(slides|notes|lab|quiz|quiz-tk|s(\d+)|lab-(\d)))?$/);
   const d = m && D.find(x => x.day === +m[1]);
@@ -1421,6 +1522,7 @@ function route() {
   else if (h === 'scorecards') { scorecards(); app.dataset.day = ''; }
   else if (/^updates(-ba|-sources)?$/.test(h)) { updatesPage(); app.dataset.day = ''; const t = h.endsWith('-ba') ? '.ba' : h.endsWith('-sources') ? '.src' : null;
     if (t) { const el = document.querySelector(t); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); } return; } }
+  else if (/^case-status(-[A-Z0-9]+)?$/i.test(h)) { caseStatusPage(h.slice(12)); app.dataset.day = ''; }
   else if (/^tools(-\d+)?$/.test(h)) { toolsPage(+h.split('-')[1] || 1); app.dataset.day = ''; }
   else if (/^admin(-csv|-review|-rank|-rubric|-control)?$/.test(h)) { adminPage(); app.dataset.day = ''; }
   else if (h === 'practice' || h === 'checks') { hub(h); app.dataset.day = ''; }
