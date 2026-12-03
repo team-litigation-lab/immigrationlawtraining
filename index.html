@@ -263,6 +263,10 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;p
 .dk-nav .dots{display:flex;gap:5px;align-items:center;flex:1 1 120px}
 .dk-nav .dots i{width:8px;height:8px;border-radius:50%;background:#D6DAE4}
 .dk-nav .dots i.on{width:12px;height:12px;background:var(--orange)}
+.fdots a{width:10px;height:10px;border-radius:50%;background:#D6DAE4;flex:none}
+.fdots a.past{background:#9AA3B8}.fdots a.on{width:13px;height:13px;background:var(--orange)}.fdots a:hover{background:var(--navy)}
+.fb-nav{margin-top:12px}.btn.off{opacity:.55;cursor:not-allowed}
+.kpl{display:inline-block;margin-top:.6em;font-weight:800;color:var(--navy-deep);text-decoration:none;border-bottom:2px solid var(--orange)}
 .nextup{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;max-width:340px;padding:5px 16px;border-radius:10px;background:#1E2340;border:2px solid var(--orange);color:#fff;text-align:center}
 .nextup small{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#F0C08A}
 .nextup b{font-size:14px;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -640,16 +644,44 @@ function overview() {
   </div></section>`;
 }
 
-/* ---------- day shell (Key Points, Practice Lab, Knowledge Check) ---------- */
-const dayTabs = (d, tab) => { const p = dp(d.day), lp = labPct(d), kb = p.kc?.best;
-  return `<nav class="lc-tabs" aria-label="Day ${d.day}">${[['', 'Lesson Deck', seenPct(d) ? seenPct(d) + '%' : ''], ['notes', 'Key Points', ''], ['lab', 'Practice Lab', lp == null ? '' : lp + '%'], ['quiz', 'Knowledge Check', kb == null ? '' : kb + '%']]
-    .map(([k, l, s]) => `<a href="#day-${d.day}${k ? '-' + k : ''}" ${tab === k ? 'aria-current="page"' : ''}>${l}${s ? `<em>${s}</em>` : ''}</a>`).join('')}</nav>`; };
+/* ---------- the day's flow: one path through the day, as on the other LSH courses ----------
+   Lesson Deck → Skill Activities 01–05 → Knowledge Check → the next day. Every page of the day ends with the same bar
+   (Previous, Roadmap, the steps, NEXT UP, Next) in place of tabs, so Next always goes on to the next step; the deck's
+   last slide leads into the first activity and a passed check into the next day's deck. */
+const firstOpenAct = d => { const p = dp(d.day), i = d.practiceLab.activities.findIndex(a => !p.act[a.id]); return i < 0 ? null : i + 1; };
+function daySteps(d) {
+  const N = d.slides.length, st = [{h: `day-${d.day}-s${N}`, t: 'Lesson Deck', s: `${N} slides · ${seenPct(d)}% seen`}];
+  d.practiceLab.activities.forEach((a, i) => st.push({h: `day-${d.day}-lab-${i + 1}`, t: `Skill Activity ${two(i + 1)} · ${a.title}`, s: 'Practice Lab'}));
+  st.push({h: `day-${d.day}-quiz`, t: 'Knowledge Check', s: `20 questions · ${PASS}% opens the next day`});
+  const nx = D.find(x => x.day === d.day + 1);
+  st.push(nx ? {h: `day-${nx.day}`, t: `Day ${nx.day}: ${nx.title}`, s: 'Next day', lock: !unlocked(nx.day)} : {h: 'final', t: 'Final Assessment', s: '25 questions across all five days'});
+  return st;
+}
+function stepAt(d, h) {
+  const m = h.match(/-lab-(\d)$/);
+  if (m) return +m[1];
+  if (/-quiz(-tk)?$/.test(h)) return d.practiceLab.activities.length + 1;
+  return 0.5;   // Key Points or the Practice Lab overview: between the deck and the first activity
+}
+function flowBar(d) {
+  const st = daySteps(d), at = stepAt(d, location.hash.slice(1)), done = d.practiceLab.activities.length + 1;
+  const prev = st[Math.ceil(at) - 1], next = st[Math.floor(at) + 1];
+  const dots = st.slice(0, -1).map((x, i) => `<a href="#${x.h}" class="${i === at ? 'on' : i < at ? 'past' : ''}" title="${esc(x.t)}" aria-label="${esc(x.t)}"></a>`).join('');
+  return `<div class="dk-nav fb-nav">
+    <a class="btn lt" href="#${prev.h}">← ${at === 1 ? 'Lesson Deck' : 'Previous'}</a>
+    <button class="btn lt" type="button" onclick="openRoadmap(${d.day}, -1)" aria-haspopup="dialog">🗺 Roadmap</button>
+    <div class="dots fdots">${dots}</div>
+    <span class="count">${at >= 1 ? `Step ${Math.round(at) + 1} of ${done + 1}` : `Day ${d.day}`}</span>
+    <div class="nextup"><small>Next up</small><b>${esc(next.t)}</b></div>
+    ${next.lock ? `<span class="btn pri off" aria-disabled="true" title="Pass this Knowledge Check at ${PASS}% to open">🔒 ${esc(next.t.split(':')[0])}</span>` : `<a class="btn pri" href="#${next.h}">${at === done ? (next.h === 'final' ? 'Final Assessment →' : `Day ${d.day + 1} →`) : 'Next →'}</a>`}
+  </div>`;
+}
 function dayShell(d, tab, bandHTML, bodyHTML, bodyClass = '') {
   return `<section class="band"><div class="wrap"><div class="lc">
     ${pageHead(esc(d.title), `Immigration Day ${d.day} · US Immigration Law`)}
-    ${dayTabs(d, tab)}
     ${bandHTML ? `<div class="lc-b">${bandHTML}</div>` : ''}
     <div class="lc-body ${bodyClass}">${bodyHTML}</div>
+    ${flowBar(d)}
   </div></div></section>`;
 }
 function lockedPage(d) {
@@ -679,6 +711,7 @@ function lessonCardSlide(d) {
       <div class="fl o">🎯 Objective</div><p class="obj">${esc(d.objective)}</p>
       <div class="fl o">Process Questions / Key Takeaways</div>
       <ul class="kt">${keys.map(k => `<li>${esc(k)}</li>`).join('')}</ul>
+      <a class="kpl" href="#day-${d.day}-notes">📝 Key Points and glossary →</a>
     </div></div>`;
 }
 /* ---------- 🗺 Roadmap: a pop-up of every day's topics, as on the LSH courses ---------- */
@@ -712,7 +745,7 @@ function deckPage(d, start) {
   const label = k => k === 0 ? 'Lesson Card' : `Slide ${k}: ${d.slides[k - 1].title}`;
   app.innerHTML = `<section class="band"><div class="wrap lc">
     <div class="dk" id="dk">
-      <div class="dk-t"><div class="dk-tr"><h1>${esc(d.title)}</h1>${dayTabs(d, '')}</div><div class="dk-bar"><i id="dkbar"></i></div></div>
+      <div class="dk-t"><div class="dk-tr"><h1>${esc(d.title)}</h1></div><div class="dk-bar"><i id="dkbar"></i></div></div>
       <div class="dk-band" id="dkband"></div>
       <div class="dk-stage" id="dkstage" tabindex="-1"></div>
     </div>
@@ -741,8 +774,9 @@ function deckPage(d, start) {
     $('dkbar').style.width = Math.round(100 * k / N) + '%';
     $('dkcnt').textContent = k === 0 ? `Lesson Card · ${N} slides` : `${k} / ${N}`;
     $('dkprev').disabled = k === 0;
+    const fa = firstOpenAct(d) || 1;
     $('dknext').textContent = k === N ? 'Practice Lab →' : 'Next →';
-    $('dknu').querySelector('b').textContent = k === N ? `Practice Lab: ${d.practiceLab.caseFile.client.split(' (')[0]}` : label(k + 1);
+    $('dknu').querySelector('b').textContent = k === N ? `Skill Activity ${two(fa)} · ${d.practiceLab.activities[fa - 1].title}` : label(k + 1);
     const lo = Math.max(0, Math.min(k - 7, N - 14)), hi = Math.min(N, lo + 14);
     $('dkdots').innerHTML = Array.from({length: hi - lo + 1}, (_, i) => `<i class="${lo + i === k ? 'on' : ''}"></i>`).join('');
     try { history.replaceState(null, '', k === 0 ? `#day-${d.day}` : `#day-${d.day}-s${k}`); } catch (e) {}
@@ -758,7 +792,7 @@ function deckPage(d, start) {
   const ro = new ResizeObserver(() => { if (!document.getElementById('dk')) return ro.disconnect(); if (cur === 0) fitCard(); });
   ro.observe($('dkstage'));
   $('dkprev').onclick = () => show(cur - 1);
-  $('dknext').onclick = () => cur === N ? (location.hash = `day-${d.day}-lab`) : show(cur + 1);
+  $('dknext').onclick = () => cur === N ? (location.hash = `day-${d.day}-lab-${firstOpenAct(d) || 1}`) : show(cur + 1);
   $('dkmap').onclick = () => openRoadmap(d.day, cur);
   const onKey = e => { if (!document.getElementById('dk')) return removeEventListener('keydown', onKey);
     if (e.target.closest && e.target.closest('input,textarea,select')) return;
