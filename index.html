@@ -312,6 +312,7 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;p
 .trv input,.trv textarea{font:15px "League Spartan",sans-serif;padding:7px 9px;border:1px solid var(--line);border-radius:8px;min-height:0;width:100%}
 .trv textarea{height:58px;grid-column:1/-1;resize:vertical}
 .res{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.lc-b .x span.res{display:inline-block;margin:0 0 0 8px;vertical-align:middle;font-size:12px}
 .res.ok{background:#DCFCE7;color:#166534}.res.mid{background:#FEF3C7;color:#92400E}.res.no{background:#E5E7EB;color:#374151}
 details.wk{margin-top:6px}details.wk summary{cursor:pointer;font-weight:700;color:var(--navy)}
 details.wk p{white-space:pre-wrap;font-size:14px;margin:6px 0}
@@ -418,7 +419,7 @@ dl.gl dt{font-weight:700;color:var(--navy-deep)}
 
 <header class="bar">
   <div class="in">
-    <a class="brand" href="#overview"><img src="assets/lsh-logo.png" alt="" width="260" height="160">US Immigration Law Training</a>
+    <a class="brand" href="#overview">US Immigration Law Training</a>
     <nav class="days" id="nav" aria-label="Course"></nav>
   </div>
 </header>
@@ -571,7 +572,7 @@ function seal() {
     <text x="60" y="56" text-anchor="middle" font-family="League Spartan,sans-serif" font-weight="800" font-size="${String(pct).length > 2 ? 20 : 24}" fill="#3A2A05">${pct}%</text>
     <text x="60" y="68" text-anchor="middle" font-family="League Spartan,sans-serif" font-weight="700" font-size="7.5" letter-spacing=".6" fill="#3A2A05">${pct >= 100 ? 'DONE' : 'COMPLETE'}</text></svg>`;
 }
-const pageHead = (title, eyebrow) => `<div class="lc-h">${LOGO}<div class="t"><h1>${title}</h1><div class="sub eyebrow">${eyebrow}</div></div>${seal()}</div>`;
+const pageHead = (title, eyebrow) => `<div class="lc-h">${LOGO}<div class="t"><h1>${title}</h1></div>${seal()}</div>`;
 const ICON = {1: '🗽', 2: '💍', 3: '🛡️', 4: '🗂️', 5: '⚖️'};
 
 /* ---------- dashboard ---------- */
@@ -585,7 +586,7 @@ function overview() {
   const labAll = avg(D.map(labPct).filter(v => v != null));
   app.innerHTML = `<section class="band"><div class="wrap stack">
     <div class="hero">${LOGO}${seal()}
-      <div><span class="eyebrow">US Immigration Law Accelerator</span>
+      <div>
       <h1><span class="spark" aria-hidden="true">✦</span>US Immigration Law Professional Training Workshop<span class="spark" aria-hidden="true">✦</span></h1>
       <p>Five days for immigration legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.</p></div>
       <div class="act"><button class="btn lt" type="button" onclick="openRoadmap(0, -1)">🗺 Roadmap</button>${r ? `<a class="btn pri" href="#day-${r.day}">▶ ${dp(r.day).seen.length ? 'Continue' : 'Start'} Day ${r.day}</a>` : '<a class="btn pri" href="#final">🎓 Final Assessment</a>'}</div>
@@ -657,7 +658,7 @@ function openRoadmap(curDay, curSlide) {
   const back = document.activeElement;
   const w = document.createElement('div'); w.id = 'rm'; w.className = 'rm';
   w.innerHTML = `<div class="rm-c" role="dialog" aria-modal="true" aria-labelledby="rmh">
-    <div class="rm-h"><div><span class="eyebrow">US Immigration Law · five days</span><h2 id="rmh">🗺 Roadmap</h2></div><button class="btn lt" id="rmx">✕ Close</button></div>
+    <div class="rm-h"><div><h2 id="rmh">🗺 Roadmap</h2></div><button class="btn lt" id="rmx">✕ Close</button></div>
     <div class="rm-b">${D.map(d => { const u = unlocked(d.day), p = dp(d.day), kb = p.kc?.best;
       const it = (h, n, t, sm, on) => u ? `<a class="rm-i ${on ? 'on' : ''}" href="#day-${d.day}${h}"><span class="n">${n}</span><span>${esc(t)}${sm ? `<small>${esc(sm)}</small>` : ''}</span></a>` : `<div class="rm-i off"><span class="n">${n}</span><span>${esc(t)}</span></div>`;
       return `<div class="rm-d ${d.day === curDay ? 'cur' : ''}"><div class="rm-dh"><b>Day ${d.day}</b>${u ? (kb != null ? chip(kb) : '') : '<span class="pill lock">🔒 Locked</span>'}<span>${esc(d.title)}</span></div>
@@ -1051,7 +1052,7 @@ async function scorecards() {
   const sysTable = `<div class="wp"><div class="lbl k">Grading systems and graders</div><p style="margin-top:0">Knowledge Checks and Skill Activity tasks are graded automatically. Takeaways and work notes are graded by the AI Grader against a rubric and the case file. Your trainer adds a Trainer Review for each day. The overall is the average of the systems with a score; you are <b>Ready</b> at ${READY}% or more with all five days passed.</p><div class="tbl"><table><thead><tr><th>Grading system</th><th>What it counts</th></tr></thead><tbody>${SYS.map(([, t, x]) => `<tr><td><b>${t}</b></td><td style="white-space:normal">${x}</td></tr>`).join('')}</tbody></table></div>${legend}</div>`;
   if (!RT.trainer) {
     const ms = systems(P);
-    head(`<div class="x"><b>Your Scorecard · ${ms.overall == null ? '–' : ms.overall + '%'} ${resChip(ms.result)}</b><span>${RT.db && RT.uid ? 'Saved to the course and visible to your trainer.' : 'Saved in this browser. Open the course from its shared link to send scores to your trainer.'}</span></div>
+    head(`<div class="x"><b>Your Scorecard · ${ms.overall == null ? "–" : ms.overall + "%"}${resChip(ms.result)}</b><span>${RT.db && RT.uid ? 'Saved to the course and visible to your trainer.' : 'Saved in this browser. Open the course from its shared link to send scores to your trainer.'}</span></div>
       <label class="toolbar" style="color:var(--navy);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase">Batch ID <input id="batch" value="${esc(P.batch || '')}" maxlength="24" placeholder="e.g. IMM-2026-12"></label>`,
       personDetail(P, 'Your scores') + sysTable);
     const b = document.getElementById('batch'); let bt; b.oninput = () => { clearTimeout(bt); bt = setTimeout(() => { P.batch = b.value.trim(); save(); }, 600); };
