@@ -28,7 +28,7 @@
 :root[data-theme="dark"]{color-scheme:dark;--page:#141728;--veil:rgba(20,23,40,.80);--foot:#E4E6F0}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--page);color:var(--ink);font:500 16px/1.5 "League Spartan",-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;position:relative}
+body{margin:0;background:var(--page);color:var(--ink);font:500 16px/1.5 "League Spartan",-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.015em;overflow-x:clip;position:relative}
 body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--veil),var(--veil)),url(assets/bg-office.webp) right bottom/cover no-repeat}
 a{color:var(--orange-deep)}
 button,input,select,textarea{font-family:inherit}
@@ -91,6 +91,7 @@ nav.days a .lk{width:12px;height:12px;opacity:.75}
 .tools span{display:block;color:#E4E6F0;font-size:15.5px;font-weight:500}
 .tools .btn{background:transparent;color:#fff;border:2px solid #fff;min-width:130px}
 .tools .btn:hover{background:rgba(255,255,255,.12)}
+.tools .btn.pri{background:linear-gradient(180deg,#FBD06B,#F0B43C);color:var(--navy-deep);border-color:#e0a43a}
 
 /* day cards (Case Flow card format) */
 .daygrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
@@ -99,6 +100,7 @@ span.main{display:block;text-align:center}
 button.main{border:0;width:100%;cursor:pointer;font-family:inherit}
 .dcard{display:flex;flex-direction:column;background:linear-gradient(#fff,#fff) padding-box,var(--frame) border-box;border:6px solid transparent;border-radius:22px;overflow:hidden;box-shadow:0 16px 30px -16px rgba(30,35,64,.45),0 4px 10px -6px rgba(30,35,64,.2);transition:transform .16s ease,box-shadow .2s ease}
 .dcard:hover{transform:translateY(-3px);box-shadow:0 22px 38px -18px rgba(30,35,64,.55),0 0 0 1px rgba(56,189,248,.38)}
+.dcard>.icon:first-child{margin-top:16px}
 .dcard .kick{padding:18px 12px 0;text-align:center;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick)}
 .dcard .icon{display:block;text-align:center;font-size:30px;line-height:1;margin:22px 0 14px}
 .dcard .theme{margin:0 14px;padding:8px 10px;min-height:62px;display:grid;place-items:center;text-align:center;background:#E9EBEF;border:2px solid #0F2148;border-radius:10px;color:#0F2148;font-size:17px;font-weight:800;line-height:1.2}
@@ -261,7 +263,7 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;p
 .lr{display:flex;align-items:center;gap:.75em;padding:.42em .8em;border-radius:.75em;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none}
 .lr:hover{border-color:#F0C08A;background:rgba(255,255,255,.11)}
 .lr .n{flex:none;font-size:1.4em;font-weight:800;color:var(--orange);font-variant-numeric:tabular-nums;min-width:1.3em}
-.lr .tt{flex:1;min-width:0;font-size:1.25em;font-weight:800;line-height:1.18}
+.lr .tt{flex:1;min-width:0;font-size:1.25em;font-weight:800;line-height:1.18;letter-spacing:.03em}
 .lr .lp{flex:none;padding:.4em .9em;border-radius:999px;background:#4A5170;color:#fff;font-size:.8em;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .lr .lp.as{background:#8A5A1F}
 .lr .chip{flex:none;font-size:.85em}
@@ -384,6 +386,20 @@ dl.gl dt,dl.gl dd{margin:0;padding:8px 6px;border-bottom:1px solid var(--line);f
 dl.gl dt{font-weight:700;color:var(--navy-deep)}
 .stack{display:grid;gap:14px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+/* 🧰 Know Your Tools (CM's kt-page) */
+.kt-deck{flex:1;min-height:0;display:flex;flex-direction:column;background:linear-gradient(135deg,#1F2440,#2B3158 60%,#353C68);border-radius:20px;padding:18px 22px;color:#fff}
+.kt-head h2{margin:0;font-size:30px;font-weight:800;color:#F6C08F}.kt-head p{margin:4px 0 14px;font-size:16px;font-weight:600;color:#E3E7F1}
+.kt-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(260px,380px) minmax(0,1fr);gap:18px}
+.kt-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px;overflow:auto}
+.kt-list a{display:flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);color:#fff;border-radius:10px;padding:7px 12px;font-weight:800;font-size:15.5px;text-decoration:none}
+.kt-list a>span{font-size:18px}.kt-list a.on{background:#F6C08F;color:#141A2E;border-color:#F6C08F}.kt-list em{font-style:normal;margin-left:auto}
+.kt-sheet{background:#fff;color:#141A2E;border-radius:16px;padding:20px 28px;overflow:auto;min-width:0}
+.kt-k{margin:0;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#A4470F}
+.kt-sheet h3{margin:6px 0 14px;font-size:30px;font-weight:800;color:#1E2340}
+.kt-sheet dl{display:grid;grid-template-columns:200px minmax(0,1fr);gap:10px 20px;margin:0 0 16px}
+.kt-sheet dt{font-weight:800;font-size:17px;color:#1E2340}.kt-sheet dd{margin:0;font-weight:600;font-size:17px;line-height:1.5}
+.kt-tip{margin:0 0 16px;padding:12px 18px;border-left:5px solid #DB8437;background:#FFF4E6;border-radius:0 10px 10px 0;font-weight:700;font-size:16.5px}
+@media(max-width:900px){.kt-body{grid-template-columns:minmax(0,1fr)}.kt-sheet dl{grid-template-columns:minmax(0,1fr)}.kt-sheet{padding:16px}.kt-sheet h3{font-size:24px}}
 .fnav:empty{display:none}
 .foot .fnav{margin-bottom:8px}
 .foot .dk-nav .btn{min-height:38px}
@@ -420,6 +436,8 @@ body.has-fnav .foot{padding-top:10px;padding-bottom:6px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dcard{transition:none}}
 /* ONE SCREEN FITS ALL (laptops and up, as on the LSH courses): the window never scrolls. The top bar and footer keep their
    place and <main> takes the height between them. The dashboard and the lesson deck fit it exactly; longer pages scroll inside it. */
+@media(min-width:1001px) and (min-height:480px) and (max-height:740px){body.has-fnav main.fit .dcard .icon{display:none}}
+@media(min-width:1001px) and (min-height:480px) and (max-height:760px){body.has-fnav main.fit .hero p,body.has-fnav main.fit .tools .tx span,body.has-fnav .foot>.wrap:last-child{display:none}body.has-fnav main.fit .hero .logo{width:80px}}
 @media(min-width:1001px) and (min-height:480px){
   html,body{height:100%;overflow:hidden}
   body{display:flex;flex-direction:column}
@@ -472,6 +490,14 @@ body.has-fnav .foot{padding-top:10px;padding-bottom:6px}
   main.fit .adm .kt-card{min-height:0;padding:10px 24px}
   main.fit .adm .kt-card .ic{font-size:34px}
   main.fit .adm .statband{padding:6px}
+  body.has-fnav main.fit .wrap.stack{gap:8px}
+  body.has-fnav main.fit .hero{padding-block:6px}
+  body.has-fnav main.fit .tools{padding-block:6px}
+  body.has-fnav main.fit .statband{padding:6px;gap:8px}
+  body.has-fnav main.fit .st{padding:4px 12px}
+  body.has-fnav main.fit .st .num{font-size:clamp(15px,2.1vh,20px)}
+  body.has-fnav .foot .dk-nav{padding:6px 10px}
+  body.has-fnav .foot .dk-nav .btn{min-height:34px;padding-block:6px}
   main.fit .dk-band{padding:6px 14px;font-size:clamp(13px,1.8vh,15.5px)}
 }
 
@@ -667,7 +693,7 @@ function hub(kind) {
   const isLab = kind === 'practice';
   const cards = D.map(d => { const p = dp(d.day), u = unlocked(d.day), L = d.practiceLab, kb = p.kc?.best, lp = labPct(d);
     const done = isLab ? Object.keys(p.act).length : null;
-    return `<div class="dcard"><div class="kick">Immigration Day ${d.day}</div><span class="icon" aria-hidden="true">${isLab ? '🧪' : '✅'}</span>
+    return `<div class="dcard" aria-label="Day ${d.day}"><span class="icon" aria-hidden="true">${isLab ? '🧪' : '✅'}</span>
       <div class="theme">${esc(isLab ? L.caseFile.client.split(' (')[0] + ' file' : d.title)}</div>
       <div class="kcl">${!u ? `🔒 Pass the Day ${d.day - 1} Knowledge Check to open` : isLab ? `Skill Activities <b>${done}/5</b> done${lp != null ? ` · <b>${lp}%</b>` : ''}` : kb == null ? `20 questions · ${PASS}% to pass` : `Best <b>${kb}%</b> ${kb >= PASS ? '✓ passed' : `· ${PASS}% to pass`} · ${p.kc.attempts} attempt${p.kc.attempts > 1 ? 's' : ''}`}</div>
       <a class="main ${u ? '' : 'off'}" href="#day-${d.day}-${isLab ? 'lab' : 'quiz'}" ${u ? '' : 'aria-disabled="true" tabindex="-1"'}>${!u ? 'Locked' : isLab ? (done ? 'Continue' : 'Start') : (kb == null ? 'Start' : kb >= PASS ? 'Review' : 'Retake')}</a>
@@ -681,6 +707,7 @@ function hub(kind) {
       ? `<div class="st"><span class="num">${s.act ?? 0}%</span><span class="lbl">Skill Activities average</span></div><div class="st"><span class="num">${D.reduce((a, d) => a + Object.keys(dp(d.day).act).length, 0)} / 25</span><span class="lbl">Activities done</span></div><div class="st"><span class="num">5</span><span class="lbl">Client files</span></div>`
       : `<div class="st"><span class="num">${s.kc ?? 0}%</span><span class="lbl">Knowledge Check average</span></div><div class="st"><span class="num">${s.passed} / ${D.length}</span><span class="lbl">Days passed</span></div><div class="st"><span class="num">${s.tk ?? 0}%</span><span class="lbl">Takeaways average</span></div><a class="st hot" href="#final"><span class="num">${P.final?.best ?? 0}%</span><span class="lbl">🎓 Final Assessment<em>25 questions · open it here</em></span></a>`}
       <a class="st" href="#scorecards"><span class="num">${s.overall ?? 0}%</span><span class="lbl">My Score Card</span></a></div>
+    ${homeBar()}
   </div></section>`;
 }
 
@@ -713,6 +740,19 @@ function resumeTarget() {
   for (const d of D) { if (!unlocked(d.day)) break; const p = dp(d.day); if ((p.kc?.best ?? -1) < PASS) return d; }
   return null;
 }
+// the footer card on the pages that show the day cards: 🗺 Roadmap and ▶ Start / Continue the day you're on
+function homeBar() {
+  const r = resumeTarget(), word = r ? (dp(r.day).seen.length || dp(r.day).kc ? 'Continue' : 'Start') : '';
+  const done = D.filter(d => (dp(d.day).kc?.best ?? -1) >= PASS).length;
+  return `<div class="dk-nav home-nav">
+    <button class="btn lt" type="button" onclick="openRoadmap(0, -1)" aria-haspopup="dialog">🗺 Roadmap</button>
+    <a class="btn lt" href="#tools">🧰 Know Your Tools</a>
+    <div class="dots fdots">${D.map(d => `<a href="#day-${d.day}" class="${r && d.day === r.day ? 'on' : (dp(d.day).kc?.best ?? -1) >= PASS ? 'past' : ''}" title="Day ${d.day}: ${esc(d.title)}" aria-label="Day ${d.day}"></a>`).join('')}</div>
+    <span class="count">${done} of ${D.length} days passed</span>
+    <div class="nextup"><small>Next up</small><b>${r ? `Day ${r.day}: ${esc(r.title)}` : 'Final Assessment'}</b></div>
+    ${r ? `<a class="btn pri" href="#day-${r.day}">▶ ${word} Day ${r.day}</a>` : '<a class="btn pri" href="#final">🎓 Final Assessment</a>'}
+  </div>`;
+}
 function overview() {
   const s = systems(P), pct = Math.round(100 * s.passed / D.length), r = resumeTarget();
   const labAll = avg(D.map(labPct).filter(v => v != null));
@@ -722,12 +762,11 @@ function overview() {
       <span class="track">LSH Immigration Law Track</span>
       <h1><span class="spark" aria-hidden="true">✦</span>US Immigration Law Professional Training Workshop<span class="spark" aria-hidden="true">✦</span></h1>
       <p>Five days for immigration legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.</p></div>
-      <div class="act"><button class="btn lt" type="button" onclick="openRoadmap(0, -1)">🗺 Roadmap</button>${r ? `<a class="btn pri" href="#day-${r.day}">▶ ${dp(r.day).seen.length ? 'Continue' : 'Start'} Day ${r.day}</a>` : '<a class="btn pri" href="#final">🎓 Final Assessment</a>'}</div>
     </div>
-    <div class="tools"><span class="ic" aria-hidden="true">📜</span><div class="tx"><b>Reviewed Against Current Law</b><span>${nRev()} slides were revised in the original deck design as of ${esc(C.reviewedOn || '')}, with sources for every change.</span></div><a class="btn" href="#updates">Review</a></div>
+    <div class="tools"><span class="ic" aria-hidden="true">🧰</span><div class="tx"><b>Know Your Tools</b><span>Every tool the course uses, and the four to open every time you log in.</span></div><a class="btn ${ktSeen() ? '' : 'pri'}" href="#tools">${ktSeen() ? 'Review' : 'Start'}</a></div>
     <div class="daygrid">${D.map(d => { const p = dp(d.day), u = unlocked(d.day), kb = p.kc?.best, passed = kb != null && kb >= PASS;
       const word = !u ? 'Locked' : passed ? 'Review' : p.seen.length || kb != null ? 'Continue' : 'Start';
-      return `<div class="dcard"><div class="kick">Immigration Day ${d.day}</div><span class="icon" aria-hidden="true">${ICON[d.day] || '📘'}</span>
+      return `<div class="dcard" aria-label="Day ${d.day}"><span class="icon" aria-hidden="true">${ICON[d.day] || '📘'}</span>
         <div class="theme">${esc(d.title)}</div>
         <div class="kcl">${!u ? `🔒 Pass the Day ${d.day - 1} Knowledge Check to open` : kb == null ? `Knowledge Check · ${PASS}% to pass` : `Knowledge Check <b>${kb}%</b> ${passed ? '✓ passed' : `· ${PASS}% to pass`}`}</div>
         <a class="main ${u ? '' : 'off'}" href="#day-${d.day}" ${u ? '' : 'aria-disabled="true" tabindex="-1"'}>${word}</a>
@@ -741,6 +780,7 @@ function overview() {
       <div class="st"><span class="num">${P.final?.best ?? 0}%</span><span class="lbl">Final Assessment<em>Best attempt</em></span></div>
       <a class="st hot" href="#scorecards"><span class="num">${s.overall ?? 0}%</span><span class="lbl">My Score Card<em>Your overall, the same one trainers see</em></span></a>
     </div>
+    ${homeBar()}
   </div></section>`;
 }
 
@@ -1289,10 +1329,80 @@ function updatesPage() {
   <div class="lc-body wide"><div class="stack">${D.map(d => `<div class="wp"><div class="lbl k">Day ${d.day} · ${esc(d.title)}</div>${(d.updates || []).map(u => `<div class="upd"><span class="tag ${tagOf(u.kind)}">${esc(kindLabel(u.kind))}</span><b>${esc(u.title)}</b><span class="sl">${u.slides.length > 1 ? 'Slides' : 'Slide'} ${u.slides.map(n => `<a href="#day-${d.day}-s${n}">${n}</a>`).join(', ')}</span><p>${esc(u.text)}</p>${baHTML(d, u)}${u.sources.length ? `<div class="src">Sources: ${u.sources.map(x => /^https:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>` : esc(x.label)).join('')}</div>` : ''}</div>`).join('') || '<p>No revisions.</p>'}</div>`).join('')}</div></div></div></div></section>`;
 }
 
+/* ---------- 🧰 Know Your Tools, as in CM: every tool the course uses, one at a time (#tools-1 … #tools-N) ---------- */
+const TOOLS = [
+  {icon: '📁', name: 'Client Case File (Practice Lab)', daily: true, href: () => '#' + adminNext('lab'),
+    what: "Each day's client file: the intake notes, notices, emails and exhibits you work from in the five Skill Activities.",
+    where: '🧪 Practice Lab in the top bar, or Next from the last slide of the deck.', when: 'Every day, after the lesson deck: five Skill Activities on one client file.',
+    tip: 'Quote the exhibit, never your memory.'},
+  {icon: '🔎', name: 'USCIS Case Status Online', daily: true, href: 'https://egov.uscis.gov/',
+    what: 'Checks a pending case by its 13-character receipt number (for example IOE, EAC, WAC, LIN, SRC, MSC, NBC).',
+    where: 'egov.uscis.gov, from the receipt number on the Form I-797C.', when: 'Days 2 and 4: logging receipt notices and answering “where is my case?” calls.',
+    tip: 'Log the receipt number and the date you checked it on the file.'},
+  {icon: '📅', name: 'Visa Bulletin', daily: true, href: 'https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html',
+    what: "The State Department's monthly chart of which priority dates can move forward, by preference category and country.",
+    where: 'travel.state.gov → Visa Bulletin; compare the client’s priority date with the chart for their category and country.', when: 'Days 1–4: family and employment preference cases and priority-date monitoring.',
+    tip: 'Report what the chart shows; whether to file is the attorney’s call.'},
+  {icon: '💵', name: 'USCIS Fee Schedule (Form G-1055)', daily: true, href: 'https://www.uscis.gov/g-1055',
+    what: 'The current filing fee for every USCIS form, including paper versus online fees and fee exemptions.',
+    where: 'uscis.gov/g-1055, checked on the day the package goes out.', when: 'Days 1–3: preparing filing packages and payment.',
+    tip: 'Fees change: check G-1055 for every package, never an old checklist.'},
+  {icon: '📋', name: 'USCIS Forms', href: 'https://www.uscis.gov/forms/all-forms',
+    what: 'The official form editions, instructions and filing addresses for every USCIS form.',
+    where: 'uscis.gov/forms; open the form’s own page for its edition date and where to file.', when: 'Days 1 and 4: packages, checklists and form questions.',
+    tip: 'Confirm the edition date is accepted before anything is signed.'},
+  {icon: '⏱', name: 'USCIS Processing Times', href: 'https://egov.uscis.gov/processing-times/',
+    what: 'How long each form is taking at each office or service center.',
+    where: 'egov.uscis.gov/processing-times, by form, category and office.', when: 'Days 3 and 5: timelines for clients and case follow-ups.',
+    tip: 'Give the client the published range, never a promise.'},
+  {icon: '🌐', name: 'CEAC (NVC and consular processing)', href: 'https://ceac.state.gov/ceac/',
+    what: "The State Department's Consular Electronic Application Center: NVC case status, the DS-260 and civil documents for immigrant visas abroad.",
+    where: 'ceac.state.gov, with the NVC case number and invoice ID.', when: 'Days 1–2: consular processing after an approved I-130.',
+    tip: 'Every NVC step happens in the client’s own CEAC account: never share log-ins by email.'},
+  {icon: '🤖', name: 'AI Grader', href: () => '#' + adminNext('lab'),
+    what: 'Grades your work notes and Takeaways against the answer key and rubric, with strengths, gaps and one thing to try next.',
+    where: 'At the end of each Skill Activity, and on the Knowledge Check’s Takeaways.', when: 'Every day.',
+    tip: 'Write the note for the attorney: facts, what you did, what needs a decision.'},
+  {icon: '🏅', name: 'Scorecard', href: '#scorecards',
+    what: 'Your scores across every grading system, the same overall your trainer sees.',
+    where: '🏅 Scorecard in the top bar.', when: 'Any time; Ready at 80% or more with all five days passed.',
+    tip: 'Retake the Knowledge Check: your best attempt counts.'},
+  {icon: '📜', name: 'Revision Log', href: '#updates',
+    what: 'Every slide revised against current law, before and after, with its sources.',
+    where: 'Admin → Admin Master Control → Revision Log.', when: 'Before each new cohort, and whenever a rule looks different from what you remember.',
+    tip: 'Re-check the linked source before relying on a number.'},
+];
+const ktSeen = () => { try { return localStorage.getItem('imm_knowtools_done') === '1'; } catch (e) { return false; } };
+function toolsPage(n) {
+  const N = TOOLS.length, k = Math.max(1, Math.min(N, n || 1)), t = TOOLS[k - 1], href = typeof t.href === 'function' ? t.href() : t.href, ext = /^https:/.test(href);
+  if (k === N) { try { localStorage.setItem('imm_knowtools_done', '1'); } catch (e) {} }
+  app.innerHTML = `<section class="band"><div class="wrap stack">${backPill()}<div class="kt-deck">
+    <div class="kt-head"><h2>🧰 Know Your Tools</h2><p>Every tool the course uses, one at a time. Open each one as you go, and keep the four marked 🔔 open every time you log in.</p></div>
+    <div class="kt-body">
+      <ol class="kt-list">${TOOLS.map((x, i) => `<li><a href="#tools-${i + 1}" class="${i + 1 === k ? 'on' : ''}"><span>${x.icon}</span>${esc(x.name)}${x.daily ? ' <em title="Open it every time you log in">🔔</em>' : ''}</a></li>`).join('')}</ol>
+      <section class="kt-sheet">
+        <p class="kt-k">Tool ${k} of ${N}${t.daily ? ' · 🔔 open it every time you log in' : ''}</p>
+        <h3>${t.icon} ${esc(t.name)}</h3>
+        <dl><dt>What it is</dt><dd>${esc(t.what)}</dd><dt>Where to find it</dt><dd>${esc(t.where)}</dd><dt>When the course uses it</dt><dd>${esc(t.when)}</dd></dl>
+        <p class="kt-tip">💡 ${esc(t.tip)}</p>
+        <a class="btn pri" href="${href}" ${ext ? 'target="_blank" rel="noopener"' : ''}>Open ${esc(t.name.replace(/ \(.*\)$/, ''))}${ext ? ' ↗' : ' →'}</a>
+      </section>
+    </div></div>
+    <div class="dk-nav">
+      <a class="btn lt ${k === 1 ? 'off' : ''}" href="#tools-${Math.max(1, k - 1)}" ${k === 1 ? 'aria-disabled="true"' : ''}>← Previous</a>
+      <button class="btn lt" type="button" onclick="openRoadmap(0, -1)" aria-haspopup="dialog">🗺 Roadmap</button>
+      <div class="dots fdots">${TOOLS.map((x, i) => `<a href="#tools-${i + 1}" class="${i + 1 === k ? 'on' : i + 1 < k ? 'past' : ''}" aria-label="${esc(x.name)}"></a>`).join('')}</div>
+      <span class="count">Tool ${k} of ${N}</span>
+      <div class="nextup"><small>Next up</small><b>${k < N ? esc(TOOLS[k].name) : 'Day 1: ' + esc(D[0].title)}</b></div>
+      ${k < N ? `<a class="btn pri" href="#tools-${k + 1}">Next tool →</a>` : `<a class="btn pri" href="#${(resumeTarget() || D[0]) ? 'day-' + (resumeTarget() || D[0]).day : 'overview'}">✅ Start the course →</a>`}
+    </div>
+  </div></section>`;
+}
+
 /* ---------- router ---------- */
 function route() {
   const h = (location.hash || '#overview').slice(1);
-  app.classList.toggle('fit', /^(overview|practice|checks|admin-control|day-\d(-slides|-s\d+)?)$/.test(h) || !/^(day-|final|scorecards|updates|practice|checks|admin)/.test(h));
+  app.classList.toggle('fit', /^(overview|practice|checks|admin-control|tools(-\d+)?|day-\d(-slides|-s\d+)?)$/.test(h) || !/^(day-|final|scorecards|updates|practice|checks|admin|tools)/.test(h));
   nav(h);
   const m = h.match(/^day-(\d)(?:-(slides|notes|lab|quiz|quiz-tk|s(\d+)|lab-(\d)))?$/);
   const d = m && D.find(x => x.day === +m[1]);
@@ -1311,6 +1421,7 @@ function route() {
   else if (h === 'scorecards') { scorecards(); app.dataset.day = ''; }
   else if (/^updates(-ba|-sources)?$/.test(h)) { updatesPage(); app.dataset.day = ''; const t = h.endsWith('-ba') ? '.ba' : h.endsWith('-sources') ? '.src' : null;
     if (t) { const el = document.querySelector(t); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); } return; } }
+  else if (/^tools(-\d+)?$/.test(h)) { toolsPage(+h.split('-')[1] || 1); app.dataset.day = ''; }
   else if (/^admin(-csv|-review|-rank|-rubric|-control)?$/.test(h)) { adminPage(); app.dataset.day = ''; }
   else if (h === 'practice' || h === 'checks') { hub(h); app.dataset.day = ''; }
   else { overview(); app.dataset.day = ''; }
