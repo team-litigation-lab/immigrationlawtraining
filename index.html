@@ -372,6 +372,7 @@ details.wk p{white-space:pre-wrap;font-size:14px;margin:6px 0}
 .upd .tag.err{background:var(--r);color:#fff}.upd .tag.note{background:#0F2148;color:#FDBA74}
 .upd b{font-size:17px;color:var(--navy-deep)}
 .upd p{margin:6px 0 4px;font-size:15px}
+.flash{animation:flash 1.6s ease-out 1}@keyframes flash{0%,40%{box-shadow:0 0 0 4px var(--orange);border-radius:8px}100%{box-shadow:0 0 0 0 transparent}}
 .upd .src{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
 .upd .sl{font-size:14px;color:var(--ink-soft);margin-left:6px}
 .ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
@@ -556,10 +557,10 @@ const labPct = d => avg(Object.values(dp(d.day).act).map(a => a.score));
 /* ---------- top bar: the LSH course pattern (logo and course name, then the course's sections) ---------- */
 function nav(h) {
   const r = resumeTarget() || D[0];
-  const on = k => ({lessons: /^day-\d(-s\d+|-slides|-notes)?$/.test(h), practice: h === 'practice' || /^day-\d-lab/.test(h), checks: h === 'checks' || h === 'final' || /^day-\d-quiz/.test(h), admin: h === 'admin' || h === 'updates'})[k] ?? h === k;
+  const on = k => ({lessons: /^day-\d(-s\d+|-slides|-notes)?$/.test(h), practice: h === 'practice' || /^day-\d-lab/.test(h), checks: h === 'checks' || h === 'final' || /^day-\d-quiz/.test(h), admin: h === 'admin' || /^updates/.test(h)})[k] ?? h === k;
   const items = [['overview', '📊 Dashboard', '#overview'], ['lessons', '📘 Lessons', '#day-' + r.day], ['practice', '🧪 Practice Lab', '#practice'], ['checks', '✅ Knowledge Checks', '#checks'], ['admin', '🛠 Admin', '#admin']];
   document.getElementById('nav').innerHTML = items.map(([k, t, href]) => `<a href="${href}" ${on(k) ? 'aria-current="page"' : ''}>${t}</a>`).join('') +
-    `<a class="sc" href="#scorecards" ${h === 'scorecards' ? 'aria-current="page"' : ''}>🏅 Scorecards</a>`;
+    `<a class="sc" href="#scorecards" ${/^scorecards/.test(h) ? 'aria-current="page"' : ''}>🏅 Scorecards</a>`;
 }
 
 /* ---------- Admin: the trainer's tools in one place ---------- */
@@ -569,15 +570,21 @@ async function graderStatus() {
   try { const j = await (await fetch(new URL('api/grade/status', location.href))).json(); return j.configured ? {on: true, txt: 'Claude is connected through the Worker'} : {on: false, txt: 'Add the ANTHROPIC_API_KEY Worker secret in Cloudflare'}; }
   catch (e) { return {on: false, txt: 'The grader could not be reached'}; }
 }
+// where Admin's quick links land: the next open Skill Activity, or the Takeaways of the first day not yet passed
+function adminNext(kind) {
+  const d = resumeTarget() || D.filter(x => unlocked(x.day)).pop() || D[0];
+  return kind === 'lab' ? `day-${d.day}-lab-${firstOpenAct(d) || 1}` : `day-${d.day}-quiz-tk`;
+}
+const backAdmin = '<a class="btn lt" href="#admin">← Admin</a>';
 function adminPage() {
   const nRows = RT.rows.filter(r => r.summary).length;
   const row = (icon, title, sub, links, btn) => `<div class="kt-card"><span class="ic" aria-hidden="true">${icon}</span><div class="tx"><b>${title}</b><small>${sub}</small></div><div class="lk">${links}</div>${btn}</div>`;
   app.innerHTML = `<section class="band"><div class="wrap stack">
     ${pageHead('Admin', 'Trainer tools')}
     <div class="adm-rows">
-      ${row('🏅', 'Trainee Scorecards', RT.trainer ? `Every trainee in one sheet, with AI Grader, Trainer Review and Result · <b>${nRows}</b> so far` : 'Trainers see every trainee here: six grading systems, Trainer Review and the result.', `<a href="#scorecards">⬇ Download .csv</a><a href="#scorecards">📐 Trainer Review</a>`, `<a class="go" href="#scorecards">Open</a>`)}
-      ${row('🤖', 'Autograders', `<span id="gstat">Checking the grader…</span>`, `<a href="#practice">🧪 Practice Lab</a><a href="#checks">✍ Takeaways</a>`, `<span class="go" id="gbtn">Checking…</span>`)}
-      ${row('📜', 'Revision Log', `<b>${nRev()}</b> slides revised against current law, each with its sources.`, `<a href="#updates">Before / after</a><a href="#updates">Sources</a>`, `<a class="go" href="#updates">Review</a>`)}
+      ${row('🏅', 'Trainee Scorecards', RT.trainer ? `Every trainee in one sheet, with AI Grader, Trainer Review and Result · <b>${nRows}</b> so far` : 'Trainers see every trainee here: six grading systems, Trainer Review and the result.', RT.trainer ? `<a href="#scorecards-csv">⬇ Download .csv</a><a href="#scorecards-review">📐 Trainer Review</a>` : `<a href="#scorecards">🏅 My Scorecard</a>`, `<a class="go" href="#scorecards">Open</a>`)}
+      ${row('🤖', 'Autograders', `<span id="gstat">Checking the grader…</span>`, `<a href="#${adminNext('lab')}">🧪 Practice Lab</a><a href="#${adminNext('tk')}">✍ Takeaways</a>`, `<span class="go" id="gbtn">Checking…</span>`)}
+      ${row('📜', 'Revision Log', `<b>${nRev()}</b> slides revised against current law, each with its sources.`, `<a href="#updates-ba">Before / after</a><a href="#updates-sources">Sources</a>`, `<a class="go" href="#updates">Review</a>`)}
       ${row('🗺', 'Roadmap', 'Every day\'s sections, Skill Activities and Knowledge Checks in one view.', `<a href="#overview">📊 Dashboard</a><a href="#final">🎓 Final</a>`, `<button type="button" class="go" id="admrm">Open</button>`)}
     </div>
     <div class="statband"><a class="st" href="#scorecards"><span class="num">${RT.trainer ? nRows : '–'}</span><span class="lbl">Trainees with scores</span></a><div class="st"><span class="num">6</span><span class="lbl">Grading systems</span></div><div class="st"><span class="num">${D.length * 5}</span><span class="lbl">AI-graded work notes</span></div><div class="st"><span class="num">${D.length * 2}</span><span class="lbl">AI-graded Takeaways</span></div><a class="st" href="#updates"><span class="num">${nRev()}</span><span class="lbl">Slides revised</span></a></div>
@@ -1150,7 +1157,7 @@ function wireReviews(id) {
 }
 async function scorecards() {
   if (!RT.trainer && RT.db && RT.uid) await loadMyReview();
-  if (location.hash !== '#scorecards') return;
+  if (!/^#scorecards(-csv|-review)?$/.test(location.hash)) return;
   const head = (band, body) => { app.innerHTML = `<section class="band"><div class="wrap"><div class="lc">${pageHead(`Scorecards`, `US Immigration Law · grading systems`)}<div class="lc-b">${band}</div><div class="lc-body wide"><div class="stack">${body}</div></div></div></div></section>`; };
   const legend = `<div class="legend"><span class="chip t-g">85%+</span><span class="chip t-a">70–84%</span><span class="chip t-r">Under 70%</span><span>The overall is the average of the grading systems that have a score, so each counts the same.</span></div>`;
   const sysTable = `<div class="wp"><div class="lbl k">Grading systems and graders</div><p style="margin-top:0">Knowledge Checks and Skill Activity tasks are graded automatically. Takeaways and work notes are graded by the AI Grader against a rubric and the case file. Your trainer adds a Trainer Review for each day. The overall is the average of the systems with a score; you are <b>Ready</b> at ${READY}% or more with all five days passed.</p><div class="tbl"><table><thead><tr><th>Grading system</th><th>What it counts</th></tr></thead><tbody>${SYS.map(([, t, x]) => `<tr><td><b>${t}</b></td><td style="white-space:normal">${x}</td></tr>`).join('')}</tbody></table></div>${legend}</div>`;
@@ -1165,7 +1172,7 @@ async function scorecards() {
   const rows = RT.rows.filter(r => r.summary).map(r => ({...r, sys: systems(r.state || {days: {}}, RT.rev[r.id] || null)}));
   const ids = rows.map(r => r.id).filter(id => !(id in RT.names));
   if (ids.length && RT.user?.profiles) { try { const ps = await RT.user.profiles(ids); ids.forEach(id => RT.names[id] = ps[id]?.name || ''); } catch (e) {} }
-  if (location.hash !== '#scorecards') return;
+  if (!/^#scorecards(-csv|-review)?$/.test(location.hash)) return;
   const nm = r => RT.names[r.id] || (r.id === RT.uid ? 'You' : 'Trainee ' + r.id.slice(-4));
   const batches = [...new Set(rows.map(r => r.batch || ''))].sort();
   const list = rows.filter(r => !scBatch || (r.batch || '') === scBatch);
@@ -1174,7 +1181,7 @@ async function scorecards() {
   const cols = [['name', 'Trainee'], ['batch', 'Batch'], ...D.map(d => ['d' + d.day, 'KC D' + d.day]), ['kc', 'Knowledge Checks'], ['tk', 'Takeaways'], ['act', 'Skill Activities'], ['aig', 'AI Grader'], ['tr', 'Trainer'], ['final', 'Final'], ['overall', 'Overall'], ['passed', 'Days passed'], ['result', 'Result']];
   const sel = list.find(r => r.id === scSel);
   head(`<div class="x"><b>Every trainee in one sheet</b><span>${rows.length} trainee${rows.length === 1 ? '' : 's'} · updates live as they work. Click a trainee for the detail.</span></div>
-    <div class="toolbar"><select id="bsel" aria-label="Batch"><option value="">All batches</option>${batches.map(b => `<option value="${esc(b)}" ${b === scBatch ? 'selected' : ''}>${esc(b || 'No batch')}</option>`).join('')}</select><button class="btn pri" id="csv">Download .csv</button></div>`,
+    <div class="toolbar"><select id="bsel" aria-label="Batch"><option value="">All batches</option>${batches.map(b => `<option value="${esc(b)}" ${b === scBatch ? 'selected' : ''}>${esc(b || 'No batch')}</option>`).join('')}</select><button class="btn pri" id="csv">Download .csv</button>${backAdmin}</div>`,
     `<div class="wp"><div class="tbl"><table><thead><tr>${cols.map(([k, l]) => `<th class="${k === 'name' || k === 'batch' ? '' : 'c'}"><button data-k="${k}">${l}${scSort.k === k ? (scSort.dir > 0 ? ' ▲' : ' ▼') : ''}</button></th>`).join('')}</tr></thead>
     <tbody>${list.map(r => { const s = {...r.sys, days: r.summary.days}; return `<tr class="rw ${r.id === scSel ? 'on' : ''}" data-id="${esc(r.id)}" tabindex="0"><td><b>${esc(nm(r))}</b></td><td>${esc(r.batch || '–')}</td>${D.map((d, i) => `<td class="c">${chip(s.days?.[i] ?? null)}</td>`).join('')}<td class="c">${chip(s.kc)}</td><td class="c">${chip(s.tk)}</td><td class="c">${chip(s.act)}</td><td class="c">${chip(s.aig)}</td><td class="c">${chip(s.tr)}</td><td class="c">${chip(s.final)}</td><td class="c">${chip(s.overall)}</td><td class="c">${s.passed}/${D.length}</td><td class="c">${resChip(s.result)}</td></tr>`; }).join('') || `<tr><td colspan="${cols.length}" style="white-space:normal">No trainee scores yet. Trainees appear here once they open the course from its shared link and start working. Share it with them as Contributors so their scores can save.</td></tr>`}</tbody></table></div>${legend}</div>
     ${sel ? `<div class="wp"><div class="lbl k">Trainer Review · ${esc(nm(sel))}</div><p style="margin:0">Score each day's work 0–100 and leave a note. It counts as the Trainer Review grading system and the trainee sees it on their Scorecard.</p></div>` + personDetail(sel.state || {days: {}}, nm(sel), RT.rev[sel.id] || null, sel.id) : ''}${sysTable}`);
@@ -1182,6 +1189,11 @@ async function scorecards() {
   document.querySelectorAll('.tbl th button[data-k]').forEach(b => b.onclick = () => { const k = b.dataset.k; scSort = {k, dir: scSort.k === k ? -scSort.dir : (k === 'name' || k === 'batch' ? 1 : -1)}; scorecards(); });
   document.querySelectorAll('tr.rw').forEach(tr => { const f = () => { scSel = scSel === tr.dataset.id ? null : tr.dataset.id; scorecards(); }; tr.onclick = f; tr.onkeydown = e => { if (e.key === 'Enter') f(); }; });
   document.getElementById('bsel').onchange = e => { scBatch = e.target.value; scorecards(); };
+  const sub = location.hash.slice(12);
+  if (sub) { history.replaceState(null, '', '#scorecards'); const cv = document.getElementById('csv');
+    if (sub === 'csv') { cv.focus(); setTimeout(() => cv.click(), 0); }
+    else if (sub === 'review' && !sel && list[0]) { scSel = list[0].id; scorecards(); setTimeout(() => document.querySelector('.trv')?.scrollIntoView({block: 'start'}), 50); return; }
+    else document.querySelector('.tbl')?.scrollIntoView({block: 'start'}); }
   document.getElementById('csv').onclick = async () => {
     const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
     const lines = [cols.map(c => q(c[1])).join(','), ...list.map(r => { const s = r.sys; return [nm(r), r.batch || '', ...D.map((d, i) => r.summary.days?.[i] ?? ''), s.kc ?? '', s.tk ?? '', s.act ?? '', s.aig ?? '', s.tr ?? '', s.final ?? '', s.overall ?? '', `${s.passed}/${D.length}`, s.result].map(q).join(','); })];
@@ -1195,7 +1207,7 @@ const kindLabel = k => ({'Outdated': 'Rule updated', 'Slide error': 'Error corre
 const baHTML = (d, u) => u.slides.map(n => `<div class="ba"><figure><img src="assets/slides/original/day${d.day}/${n}.webp" alt="Original slide ${n}" loading="lazy"><figcaption><b>Before</b> · original slide ${n}</figcaption></figure><figure><a href="#day-${d.day}-s${n}"><img src="${img(d.day, n)}" alt="Revised slide ${n}" loading="lazy"></a><figcaption><b>After</b> · revised slide ${n}</figcaption></figure></div>`).join('');
 function updatesPage() {
   app.innerHTML = `<section class="band"><div class="wrap"><div class="lc">${pageHead(`Revision Log`, `Reviewed against current law · ${esc(C.reviewedOn || '')}`)}
-  <div class="lc-b"><div class="x"><b>${nRev()} slides revised in the original deck design</b><span>Only the wording changed; the originals are archived in the course files. Re-check the linked sources before each new cohort.</span></div></div>
+  <div class="lc-b"><div class="x"><b>${nRev()} slides revised in the original deck design</b><span>Only the wording changed; the originals are archived in the course files. Re-check the linked sources before each new cohort.</span></div><div class="toolbar"><a class="btn lt" href="#updates-ba">Before / after</a><a class="btn lt" href="#updates-sources">Sources</a>${backAdmin}</div></div>
   <div class="lc-body wide"><div class="stack">${D.map(d => `<div class="wp"><div class="lbl k">Day ${d.day} · ${esc(d.title)}</div>${(d.updates || []).map(u => `<div class="upd"><span class="tag ${tagOf(u.kind)}">${esc(kindLabel(u.kind))}</span><b>${esc(u.title)}</b><span class="sl">${u.slides.length > 1 ? 'Slides' : 'Slide'} ${u.slides.map(n => `<a href="#day-${d.day}-s${n}">${n}</a>`).join(', ')}</span><p>${esc(u.text)}</p>${baHTML(d, u)}${u.sources.length ? `<div class="src">Sources: ${u.sources.map(x => /^https:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>` : esc(x.label)).join('')}</div>` : ''}</div>`).join('') || '<p>No revisions.</p>'}</div>`).join('')}</div></div></div></div></section>`;
 }
 
@@ -1217,8 +1229,9 @@ function route() {
     else if (t === 'quiz') quizPage(d);
     else if (t === 'quiz-tk') { quizPage(d, true); return; }
   } else if (h === 'final') { finalPage(); app.dataset.day = ''; }
-  else if (h === 'scorecards') { scorecards(); app.dataset.day = ''; }
-  else if (h === 'updates') { updatesPage(); app.dataset.day = ''; }
+  else if (/^scorecards(-csv|-review)?$/.test(h)) { scorecards(); app.dataset.day = ''; }
+  else if (/^updates(-ba|-sources)?$/.test(h)) { updatesPage(); app.dataset.day = ''; const t = h.endsWith('-ba') ? '.ba' : h.endsWith('-sources') ? '.src' : null;
+    if (t) { const el = document.querySelector(t); if (el) { el.scrollIntoView({block: 'center'}); el.classList.add('flash'); } return; } }
   else if (h === 'admin') { adminPage(); app.dataset.day = ''; }
   else if (h === 'practice' || h === 'checks') { hub(h); app.dataset.day = ''; }
   else { overview(); app.dataset.day = ''; }
