@@ -38,6 +38,27 @@ The page computes the total from those four scores. The result shows a coach's n
 
 Scores are saved in the browser. When the course is opened as a published artifact, they also sync to its shared database. In `scorecards`, each trainee writes only their own record, and only trainers can read the whole collection. In `reviews`, only trainers write, and each trainee can read only their own review. Trainees must be shared as **Contributors** for their scores to save there.
 
+## Autograders (Claude)
+
+Every written answer is graded by Claude: each Skill Activity's work note and each Knowledge Check Takeaway. The prompts, rubrics and scoring live in one file, `grading.js`, used by both graders:
+- **On the deployed site:** the page sends the answer to the Worker's `POST /api/grade` (`worker/index.js`).
+  - The Worker reads the rubric, case file and answer key from `data/course.js`, so the endpoint grades this course's work and nothing else.
+  - It calls Claude through the official Anthropic SDK: model `claude-opus-5-5` (the `ANTHROPIC_MODEL` var), effort `medium`, a JSON schema for the answer, and server-side fallbacks if the model declines.
+  - The page works out the total from the four dimension scores.
+- **In the published Claude page:** Claude grades inside the page itself, with the same prompts.
+- **Auto-grade:** if the grader is busy, the work is kept as handed in and sent again automatically while the trainee has the course open. Retries back off at 1 minute, 10 minutes, 1 hour, then every 6 hours, with at most 6 failed tries a day. A retry uses none of the trainee's 3 attempts.
+- **No grader available:** the trainee self-assesses against the answer key.
+
+**Setup (one time):** add the Anthropic API key as a Worker secret named `ANTHROPIC_API_KEY`, either in Cloudflare → Workers & Pages → immigrationlawtraining → Settings → Variables and Secrets, or with:
+
+```bash
+npx wrangler secret put ANTHROPIC_API_KEY
+```
+
+`GET /api/grade/status` reports whether the key is set; it never returns the key. Each browser address is limited to 60 gradings an hour.
+
+**Checks:** `npm install`, then `npm run check` (syntax plus `wrangler deploy --dry-run`).
+
 ## Run
 Open `index.html` in a browser. To serve it instead, run `python3 -m http.server` and visit http://localhost:8000. No build step is needed to view.
 

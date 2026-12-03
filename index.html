@@ -429,6 +429,7 @@ dl.gl dt{font-weight:700;color:var(--navy-deep)}
 <footer class="band foot"><div class="wrap">Legal Support Help · US Immigration Law Training. Scores save to your scorecard as you work. Lab case files use fictional clients for practice.</div></footer>
 
 <script src="data/course.js"></script>
+<script src="grading.js"></script>
 <script>
 {
 const C = window.COURSE || {days: []};
@@ -821,15 +822,77 @@ function activity(d, k) {
 }
 
 
+/* ---------- the autograders: one way in, whichever grader answers ----------
+   aiGrade(kind, d, id, answer) asks, in order: Claude inside the published course page (the sample capability), then
+   this site's Worker (POST /api/grade, worker/index.js), with the same prompts and rubrics (grading.js). It resolves
+   {ok: true, result} or {ok: false, code}: "unavailable" (no grader here at all: the trainee self-assesses) or "retry"
+   (the grader is busy or the answer came back incomplete: the work is kept as pending and graded automatically). */
+const GRADER_URL = /^https?:$/.test(location.protocol) ? new URL('api/grade', location.href).href : null;
+async function aiGrade(kind, d, id, answer) {
+  let sample = null; try { sample = await window.claude?.use?.('sample'); } catch (e) {}
+  if (sample?.json) {
+    const a = kind === 'note' && d.practiceLab.activities.find(x => x.id === id), t = kind === 'takeaway' && d.takeaways[id];
+    const prompt = a ? GR.notePrompt(d.practiceLab, a, answer, dp(d.day).act[id]?.score ?? null) : GR.takeawayPrompt(t, answer);
+    try {
+      const g = await sample.json(prompt + '\nReturn the JSON object only.', {modelTier: 'default', cache: false});
+      const r = kind === 'note' ? GR.cleanNote(g) : GR.cleanTakeaway(g);
+      return r ? {ok: true, result: r} : {ok: false, code: 'retry'};
+    } catch (e) { if (e?.code === 'not_granted') return {ok: false, code: 'unavailable'}; return {ok: false, code: 'retry'}; }
+  }
+  if (!GRADER_URL) return {ok: false, code: 'unavailable'};
+  try {
+    const res = await fetch(GRADER_URL, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({kind, day: d.day, id, answer, taskScore: kind === 'note' ? dp(d.day).act[id]?.score ?? null : undefined})});
+    const j = await res.json().catch(() => null);
+    if (j?.ok && j.result) return {ok: true, result: j.result};
+    if (!j || j.error === 'not_configured' || res.status === 404 || res.status === 405) return {ok: false, code: 'unavailable'};
+    return {ok: false, code: j.retry ? 'retry' : 'unavailable'};
+  } catch (e) { return {ok: false, code: 'retry'}; }
+}
+const applyNote = (rec, r) => { Object.assign(rec, r, {by: 'ai', tries: (rec.tries || 0) + 1, at: new Date().toISOString()}); delete rec.pending; save(); };
+const applyTk = (p, i, ans, r) => { p.tk[i] = {score: r.score, met: r.met, answer: ans, feedback: r.feedback, by: 'ai', at: new Date().toISOString()}; save(); };
+
+/* Auto-grade: work handed in whose grading didn't come back is sent again by itself, on the trainee's page: a while after
+   the course loads, when they come back to the tab and on a minute's tick, with backoff from the last failure (1 minute,
+   10 minutes, 1 hour, then every 6 hours) and at most 6 failed tries a day. A retry uses none of the trainee's attempts;
+   the grade that comes back is the attempt they handed in. */
+const BACKOFF = [1, 10, 60, 360].map(m => m * 60000), MAX_FAILS_DAY = 6;
+let autoBusy = false;
+function pendingItems() {
+  const out = [];
+  D.forEach(d => { const x = P.days[d.day]; if (!x) return;
+    Object.entries(x.aig || {}).forEach(([id, r]) => { if (r.pending && r.draft && !r.done && (r.tries || 0) < MAX_TRIES) out.push({kind: 'note', d, id, rec: r, answer: r.draft}); });
+    Object.entries(x.tk || {}).forEach(([i, r]) => { if (r.pending && r.answer) out.push({kind: 'takeaway', d, id: +i, rec: r, answer: r.answer}); }); });
+  return out;
+}
+async function autoGrade() {
+  if (autoBusy || RT.trainer || document.hidden) return;
+  const now = Date.now(), today = new Date().toDateString();
+  P.auto ||= {day: today, fails: 0}; if (P.auto.day !== today) P.auto = {day: today, fails: 0};
+  if (P.auto.fails >= MAX_FAILS_DAY) return;
+  const due = pendingItems().find(x => now - Date.parse(x.rec.pending.at || 0) >= BACKOFF[Math.min(x.rec.pending.n || 0, BACKOFF.length - 1)]);
+  if (!due) return;
+  autoBusy = true;
+  const g = await aiGrade(due.kind, due.d, due.id, due.answer);
+  autoBusy = false;
+  if (g.ok) {
+    if (due.kind === 'note') applyNote(due.rec, g.result); else applyTk(dp(due.d.day), due.id, due.answer, g.result);
+    const h = location.hash.slice(1);
+    if (due.kind === 'note' && document.getElementById('aig') && h === `day-${due.d.day}-lab-${due.d.practiceLab.activities.findIndex(a => a.id === due.id) + 1}`) drawGrader(due.d, due.d.practiceLab.activities.find(a => a.id === due.id));
+    else if (due.kind === 'takeaway' && /^day-\d-quiz/.test(h) && +h[4] === due.d.day) route();
+    setTimeout(autoGrade, 2000);
+  } else if (g.code === 'retry') { due.rec.pending = {at: new Date().toISOString(), n: (due.rec.pending.n || 0) + 1}; P.auto.fails++; save(); }
+}
+setTimeout(autoGrade, 8000); setInterval(autoGrade, 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(autoGrade, 1500); });
+
 /* ---------- AI Grader: each Skill Activity's written work note ----------
    The trainee writes the note they would leave on the file for the attorney. The grader is handed the activity's brief,
    exhibits and every task's correct answer and explanation as its answer key, and scores four weighted dimensions;
    the page works out the total. Three graded attempts, the latest counts. The answer key opens once no attempt is left
    or the trainee chooses "I'm done", so it can't be copied into a resubmission. Saved on the trainee's record
    (days[n].aig[activityId]) with their other scores, so the trainer sees it on the Scorecard. */
-const DIMS = [['accuracy', 'Accuracy', 35, 'Facts, dates, forms and categories match the file and the answer key'], ['completeness', 'Completeness', 30, 'Covers what every task in the activity required'], ['scope', 'Scope and escalation', 20, "Stays within a legal assistant's role and flags legal judgment for the attorney"], ['writing', 'File-ready writing', 15, 'Clear, organized, professional, ready to go on the file']];
+const GR = window.LSH_GRADING, DIMS = GR.DIMS, keyAnswer = GR.keyAnswer;
 const tierOf = v => v >= 85 ? 'Strong work' : v >= 70 ? 'Meets the standard' : 'Needs another pass';
-const keyAnswer = t => t.type === 'order' ? t.items.map((x, i) => `${i + 1}. ${x}`).join('  ') : t.type === 'multi' ? t.answer.map(i => t.options[i]).join('; ') : t.options[t.answer];
 const aigBusy = {};
 function answerKeyHTML(d, a) {
   return `<div class="key"><div class="lbl k">Answer key</div><ol>${a.tasks.map(t => `<li><b>${esc(keyAnswer(t))}</b><br>${esc(t.explanation)}${ref(d.day, t.slideRef)}</li>`).join('')}</ol></div>`;
@@ -851,7 +914,7 @@ function drawGrader(d, a) {
   box.innerHTML = `<div class="aig-h"><b>AI Grader · Work Note</b>${r.score != null ? chip(r.score) : ''}<span class="pill">${closed ? 'Closed' : `${left} of ${MAX_TRIES} attempts left`}</span></div>
     <p style="margin:0">Write the note you would leave on the ${esc(L.caseFile.client)} file for Atty. Alvarez: what you checked, what you found for each task, and what needs her decision. 4 to 10 sentences. The AI Grader scores it against the case file.${taskDone ? '' : ' Submit the tasks above first for the best result.'}</p>
     <textarea id="aigta" aria-label="Your work note" placeholder="Work note: ..." ${closed || aigBusy[a.id] ? 'disabled' : ''}>${esc(r.draft || '')}</textarea>
-    <div class="ctl">${closed ? '' : `<button class="btn pri" id="aiggo" ${aigBusy[a.id] ? 'disabled' : ''}>${aigBusy[a.id] ? 'Grading…' : r.score != null ? `Resubmit to AI Grader` : 'Submit to AI Grader'}</button>${r.score != null ? `<button class="btn lt" id="aigdone">I'm done · show the answer key</button>` : ''}`}<span id="aigmsg" style="color:var(--ink-soft)"></span></div>
+    <div class="ctl">${closed ? '' : `<button class="btn pri" id="aiggo" ${aigBusy[a.id] ? 'disabled' : ''}>${aigBusy[a.id] ? 'Grading…' : r.score != null ? `Resubmit to AI Grader` : 'Submit to AI Grader'}</button>${r.score != null ? `<button class="btn lt" id="aigdone">I'm done · show the answer key</button>` : ''}`}<span id="aigmsg" style="color:var(--ink-soft)">${r.pending && !aigBusy[a.id] ? 'Handed in. The grader is busy, so it will grade this automatically. No attempt is used until it does.' : ''}</span></div>
     ${r.score != null ? resultHTML(r) : ''}${closed ? answerKeyHTML(d, a) : ''}`;
   const ta = document.getElementById('aigta'); let t;
   ta.oninput = () => { clearTimeout(t); t = setTimeout(() => { (p.aig[a.id] ||= {tries: 0}).draft = ta.value; save(); }, 700); };
@@ -861,47 +924,16 @@ function drawGrader(d, a) {
   if (go) go.onclick = () => gradeNote(d, a, ta.value.trim());
 }
 async function gradeNote(d, a, note) {
-  const msg = document.getElementById('aigmsg'), p = dp(d.day), L = d.practiceLab;
+  const msg = document.getElementById('aigmsg'), p = dp(d.day);
   if (note.split(/\s+/).length < 25) { msg.textContent = 'Write at least a few full sentences (25 words or more) first.'; return; }
-  const rec = (p.aig[a.id] ||= {tries: 0}); rec.draft = note; save();
+  const rec = (p.aig[a.id] ||= {tries: 0}); rec.draft = note; delete rec.pending; save();
   aigBusy[a.id] = true; drawGrader(d, a);
-  let g = null, why = '';
-  let sample = null; try { sample = await window.claude?.use?.('sample'); } catch (e) {}
-  if (sample?.json) {
-    try {
-      g = await sample.json(`You are the AI Grader for a US immigration law firm's legal assistant training. Grade the trainee's work note for one Skill Activity against the answer key below. A legal assistant must not give legal advice or make legal decisions: a note that does loses Scope points, and flagging those items for the attorney earns them. Grade only what the note says; be fair and specific.
-Case file: ${L.caseFile.client}, ${L.caseFile.matter}. ${L.caseFile.summary}
-Trainee's role: ${L.role}. Atty. Maya Alvarez supervises and makes every legal call.
-Activity: ${a.title}
-Brief: ${a.brief}
-${(a.exhibits || []).map(x => `${x.label}:\n${String(x.content).slice(0, 1800)}`).join('\n\n')}
-Answer key (the correct result of each task):
-${a.tasks.map((t, i) => `${i + 1}. ${t.prompt}\n   Correct: ${keyAnswer(t)}\n   Why: ${t.explanation}`).join('\n')}
-The trainee's score on the auto-graded tasks: ${p.act[a.id] ? p.act[a.id].score + '%' : 'not submitted yet'}.
-Trainee's work note: """${note.slice(0, 4000)}"""
-Score each dimension 0-100:
-- accuracy (35%): ${DIMS[0][3]}
-- completeness (30%): ${DIMS[1][3]}
-- scope (20%): ${DIMS[2][3]}
-- writing (15%): ${DIMS[3][3]}
-Return JSON only: {"dims":{"accuracy":0,"completeness":0,"scope":0,"writing":0},"summary":"coach's note to the trainee, 2 sentences","strengths":["up to 3 short points"],"gaps":[{"what":"what happened","why":"why it matters on a real file","fix":"how to fix it"}],"next":"one thing to try next time"}`, {modelTier: 'default', cache: false});
-    } catch (e) { why = e?.code === 'rate_limited' ? 'The grading service is busy right now. Wait a minute and try again.' : e?.code === 'not_granted' ? 'AI grading was not allowed in this browser.' : 'The AI Grader could not be reached.'; g = null; }
-  }
+  const g = await aiGrade('note', d, a.id, note);
   aigBusy[a.id] = false;
-  const ok = g && g.dims && DIMS.every(([k]) => fin(+g.dims[k]));
-  if (ok) {
-    const dims = {}; DIMS.forEach(([k]) => dims[k] = Math.max(0, Math.min(100, Math.round(+g.dims[k]))));
-    const sc = Math.round(DIMS.reduce((x, [k, , w]) => x + dims[k] * w, 0) / 100);
-    const arr = (v, n) => (Array.isArray(v) ? v : []).slice(0, n);
-    Object.assign(rec, {score: sc, dims, by: 'ai', tries: (rec.tries || 0) + 1, at: new Date().toISOString(),
-      summary: String(g.summary || '').slice(0, 500), strengths: arr(g.strengths, 3).map(x => String(x).slice(0, 240)),
-      gaps: arr(g.gaps, 4).filter(x => x && x.what).map(x => ({what: String(x.what).slice(0, 240), why: String(x.why || '').slice(0, 300), fix: String(x.fix || '').slice(0, 300)})), next: String(g.next || '').slice(0, 300)});
-    save(); drawGrader(d, a); return;
-  }
+  if (g.ok) { applyNote(rec, g.result); drawGrader(d, a); return; }
+  if (g.code === 'retry') { rec.pending = {at: new Date().toISOString(), n: 0}; save(); drawGrader(d, a); return; }
   drawGrader(d, a);
-  const m = document.getElementById('aigmsg');
-  if (sample?.json) { m.textContent = (why || 'The grade came back incomplete.') + ' Your note is saved and no attempt was used.'; return; }
-  // no AI here: mark the note against the answer key yourself
+  // no AI grader here: mark the note against the answer key yourself
   const box = document.getElementById('aig');
   box.insertAdjacentHTML('beforeend', `<div class="fb"><b>AI grading isn't available here.</b> Mark your note against the answer key: tick each task your note gets right.<div class="rub">${a.tasks.map(t => `<label><input type="checkbox"> ${esc(keyAnswer(t))}</label>`).join('')}</div><button class="btn pri" style="margin-top:6px" id="aigself">Save my self-assessment</button></div>`);
   document.getElementById('aigself').onclick = () => { const rb = [...box.querySelectorAll('.rub input')], n = rb.filter(x => x.checked).length;
@@ -968,9 +1000,9 @@ function quizPage(d, focusTk) {
 function takeawaysHTML(d) {
   const p = dp(d.day);
   return `<div class="lbl k">Takeaways · written answers</div><p style="margin-top:0">Answer in 2 to 5 sentences. Claude grades each answer against the rubric. If AI grading is unavailable, you mark your answer against the model answer.</p>` +
-    d.takeaways.map((t, i) => { const r = p.tk[i]; return `<div class="q" data-t="${i}"><div class="qn"><span>Takeaway ${i + 1}</span>${r ? chip(r.score) : ''}</div><div class="p">${esc(t.prompt)}</div>
+    d.takeaways.map((t, i) => { const r = p.tk[i]; return `<div class="q" data-t="${i}"><div class="qn"><span>Takeaway ${i + 1}</span>${r && r.score != null ? chip(r.score) : ''}</div><div class="p">${esc(t.prompt)}</div>
       <textarea aria-label="Your answer to takeaway ${i + 1}" placeholder="Write your answer here.">${esc(r?.answer || '')}</textarea>
-      <div class="ctl" style="margin-top:8px"><button class="btn pri tkgo">${r ? 'Re-grade my answer' : 'Submit for grading'}</button></div><div class="out">${r?.feedback ? `<div class="fb ${r.score >= 70 ? 'ok' : 'no'}"><b>${r.by === 'ai' ? 'AI feedback' : 'Self-assessed'}:</b> ${esc(r.feedback)}</div>` : ''}</div></div>`; }).join('');
+      <div class="ctl" style="margin-top:8px"><button class="btn pri tkgo">${r ? 'Re-grade my answer' : 'Submit for grading'}</button></div><div class="out">${r?.pending ? '<div class="fb">Handed in. The grader is busy, so it will grade this automatically.</div>' : r?.feedback ? `<div class="fb ${r.score >= 70 ? 'ok' : 'no'}"><b>${r.by === 'ai' ? 'AI feedback' : 'Self-assessed'}:</b> ${esc(r.feedback)}</div>` : ''}</div></div>`; }).join('');
 }
 function wireTakeaways(d) {
   const p = dp(d.day);
@@ -980,22 +1012,15 @@ function wireTakeaways(d) {
       const ans = ta.value.trim();
       if (ans.length < 20) { out.innerHTML = '<div class="fb">Write at least a sentence or two first.</div>'; return; }
       btn.disabled = true; out.innerHTML = '<div class="fb">Grading…</div>';
-      let g = null;
-      try {
-        const sample = await window.claude?.use?.('sample');
-        if (sample?.json) g = await sample.json(`You are grading a written answer from a trainee legal assistant at a US immigration law firm. Grade ONLY against the rubric. A legal assistant must never give legal advice; an answer that does should lose credit.
-Question: ${t.prompt}
-Rubric points: ${t.rubric.map((x, k) => `(${k + 1}) ${x}`).join(' ')}
-Model answer (for reference): ${t.modelAnswer}
-Trainee answer: """${ans.slice(0, 2500)}"""
-Return JSON only: {"met":[true or false for each rubric point, in order],"score":integer 0-100 reflecting how well the rubric is met,"feedback":"2 sentences to the trainee: what was done well and what is missing"}`, {modelTier: 'quick', cache: false});
-      } catch (e) { g = null; }
-      if (g && typeof g.score === 'number') {
-        const sc = Math.max(0, Math.min(100, Math.round(g.score)));
-        p.tk[i] = {score: sc, answer: ans, feedback: String(g.feedback || '').slice(0, 600), by: 'ai', at: new Date().toISOString()}; save();
+      const g = await aiGrade('takeaway', d, i, ans);
+      if (g.ok) {
+        applyTk(p, i, ans, g.result); const sc = p.tk[i].score;
         out.innerHTML = `<div class="fb ${sc >= 70 ? 'ok' : 'no'}"><b>AI feedback · ${sc}%:</b> ${esc(p.tk[i].feedback)}<div style="margin-top:6px"><b>Model answer:</b> ${esc(t.modelAnswer)}</div></div>`;
         box.querySelector('.qn').innerHTML = `<span>Takeaway ${i + 1}</span>${chip(sc)}`;
         btn.disabled = false; btn.textContent = 'Re-grade my answer';
+      } else if (g.code === 'retry') {
+        p.tk[i] = {...(p.tk[i] || {}), answer: ans, pending: {at: new Date().toISOString(), n: 0}}; save();
+        out.innerHTML = '<div class="fb">Handed in. The grader is busy, so it will grade this automatically.</div>'; btn.disabled = false;
       } else {
         out.innerHTML = `<div class="fb"><b>Model answer</b><p style="margin:4px 0 8px">${esc(t.modelAnswer)}</p><b>Tick each point your answer covers</b><div class="rub">${t.rubric.map(r => `<label><input type="checkbox"> ${esc(r)}</label>`).join('')}</div><button class="btn pri" style="margin-top:6px">Save my self-assessment</button></div>`;
         out.querySelector('button').onclick = () => { const rb = [...out.querySelectorAll('.rub input')]; const n = rb.filter(x => x.checked).length, sc = Math.round(100 * n / rb.length); p.tk[i] = {score: sc, answer: ans, feedback: `${n} of ${rb.length} rubric points covered.`, by: 'self', at: new Date().toISOString()}; save(); box.querySelector('.qn').innerHTML = `<span>Takeaway ${i + 1}</span>${chip(sc)}`; out.innerHTML = `<div class="fb ${sc >= 70 ? 'ok' : 'no'}"><b>Self-assessed · ${sc}%</b></div>`; btn.disabled = false; };
