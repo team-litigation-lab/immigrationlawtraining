@@ -282,6 +282,7 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;p
 .fdots a{width:10px;height:10px;border-radius:50%;background:#D6DAE4;flex:none}
 .fdots a.past{background:#9AA3B8}.fdots a.on{width:13px;height:13px;background:var(--orange)}.fdots a:hover{background:var(--navy)}
 .fb-nav{margin-top:12px}.btn.off{opacity:.55;cursor:not-allowed}
+@media(max-width:600px){.nph{display:none}}
 .kpl{display:inline-block;margin-top:.6em;font-weight:800;color:var(--navy-deep);text-decoration:none;border-bottom:2px solid var(--orange)}
 .nextup{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;max-width:340px;padding:5px 16px;border-radius:10px;background:#1E2340;border:2px solid var(--orange);color:#fff;text-align:center}
 .nextup small{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#F0C08A}
@@ -695,7 +696,8 @@ function backTo() {   // "← Back to …" above every inner page, as in CM / EA
   const h = location.hash.slice(1), m = h.match(/^day-(\d)-/);
   return m ? [`#day-${m[1]}`, `Back to Day ${m[1]}`] : /^updates/.test(h) ? ['#admin-control', 'Back to Admin'] : ['#overview', 'Back to Dashboard'];
 }
-const backPill = () => { const [href, t] = backTo(); return `<a class="backp" href="${href}">← ${t}</a>`; };
+// a day's own pages carry "Back to Day N" in their bottom card instead (see flowBar)
+const backPill = () => { if (/^#day-\d-/.test(location.hash)) return ''; const [href, t] = backTo(); return `<a class="backp" href="${href}">← ${t}</a>`; };
 const pageHead = (title, eyebrow) => `${backPill()}<div class="lc-h">${LOGO}<div class="t"><span class="track">${eyebrow ? eyebrow : 'LSH Immigration Law Track'}</span><h1>${title}</h1></div>${seal()}</div>`;
 const ICON = {1: '🗽', 2: '💍', 3: '🛡️', 4: '🗂️', 5: '⚖️'};
 
@@ -761,6 +763,7 @@ function flowBar(d) {
   const dots = st.slice(0, -1).map((x, i) => `<a href="#${x.h}" class="${i === at ? 'on' : i < at ? 'past' : ''}" title="${esc(x.t)}" aria-label="${esc(x.t)}"></a>`).join('');
   return `<div class="dk-nav fb-nav">
     <a class="btn lt" href="#${prev.h}">← ${at === 1 ? 'Lesson Deck' : 'Previous'}</a>
+    <a class="btn lt" href="#day-${d.day}">⌂ <span class="nph">Back to </span>Day ${d.day}</a>
     <button class="btn lt" type="button" onclick="openRoadmap(${d.day}, -1)" aria-haspopup="dialog">🗺 Roadmap</button>
     <div class="dots fdots">${dots}</div>
     <span class="count">${at >= 1 ? `Step ${Math.round(at) + 1} of ${done + 1}` : `Day ${d.day}`}</span>
