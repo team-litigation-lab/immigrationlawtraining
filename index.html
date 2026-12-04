@@ -518,6 +518,14 @@ body.has-fnav .foot{padding-top:10px;padding-bottom:6px}
   body.has-fnav .foot .dk-nav{padding:6px 10px}
   body.has-fnav .foot .dk-nav .btn{min-height:34px;padding-block:6px}
   main.fit .dk-band{padding:6px 14px;font-size:clamp(13px,1.8vh,15.5px)}
+  /* long pages fit one screen too: header and band stay put, each body panel scrolls on its own */
+  main.fit .lc{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+  main.fit .lc-b{flex:none;padding:10px 20px}
+  main.fit .lc-b .x b{font-size:18px}
+  main.fit .lc-body{flex:1;min-height:0;grid-template-rows:minmax(0,1fr);align-items:stretch}
+  main.fit .lc-body>*{min-height:0;max-height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+  main.fit .adm{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+  main.fit .ba img{max-height:32vh;width:100%;object-fit:contain;background:#F8FAFC}
 }
 
 
@@ -1621,7 +1629,7 @@ function caseStatusPage(q) {
 /* ---------- router ---------- */
 function route() {
   const h = (location.hash || '#overview').slice(1);
-  app.classList.toggle('fit', /^(overview|practice|checks|admin-control|tools(-\d+)?|case-status(-\w+)?|day-\d(-slides|-s\d+)?)$/.test(h) || !/^(day-|final|scorecards|updates|practice|checks|admin|tools)/.test(h));
+  app.classList.add('fit');   // every page fits one laptop / desktop screen; long content scrolls inside its own panel (phones scroll as usual)
   nav(h);
   const m = h.match(/^day-(\d)(?:-(slides|notes|lab|quiz|quiz-tk|s(\d+)|lab-(\d)))?$/);
   const d = m && D.find(x => x.day === +m[1]);
