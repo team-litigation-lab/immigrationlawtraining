@@ -8,13 +8,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Merriweather:wght@700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: LSH course dashboard, the same system as the Case Management Training
    IDEA the LSH course dashboard: navy hero panel with the LSH mark and gold completion seal, white day cards in the navy-to-gold frame
    PICTURE the hero panel and the five day cards, with the stats band under them
    COLOUR LSH navy #262B45/#1E2340, orange #DB8437, gold buttons, white cards over a soft office photo
-   TYPE League Spartan throughout (the LSH standard font)
+   TYPE Plus Jakarta Sans for UI and reading, Merriweather for hero and page titles (LSH Nexus standard)
    LAYOUT top bar of pill buttons; hero; five cards across; stats band; stacked on phone */
 :root{color-scheme:light;
   --navy:#262B45;--navy-deep:#1E2340;--navy-soft:#3C4268;--orange:#DB8437;--orange-deep:#B5651F;--kick:#9A3412;
@@ -28,7 +28,7 @@
 :root[data-theme="dark"]{color-scheme:dark;--page:#141728;--veil:rgba(20,23,40,.80);--foot:#E4E6F0}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--page);color:var(--ink);font:500 16px/1.5 "League Spartan",-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.015em;overflow-x:clip;position:relative}
+body{margin:0;background:var(--page);color:var(--ink);font:500 16px/1.5 "Plus Jakarta Sans",-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.015em;overflow-x:clip;position:relative}
 body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--veil),var(--veil)),url(assets/bg-office.webp) right bottom/cover no-repeat}
 a{color:var(--orange-deep)}
 button,input,select,textarea{font-family:inherit}
@@ -205,7 +205,7 @@ button.row{width:100%;text-align:left;font:inherit}
 /* lab + check */
 .dexh{background:var(--cream);border:1px solid var(--cream-line);border-radius:12px;padding:11px 14px}
 .dexh b{display:block;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick);margin-bottom:5px}
-.dexh pre{margin:0;white-space:pre-wrap;font:15px/1.5 "League Spartan",sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.dexh pre{margin:0;white-space:pre-wrap;font:15px/1.5 "Plus Jakarta Sans",sans-serif;color:var(--ink);overflow-wrap:anywhere}
 .brief{background:var(--tile);border:1px solid #E2E8F0;border-radius:12px;padding:11px 14px;font-size:15.5px;color:var(--navy-deep)}
 .q{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
 .q .qn{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick)}
@@ -224,7 +224,7 @@ button.row{width:100%;text-align:left;font:inherit}
 .ordl li .mv button{border:1px solid var(--line);background:var(--tile);color:#0F2148;border-radius:8px;width:44px;height:44px;font-size:17px}
 .ordl li.right{border-color:var(--g);background:var(--gf)}.ordl li.wrong{border-color:var(--r);background:var(--rf)}
 .ordl li small{display:block;color:var(--ink-soft);font-size:13px}
-textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+textarea{width:100%;min-height:130px;font:16px/1.5 "Plus Jakarta Sans",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
 .rub label{display:flex;gap:8px;align-items:flex-start;margin:5px 0;font-size:15px;color:var(--ink)}
 .rub input{accent-color:var(--g);width:18px;height:18px;margin-top:3px;flex:none}
 .big{font-size:clamp(46px,6vw,64px);font-weight:800;line-height:1;color:var(--orange-deep);font-variant-numeric:tabular-nums}
@@ -337,7 +337,7 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;p
 .key ol{margin:6px 0 0;padding-left:20px}
 .key li{margin:4px 0}
 .trv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;margin-top:6px}
-.trv input,.trv textarea{font:15px "League Spartan",sans-serif;padding:7px 9px;border:1px solid var(--line);border-radius:8px;min-height:0;width:100%}
+.trv input,.trv textarea{font:15px "Plus Jakarta Sans",sans-serif;padding:7px 9px;border:1px solid var(--line);border-radius:8px;min-height:0;width:100%}
 .trv textarea{height:58px;grid-column:1/-1;resize:vertical}
 .res{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
 .lc-b .x span.res{display:inline-block;margin:0 0 0 8px;vertical-align:middle;font-size:12px}
@@ -520,6 +520,122 @@ body.has-fnav .foot{padding-top:10px;padding-bottom:6px}
   main.fit .dk-band{padding:6px 14px;font-size:clamp(13px,1.8vh,15.5px)}
 }
 
+
+/* ====== LSH Nexus design standard (presentation layer only: no routes, keys or handlers change) ======
+   Navy #1A2238/#1E2742, slate #253052/#2B3654, gold #E8B84B gradient to #D49A2A, canvas #F4F6F9, white cards;
+   Plus Jakarta Sans for UI and reading, Merriweather for hero / page / batch titles, tabular numerals;
+   radii 14 outer cards, 12 lesson cards, 8 inner bars and textareas, full pills for tags and nav */
+:root{--navy:#1E2742;--navy-deep:#1A2238;--navy-soft:#253052;--slate:#2B3654;--orange:#E5A93B;--orange-deep:#B45309;--kick:#B45309;--emblem:#D97724;
+  --ink:#1E293B;--ink-soft:#64748B;--line:#E2E8F0;--tile:#F8FAFC;--tile-ink:#334155;--cream:#FFFBEB;--cream-line:#FDE68A;--info:#EFF6FF;--info-line:#BFDBFE;
+  --page:#F4F6F9;--veil:rgba(244,246,249,.87);--hl:#E8B84B;
+  --gold:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%);--gold-h:linear-gradient(135deg,#F0C664 0%,#DCA437 100%);
+  --frame:linear-gradient(180deg,#E2E8F0,#E2E8F0);
+  --hero:radial-gradient(520px 260px at 100% 50%,rgba(232,184,75,.22),transparent 70%),linear-gradient(135deg,#1A2238 0%,#1E2742 100%)}
+body{font-family:"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;color:var(--ink);letter-spacing:0}
+.dexh pre,textarea{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
+.count,.chip,.st .num,.lr .n,.row .n,.rm-i .n,.cs-rn,.cs-h li span,#dkcnt{font-variant-numeric:tabular-nums}
+.cs-rn,.cs-in input{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+/* top bar: midnight navy, gold track title, dark pill dock */
+.bar{background:#1A2238;box-shadow:inset 0 -1px 0 rgba(255,255,255,.12),0 2px 14px rgba(0,0,0,.18);padding-block:8px}
+body::before{background:#1A2238}
+.brand{font-size:15px;letter-spacing:.08em;font-weight:800;background:linear-gradient(135deg,#F3D27E 0%,#E8B84B 45%,#D49A2A 100%);-webkit-background-clip:text;background-clip:text}
+.brand img{width:52px}
+nav.days{gap:4px;padding:4px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+nav.days a,nav.days .navb{padding:7px 14px;border-radius:9999px;font-size:13px;font-weight:700;border-color:transparent;background:transparent}
+nav.days a:hover,nav.days .navb:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.12)}
+nav.days a[aria-current=page]{background:var(--gold);border-color:transparent;color:#1A2238;box-shadow:0 4px 12px -6px rgba(232,184,75,.8)}
+nav.days a.portal{background:transparent;border:1px solid rgba(255,255,255,.35)}
+/* hero and page headers: navy, warm amber glow on the right, serif titles, gold eyebrows */
+.hero,.lc-h,.tools,.adm-hd,.rm-h{background:var(--hero);border-radius:14px}
+.hero::after{display:none}
+.hero h1{font-family:Merriweather,Georgia,serif;font-weight:700;font-size:clamp(22px,2vw,30px);letter-spacing:0;line-height:1.3}
+.hero h1 .spark{color:var(--hl);font-size:.62em}
+.hero p{color:#E2E8F0;font-size:14px;font-weight:600}
+.lc-h h1,.lc-h h2,.adm-hd h2{font-family:Merriweather,Georgia,serif;font-weight:700;font-size:24px;letter-spacing:0;line-height:1.3}
+.eyebrow,.track,.adm-hd .ey,.kt-k,.lbl{letter-spacing:.08em}
+.eyebrow,.track{background:rgba(232,184,75,.12)!important;border:1px solid rgba(232,184,75,.45)!important;color:var(--hl)!important;font-size:11.5px!important;font-weight:700!important;border-radius:9999px!important}
+.adm-hd .ey{color:var(--hl);font-size:12px;font-weight:700}
+.tools{border-left:0;box-shadow:inset 4px 0 0 var(--hl),0 18px 40px -22px rgba(20,24,48,.65)}
+.tools b{font-size:20px;font-weight:800}.tools span{color:#CBD5E1;font-size:14px}
+.tools .btn{border:1px solid rgba(255,255,255,.75);border-radius:9999px}
+.tools .btn.pri{background:var(--gold);border-color:transparent;color:#1A2238}
+/* buttons and pills */
+.btn{border-radius:9999px;font-size:13px;font-weight:700;border-color:var(--line)}
+.btn.pri{background:var(--gold);border-color:transparent;color:#1A2238;box-shadow:0 4px 12px -6px rgba(212,154,42,.9)}
+.btn.pri:hover{background:var(--gold-h)}
+.btn.nv{background:#1A2238;border-color:#1A2238;color:var(--hl)}
+.pill{border-radius:9999px;font-weight:700}
+.pill.hot{background:var(--gold);border-color:transparent;color:#1A2238}
+.chip.t-g{background:#DCFCE7;color:#15803D}.chip.t-a{background:#FEF3C7;color:#B45309}
+.backp{border-radius:9999px;border-color:var(--line);font-size:13px;font-weight:700}
+/* lesson / day cards: white, 12px, 1.5px border, gold top line, navy action bar */
+.dcard{background:#fff;border:1.5px solid var(--line);border-radius:12px;box-shadow:inset 0 3px 0 var(--hl),0 12px 26px -18px rgba(26,34,56,.45)}
+.dcard:hover{box-shadow:inset 0 3px 0 var(--hl),0 18px 32px -18px rgba(26,34,56,.55),0 0 0 1.5px var(--hl)}
+.dcard .theme{background:transparent;border:0;color:#1A2238;font-size:16px;font-weight:700;min-height:52px}
+.dcard .kcl{color:var(--ink-soft);font-size:13.5px}.dcard .kcl b{color:#1A2238}
+.dcard .main{background:#1A2238;color:var(--hl);font-size:13px;font-weight:800;letter-spacing:.08em}
+.dcard .main:hover{background:#253052;color:#F3D27E}
+.dcard .two a,.dcard .vid{background:var(--tile);color:var(--tile-ink);font-size:12.5px;font-weight:700;border-top:1px solid var(--line)}
+.dcard .two a+a{box-shadow:inset 1px 0 0 var(--line)}
+.dcard .vid{background:#FFFBEB;color:#1A2238;font-size:13px}
+.statband{background:linear-gradient(180deg,#1A2238,#1E2742);border-radius:14px}
+.st{border-color:rgba(255,255,255,.12);border-radius:12px}.st .lbl{color:#CBD5E1;letter-spacing:.08em}
+.st.hot{background:rgba(232,184,75,.12);border:1.5px solid var(--hl)}
+/* white surfaces */
+.lc-b{background:#fff;border:1.5px solid var(--line);border-radius:14px;box-shadow:inset 0 3px 0 var(--hl),0 12px 30px -24px rgba(26,34,56,.5)}
+.lc-b .x b{color:#1A2238}
+.wp,.q,.aig,.adm-card,.cs-card,.cs-dir,.kt-sheet{border-radius:14px}
+.adm{border-radius:14px}
+.row{border-radius:12px;background:var(--tile)}.row.on{border:1.5px solid var(--hl);background:#FFFBEB}
+.row .n{color:#D49A2A}
+.lbl{color:var(--orange-deep)}.lbl.k{color:#1A2238}
+.focus::before{background:#2563EB}
+.wp p,.wp li,.brief{font-size:15px;line-height:1.65;color:var(--ink)}
+.dexh,.kt-tip,.fbox{background:#FFFBEB;border:1px solid #FDE68A;border-radius:8px}
+.kt-tip{border-left:4px solid var(--hl)}
+.dexh b{color:#B45309}
+.brief{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:8px}
+textarea{min-height:110px;border:1px solid #CBD5E1;border-radius:8px;font-size:15px}
+.q{border-radius:14px}.q .p{color:#1A2238}
+.adm-tabs a{border-radius:9999px;border-color:#1A2238;color:#1A2238}
+.adm-tabs a[aria-current=page]{background:#1A2238;box-shadow:0 3px 0 -1px var(--hl)}
+.adm-sub a[aria-current=page]{border-bottom-color:var(--hl)}
+.adm-card>.h{background:#1A2238;border-radius:0}
+.adm-hd .tb select,.adm-hd .tb button,.adm-hd .tb a{border-radius:9999px}
+.kt-card{background:linear-gradient(135deg,#1A2238,#1E2742);border:1px solid rgba(255,255,255,.12);border-left:6px solid var(--hl);border-radius:14px}
+.kt-card .go{border-radius:9999px;border:1px solid rgba(255,255,255,.75)}
+.kt-deck{background:linear-gradient(135deg,#1A2238,#1E2742);border-radius:14px}
+.kt-head h2{color:var(--hl);font-family:Merriweather,Georgia,serif;font-size:24px}
+.kt-list a{border-radius:9999px;font-size:14px;font-weight:700;border-color:rgba(255,255,255,.12)}
+.kt-list a.on{background:var(--gold);border-color:transparent;color:#1A2238}
+.kt-sheet h3{color:#1A2238;font-size:22px}
+/* lesson deck: navy title block with 60x3 gold bar, slate sub-banner with gold bottom border */
+.dk{background:#1A2238;border-radius:14px}
+.dk::before,.dk::after{border-color:var(--hl);opacity:.55}
+.dk-t h1{font-size:clamp(20px,1.6vw,22px);font-weight:800;text-shadow:none;letter-spacing:-.01em}
+.dk-bar::before{width:60px;height:3px;top:-3px;background:var(--hl)}
+.dk-bar{height:3px;background:rgba(255,255,255,.12);margin-top:10px}.dk-bar i{height:3px;background:rgba(232,184,75,.55)}
+.dk-band{background:#2B3654;border-bottom:3px solid var(--hl);border-radius:8px;font-size:13px;letter-spacing:.08em}
+.dk-lc{background:transparent}
+.dk-seq{background:#1E2742;border-radius:12px;padding:.8em}
+.lr{border-radius:12px;border-color:rgba(255,255,255,.12)}
+.lr:hover{border:1.5px solid var(--hl)}
+.lr .n{color:var(--hl)}
+.lr .lp{background:var(--gold);color:#1A2238;border-radius:9999px}.lr .lp.as{background:var(--gold)}
+.dk-focus{border-radius:12px}.dk-focus .fl.o{color:#D49A2A}.dk-focus .focus::before{background:#2563EB}
+/* bottom dock: light pill bar, gold active dot, navy Next-up pill, gold Next */
+.dk-nav{background:#F8FAFC;border:1px solid var(--line);border-radius:12px}
+.dk-nav .dots i{background:#CBD5E1}.dk-nav .dots i.on{background:var(--hl)}
+.fdots a{background:#CBD5E1}.fdots a.past{background:#F3D27E}.fdots a.on{background:var(--hl)}
+.nextup{background:#1A2238;border:0;border-radius:9999px}
+.nextup small{color:var(--hl);font-size:9px;letter-spacing:.12em}.nextup b{font-size:12px;color:#fff}
+.foot{background:#1A2238;border-top:3px solid var(--hl);color:#CBD5E1}
+.foot .dk-nav{background:#F8FAFC;border-radius:12px}
+/* roadmap modal */
+.rm-c{background:#fff;border:1.5px solid var(--line);border-radius:14px}
+.rm-d{border-radius:12px}.rm-d.cur{border:1.5px solid var(--hl);background:#FFFBEB}
+.rm-i{border-radius:8px}.rm-i.on{background:#1A2238}.rm-i .n{color:#D49A2A}
+.rm-dh b{color:#B45309}
 </style>
 
 <header class="bar">
@@ -537,6 +653,8 @@ body.has-fnav .foot{padding-top:10px;padding-bottom:6px}
 {
 const C = window.COURSE || {days: []};
 const D = C.days;
+// The "Thank You" and logo slides close the lecture, not the module: the Practice Lab and Knowledge Check still follow, so each deck stops before them
+D.forEach(d => { const i = (d.slides || []).findIndex(x => /^thank you/i.test(x.title || '')); if (i > 0) { d.slides = d.slides.slice(0, i); (d.sections || []).forEach(x => { if (x.end > i) x.end = i; }); } });
 const app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const two = n => String(n).padStart(2, '0');
@@ -629,7 +747,7 @@ async function loadMyReview() {
 
 /* ---------- gating ---------- */
 const unlocked = day => day === 1 || RT.trainer || (dp(day - 1).kc?.best ?? -1) >= PASS;
-const seenPct = d => Math.round(100 * dp(d.day).seen.length / d.slides.length);
+const seenPct = d => Math.round(100 * dp(d.day).seen.filter(k => k <= d.slides.length).length / d.slides.length);
 const labPct = d => avg(Object.values(dp(d.day).act).map(a => a.score));
 
 /* ---------- top bar: the LSH course pattern (logo and course name, then the course's sections) ---------- */
@@ -741,8 +859,8 @@ function seal() {
     <radialGradient id="sgF" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#FFF4C4"/><stop offset=".55" stop-color="#E7C458"/><stop offset="1" stop-color="#B8911F"/></radialGradient></defs>
     <path d="M38,82 L22,152 L40,140 L50,158 L62,92 Z" fill="#D9B748"/><path d="M82,82 L98,152 L80,140 L70,158 L58,92 Z" fill="#A8841F"/>
     <path d="${path}Z" fill="url(#sgS)" stroke="#8A6A12" stroke-width="1.2"/><circle cx="60" cy="52" r="35" fill="url(#sgF)" stroke="#8A6A12"/>
-    <text x="60" y="56" text-anchor="middle" font-family="League Spartan,sans-serif" font-weight="800" font-size="${String(pct).length > 2 ? 20 : 24}" fill="#3A2A05">${pct}%</text>
-    <text x="60" y="68" text-anchor="middle" font-family="League Spartan,sans-serif" font-weight="700" font-size="7.5" letter-spacing=".6" fill="#3A2A05">${pct >= 100 ? 'DONE' : 'COMPLETE'}</text></svg>`;
+    <text x="60" y="56" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="${String(pct).length > 2 ? 20 : 24}" fill="#3A2A05">${pct}%</text>
+    <text x="60" y="68" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="7.5" letter-spacing=".6" fill="#3A2A05">${pct >= 100 ? 'DONE' : 'COMPLETE'}</text></svg>`;
 }
 function backTo() {   // "← Back to …" above every inner page, as in CM / EA-PA
   const h = location.hash.slice(1), m = h.match(/^day-(\d)-/);
@@ -779,7 +897,7 @@ function overview() {
     <div class="hero">${LOGO}${seal()}
       <div>
       <span class="track">LSH Immigration Law Track</span>
-      <h1><span class="spark" aria-hidden="true">✦</span>US Immigration Law Professional Training Workshop<span class="spark" aria-hidden="true">✦</span></h1>
+      <h1><span class="spark" aria-hidden="true">✨</span>US Immigration Law Professional Training Workshop<span class="spark" aria-hidden="true">✨</span></h1>
       <p>Five days for immigration legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.</p></div>
     </div>
     <div class="tools"><span class="ic" aria-hidden="true">🧰</span><div class="tx"><b>Know Your Tools</b><span>Every tool the course uses, and the four to open every time you log in.</span></div><a class="btn ${ktSeen() ? '' : 'pri'}" href="#tools">${ktSeen() ? 'Review' : 'Start'}</a></div>
