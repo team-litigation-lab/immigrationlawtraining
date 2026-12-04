@@ -8,13 +8,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Merriweather:wght@700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800;900&family=Merriweather:wght@700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: LSH course dashboard, the same system as the Case Management Training
    IDEA the LSH course dashboard: navy hero panel with the LSH mark and gold completion seal, white day cards in the navy-to-gold frame
    PICTURE the hero panel and the five day cards, with the stats band under them
    COLOUR LSH navy #262B45/#1E2340, orange #DB8437, gold buttons, white cards over a soft office photo
-   TYPE Plus Jakarta Sans for UI and reading, Merriweather for hero and page titles (LSH Nexus standard)
+   TYPE League Spartan for UI and all lesson content (the LSH standard), Merriweather for hero and page titles (LSH Nexus standard)
    LAYOUT top bar of pill buttons; hero; five cards across; stats band; stacked on phone */
 :root{color-scheme:light;
   --navy:#262B45;--navy-deep:#1E2340;--navy-soft:#3C4268;--orange:#DB8437;--orange-deep:#B5651F;--kick:#9A3412;
@@ -28,7 +28,7 @@
 :root[data-theme="dark"]{color-scheme:dark;--page:#141728;--veil:rgba(20,23,40,.80);--foot:#E4E6F0}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--page);color:var(--ink);font:500 16px/1.5 "Plus Jakarta Sans",-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.015em;overflow-x:clip;position:relative}
+body{margin:0;background:var(--page);color:var(--ink);font:500 16px/1.5 "League Spartan",-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.015em;overflow-x:clip;position:relative}
 body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--veil),var(--veil)),url(assets/bg-office.webp) right bottom/cover no-repeat}
 a{color:var(--orange-deep)}
 button,input,select,textarea{font-family:inherit}
@@ -205,7 +205,7 @@ button.row{width:100%;text-align:left;font:inherit}
 /* lab + check */
 .dexh{background:var(--cream);border:1px solid var(--cream-line);border-radius:12px;padding:11px 14px}
 .dexh b{display:block;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick);margin-bottom:5px}
-.dexh pre{margin:0;white-space:pre-wrap;font:15px/1.5 "Plus Jakarta Sans",sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.dexh pre{margin:0;white-space:pre-wrap;font:15px/1.5 "League Spartan",sans-serif;color:var(--ink);overflow-wrap:anywhere}
 .brief{background:var(--tile);border:1px solid #E2E8F0;border-radius:12px;padding:11px 14px;font-size:15.5px;color:var(--navy-deep)}
 .q{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
 .q .qn{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick)}
@@ -224,7 +224,7 @@ button.row{width:100%;text-align:left;font:inherit}
 .ordl li .mv button{border:1px solid var(--line);background:var(--tile);color:#0F2148;border-radius:8px;width:44px;height:44px;font-size:17px}
 .ordl li.right{border-color:var(--g);background:var(--gf)}.ordl li.wrong{border-color:var(--r);background:var(--rf)}
 .ordl li small{display:block;color:var(--ink-soft);font-size:13px}
-textarea{width:100%;min-height:130px;font:16px/1.5 "Plus Jakarta Sans",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
 .rub label{display:flex;gap:8px;align-items:flex-start;margin:5px 0;font-size:15px;color:var(--ink)}
 .rub input{accent-color:var(--g);width:18px;height:18px;margin-top:3px;flex:none}
 .big{font-size:clamp(46px,6vw,64px);font-weight:800;line-height:1;color:var(--orange-deep);font-variant-numeric:tabular-nums}
@@ -337,7 +337,7 @@ textarea{width:100%;min-height:130px;font:16px/1.5 "Plus Jakarta Sans",sans-seri
 .key ol{margin:6px 0 0;padding-left:20px}
 .key li{margin:4px 0}
 .trv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;margin-top:6px}
-.trv input,.trv textarea{font:15px "Plus Jakarta Sans",sans-serif;padding:7px 9px;border:1px solid var(--line);border-radius:8px;min-height:0;width:100%}
+.trv input,.trv textarea{font:15px "League Spartan",sans-serif;padding:7px 9px;border:1px solid var(--line);border-radius:8px;min-height:0;width:100%}
 .trv textarea{height:58px;grid-column:1/-1;resize:vertical}
 .res{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
 .lc-b .x span.res{display:inline-block;margin:0 0 0 8px;vertical-align:middle;font-size:12px}
@@ -531,7 +531,7 @@ body.has-fnav .foot{padding-top:10px;padding-bottom:6px}
 
 /* ====== LSH Nexus design standard (presentation layer only: no routes, keys or handlers change) ======
    Navy #1A2238/#1E2742, slate #253052/#2B3654, gold #E8B84B gradient to #D49A2A, canvas #F4F6F9, white cards;
-   Plus Jakarta Sans for UI and reading, Merriweather for hero / page / batch titles, tabular numerals;
+   League Spartan for UI and lesson content (the LSH standard font), Merriweather for hero / page / batch titles, tabular numerals;
    radii 14 outer cards, 12 lesson cards, 8 inner bars and textareas, full pills for tags and nav */
 :root{--navy:#1E2742;--navy-deep:#1A2238;--navy-soft:#253052;--slate:#2B3654;--orange:#E5A93B;--orange-deep:#B45309;--kick:#B45309;--emblem:#D97724;
   --ink:#1E293B;--ink-soft:#64748B;--line:#E2E8F0;--tile:#F8FAFC;--tile-ink:#334155;--cream:#FFFBEB;--cream-line:#FDE68A;--info:#EFF6FF;--info-line:#BFDBFE;
@@ -539,8 +539,8 @@ body.has-fnav .foot{padding-top:10px;padding-bottom:6px}
   --gold:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%);--gold-h:linear-gradient(135deg,#F0C664 0%,#DCA437 100%);
   --frame:linear-gradient(180deg,#E2E8F0,#E2E8F0);
   --hero:radial-gradient(520px 260px at 100% 50%,rgba(232,184,75,.22),transparent 70%),linear-gradient(135deg,#1A2238 0%,#1E2742 100%)}
-body{font-family:"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;color:var(--ink);letter-spacing:0}
-.dexh pre,textarea{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
+body{font-family:"League Spartan",-apple-system,"Segoe UI",sans-serif;font-size:15px;color:var(--ink);letter-spacing:.015em}
+.dexh pre,textarea{font-family:"League Spartan",sans-serif}
 .count,.chip,.st .num,.lr .n,.row .n,.rm-i .n,.cs-rn,.cs-h li span,#dkcnt{font-variant-numeric:tabular-nums}
 .cs-rn,.cs-in input{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 /* top bar: midnight navy, gold track title, dark pill dock */
@@ -867,8 +867,8 @@ function seal() {
     <radialGradient id="sgF" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#FFF4C4"/><stop offset=".55" stop-color="#E7C458"/><stop offset="1" stop-color="#B8911F"/></radialGradient></defs>
     <path d="M38,82 L22,152 L40,140 L50,158 L62,92 Z" fill="#D9B748"/><path d="M82,82 L98,152 L80,140 L70,158 L58,92 Z" fill="#A8841F"/>
     <path d="${path}Z" fill="url(#sgS)" stroke="#8A6A12" stroke-width="1.2"/><circle cx="60" cy="52" r="35" fill="url(#sgF)" stroke="#8A6A12"/>
-    <text x="60" y="56" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="${String(pct).length > 2 ? 20 : 24}" fill="#3A2A05">${pct}%</text>
-    <text x="60" y="68" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="7.5" letter-spacing=".6" fill="#3A2A05">${pct >= 100 ? 'DONE' : 'COMPLETE'}</text></svg>`;
+    <text x="60" y="56" text-anchor="middle" font-family="League Spartan,sans-serif" font-weight="800" font-size="${String(pct).length > 2 ? 20 : 24}" fill="#3A2A05">${pct}%</text>
+    <text x="60" y="68" text-anchor="middle" font-family="League Spartan,sans-serif" font-weight="700" font-size="7.5" letter-spacing=".6" fill="#3A2A05">${pct >= 100 ? 'DONE' : 'COMPLETE'}</text></svg>`;
 }
 function backTo() {   // "← Back to …" above every inner page, as in CM / EA-PA
   const h = location.hash.slice(1), m = h.match(/^day-(\d)-/);
