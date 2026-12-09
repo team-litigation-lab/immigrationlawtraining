@@ -712,6 +712,60 @@ a.kp:hover{border-color:#E8B84B}
   main.fit .ub{padding-block:clamp(5px,.9vh,8px)}
 }
 @media(min-width:1001px) and (min-height:480px) and (max-height:820px){main.fit .mc-ic small{display:none}main.fit .hub4 .hero.h4 p{display:none}}
+
+/* View 5: facilitator tracking (Batch Sheet, Weekly Progress & Ranking Report) */
+.bs{display:flex;flex-direction:column;gap:12px;min-width:0}
+.bs-hd{background:#1A2238;border-radius:12px;padding:14px 18px;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;align-items:center;box-shadow:inset 0 -3px 0 #E8B84B}
+.bs-hd .ey{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#F3D27E}
+.bs-hd h2{margin:2px 0;font-size:clamp(22px,3.2vh,30px);font-weight:800;color:#fff}
+.bs-hd .sb{color:#CBD5E1;font-weight:600;font-size:14.5px}
+.bs-act{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.bs-act button{font:inherit;font-size:14.5px;font-weight:800;padding:8px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
+.bs-act button:hover{border-color:#E8B84B}
+.bs-act button.gold{background:linear-gradient(135deg,#F59E0B,#D97706);color:#1A2238;border-color:transparent}
+.bs-act .pl{padding:5px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);font-size:13.5px;font-weight:800}
+.bs-sel{grid-column:1/-1;display:flex;gap:14px;flex-wrap:wrap}
+.bs-sel label{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#F3D27E}
+.bs-sel select{font:inherit;font-size:15px;font-weight:700;letter-spacing:0;text-transform:none;padding:7px 12px;border-radius:8px;border:0;background:#fff;color:#1A2238;min-width:200px}
+.bs-note{margin:0;font-weight:600;color:#475569}
+.bs-sum{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:10px}
+.bs-sum>div{background:#fff;border:1px solid #CBD5E1;border-radius:12px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.bs-sum small{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#64748B}
+.bs-who b{font-size:20px;color:#1A2238}.bs-who span{font-size:14px;font-weight:600;color:#475569}
+.bs-p b{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;color:#1A2238}
+.bs-p b.t-g{color:#047857}.bs-p b.t-a{color:#B45309}.bs-p b.t-r{color:#DC2626}
+.bs-p:last-child{align-items:center}
+.bs-tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid #CBD5E1}
+.bs-tabs button{font:inherit;font-size:15px;font-weight:800;color:#1A2238;background:none;border:0;border-bottom:3px solid transparent;padding:8px 12px;margin-bottom:-1px;cursor:pointer}
+.bs-tabs button[aria-selected=true]{border-bottom-color:#F59E0B}
+.bs-pane{display:flex;flex-direction:column;gap:10px}
+.dr{background:#fff;border:1px solid #CBD5E1;border-radius:12px;overflow:hidden}
+.dr>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;background:#F8FAFC}
+.dr>summary::-webkit-details-marker{display:none}
+.dr>summary::before{content:'▸';color:#B45309;font-weight:800;transition:transform .15s}
+.dr[open]>summary::before{transform:rotate(90deg)}
+.dr .dn{font-weight:800;color:#B45309;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+.dr .dt{flex:1;min-width:180px;font-weight:800;color:#1A2238;font-size:16px}
+.dr .dc{display:inline-flex;align-items:center;gap:5px}.dr .dc em{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#64748B}
+.dr .mz{font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:#FEE2E2;color:#991B1B}.dr .mz.ok{background:#D1FAE5;color:#065F46}
+.drb{padding:12px 14px;display:flex;flex-direction:column;gap:12px}
+.alert{background:#FEF2F2;border:1px solid #FECACA;border-left:4px solid #EF4444;border-radius:10px;padding:8px 14px;color:#7F1D1D;font-weight:600;font-size:14.5px}
+.alert b{color:#B91C1C}.alert ul{margin:4px 0 0;padding-left:18px}
+.drg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.kvc{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.adm-sub a{flex:none}
+.wr{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:12px;align-items:start}
+table.mx td,table.mx th{white-space:nowrap}
+table.mx td small{display:block;font-weight:600;color:#64748B;font-size:12px}
+td.hm{font-weight:800;font-variant-numeric:tabular-nums}
+.h-g{background:#D1FAE5;color:#065F46}.h-a{background:#FEF3C7;color:#92400E}.h-r{background:#FEE2E2;color:#991B1B}.h-n{background:#F1F5F9;color:#94A3B8}
+table.rk tr.h-g td,table.rk tr.h-a td,table.rk tr.h-r td,table.rk tr.h-n td{background:inherit;color:inherit}
+table.rk tr.h-n{color:#475569}
+.nfl{display:flex;flex-direction:column;gap:10px}
+.nf{border:1px solid #CBD5E1;border-left:4px solid #E8B84B;border-radius:10px;padding:8px 12px;font-size:14.5px;line-height:1.45}
+.nfh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:2px}.nfh b{font-size:16px;color:#1A2238}
+.nf p{margin:3px 0}.nf em{font-style:normal;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#B45309;margin-right:6px}
+@media(max-width:1000px){.bs-sum{grid-template-columns:repeat(2,minmax(0,1fr))}.bs-who{grid-column:1/-1}.wr,.drg{grid-template-columns:minmax(0,1fr)}.bs-hd{grid-template-columns:minmax(0,1fr)}.bs-act{justify-content:flex-start}.bs-sel select{min-width:0;max-width:100%}.bs-sel label{flex-wrap:wrap}}
 /* View 2: 35 / 65 and the day's path */
 .dk-lc{grid-template-columns:minmax(0,35fr) minmax(0,65fr)}
 .flow4{display:flex;align-items:stretch;gap:.35em;margin:.7em 0 .5em}
@@ -926,7 +980,7 @@ function adminNext(kind) {
 }
 const backAdmin = '<a class="btn lt" href="#admin-control">← Admin</a>';
 /* Admin, laid out as in CM and EA-PA: 🏅 Scorecard (Scorecards · Rankings & Progress Report · Feedback Rubric) and 🛡 Admin Master Control */
-const SC_SUBS = [['admin', '🏅 Scorecards'], ['admin-rank', '🏆 Rankings & Progress Report'], ['admin-rubric', '📐 Feedback Rubric']];
+const SC_SUBS = [['admin', '🏅 Batch Sheet'], ['admin-rank', '🏆 Weekly Progress & Ranking'], ['admin-rubric', '📐 Feedback Rubric']];
 const scoredRows = () => RT.rows.filter(r => r.summary).map(r => ({...r, sys: systems(r.state || {days: {}}, RT.rev[r.id] || null)}));
 const trName = r => RT.names[r.id] || (r.id === RT.uid ? 'You' : 'Trainee ' + r.id.slice(-4));
 function adminShell(h, inner) {
@@ -973,10 +1027,34 @@ function adminRubric(h) {
 function adminRank(h, rows) {
   const list = rows.slice().sort((a, b) => (b.sys.overall ?? -1) - (a.sys.overall ?? -1) || b.sys.passed - a.sys.passed);
   const done = d => rows.filter(r => (r.summary.days?.[d - 1] ?? -1) >= PASS).length;
-  app.innerHTML = adminShell(h, admHead('🏆 Rankings & Progress Report', 'Ranked by overall score', `<span>${rows.length} trainee${rows.length === 1 ? '' : 's'}</span><span>${rows.filter(r => r.sys.result === 'Ready').length} ready</span>`) +
-    admCard('🏆 Rankings', `${list.length} trainees`, `<div class="tbl"><table><thead><tr><th class="c">#</th><th>Trainee</th><th>Batch</th><th class="c">Overall</th><th class="c">Days passed</th><th class="c">Result</th></tr></thead><tbody>${list.map((r, i) => `<tr><td class="c"><b>${i + 1}</b></td><td><b>${esc(trName(r))}</b></td><td>${esc(r.batch || '–')}</td><td class="c">${chip(r.sys.overall)}</td><td class="c">${r.sys.passed}/${D.length}</td><td class="c">${resChip(r.sys.result)}</td></tr>`).join('') || `<tr><td colspan="6">No trainee scores yet.</td></tr>`}</tbody></table></div>`) +
-    admCard('📈 Progress by day', 'trainees who passed each day', `<div class="tbl"><table><thead><tr>${D.map(d => `<th class="c">Day ${d.day}</th>`).join('')}</tr></thead><tbody><tr>${D.map(d => `<td class="c"><b>${done(d.day)}</b> / ${rows.length}</td>`).join('')}</tr></tbody></table></div>`));
+  const heat = v => `<td class="c hm ${v == null ? 'h-n' : v >= 85 ? 'h-g' : v >= 70 ? 'h-a' : 'h-r'}">${v == null ? '–' : v + '%'}</td>`;
+  const comp = [...SYS.map(([k, t]) => [k, t]), ['cp', 'Daily Compliance'], ['overall', 'Overall']];
+  const week = new Date(); week.setDate(week.getDate() - ((week.getDay() + 6) % 7));
+  const wk = week.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
+  const narr = r => { const st = r.state || {days: {}}, sy = systems(st, RT.rev[r.id] || null);
+    const good = SYS.filter(([k]) => sy[k] != null && sy[k] >= 85).map(([, t]) => t), weak = SYS.filter(([k]) => sy[k] != null && sy[k] < 70).map(([, t]) => t);
+    const miss = D.filter(d => unlockedFor(st, d.day)).reduce((a, d) => a + dayMissing(st, d).length, 0);
+    const notes = Object.entries(RT.rev[r.id]?.days || {}).filter(([, v]) => v?.note).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at)));
+    return `<div class="nf"><div class="nfh"><b>${esc(trName(r))}</b>${resChip(sy.result)}</div>
+      <p><em>Strengths</em>${good.length ? esc(good.join(', ')) : 'None at 85% yet.'}</p>
+      <p><em>Needs attention</em>${weak.length ? esc(weak.join(', ')) + ' under 70%.' : 'Nothing under 70%.'}${miss ? ` ${miss} missed item${miss > 1 ? 's' : ''} on opened days.` : ''}</p>
+      <p><em>Progress</em>${sy.passed}/${D.length} days passed${sy.final != null ? ` · Final ${sy.final}%` : ''}.</p>
+      ${notes.length ? `<p><em>Trainer · Day ${notes[0][0]}</em>${esc(notes[0][1].note)}</p>` : ''}</div>`; };
+  const cpOf = r => compliance(r.state || {days: {}});
+  app.innerHTML = adminShell(h, `<div class="bs">
+    <div class="bs-hd"><div><div class="ey">Legal Support Help · US Immigration Law Training</div><h2>🏆 Weekly Progress &amp; Ranking Report</h2><div class="sb">Week of ${wk} · ranked by overall score</div></div>
+      <div class="bs-act"><span class="pl">${rows.length} trainee${rows.length === 1 ? '' : 's'}</span><span class="pl">${rows.filter(r => r.sys.result === 'Ready').length} ready</span></div></div>
+    <div class="wr">
+      ${admCard('📊 Cohort matrix', 'scores by grading system', `<div class="tbl"><table class="mx"><thead><tr><th>Trainee</th>${comp.map(([, t]) => `<th class="c">${t}</th>`).join('')}</tr></thead><tbody>${list.map(r => `<tr><td><b>${esc(trName(r))}</b><small>${esc(r.batch || 'No batch')}</small></td>${comp.map(([k]) => heat(k === 'cp' ? cpOf(r) : r.sys[k] ?? null)).join('')}</tr>`).join('') || `<tr><td colspan="${comp.length + 1}">No trainee scores yet.</td></tr>`}</tbody></table></div>${LEGEND}`)}
+      ${admCard('📝 Narrative feedback', 'from each trainee\'s scores and your notes', `<div class="nfl">${list.map(narr).join('') || '<p style="margin:0">No trainee scores yet.</p>'}</div>`)}
+    </div>
+    ${admCard('🏆 Weekly ranking', `${list.length} trainees`, `<div class="tbl"><table class="rk"><thead><tr><th class="c">Rank</th><th>Trainee</th><th>Batch</th><th class="c">Overall</th><th class="c">Daily compliance</th><th class="c">Days passed</th><th class="c">Result</th></tr></thead><tbody>${list.map((r, i) => `<tr class="${r.sys.overall == null ? 'h-n' : r.sys.overall >= 85 ? 'h-g' : r.sys.overall >= 70 ? 'h-a' : 'h-r'}"><td class="c"><b>${i + 1}</b></td><td><b>${esc(trName(r))}</b></td><td>${esc(r.batch || '–')}</td><td class="c"><b>${r.sys.overall ?? '–'}${r.sys.overall == null ? '' : '%'}</b></td><td class="c">${cpOf(r) ?? '–'}${cpOf(r) == null ? '' : '%'}</td><td class="c">${r.sys.passed}/${D.length}</td><td class="c">${resChip(r.sys.result)}</td></tr>`).join('') || `<tr><td colspan="7">No trainee scores yet.</td></tr>`}</tbody></table></div>`)}
+    ${admCard('📈 Progress by day', 'trainees who passed each day', `<div class="tbl"><table><thead><tr>${D.map(d => `<th class="c">Day ${d.day}</th>`).join('')}</tr></thead><tbody><tr>${D.map(d => `<td class="c"><b>${done(d.day)}</b> / ${rows.length}</td>`).join('')}</tr></tbody></table></div>`)}
+  </div>`);
 }
+// a trainee's day is open once the day before was passed (as unlocked() does for the signed-in trainee)
+const unlockedFor = (S, n) => n === 1 || (S.days?.[n - 1]?.kc?.best ?? -1) >= PASS;
+
 /* ---------- section pages: Practice Lab and Knowledge Checks, as day cards ---------- */
 function hub(kind) {
   const isLab = kind === 'practice';
@@ -1560,7 +1638,7 @@ function finalPage() {
 }
 
 /* ---------- scorecards ---------- */
-let scSort = {k: 'batch', dir: 1}, scSel = null, scBatch = '';
+let scSort = {k: 'batch', dir: 1}, scSel = null, scBatch = '', scTab = 'daily';
 function personDetail(S, name, R, editId) {
   if (R === undefined && S === P) R = RT.myRev;
   const s = systems(S, R);
@@ -1603,6 +1681,42 @@ async function scorecards() {
   }
 }
 
+// what a trainee's day still owes: the Batch Sheet's red callouts
+function dayMissing(S, d) {
+  const x = S.days?.[d.day] || {}, out = [];
+  const acts = d.practiceLab.activities;
+  const noAct = acts.filter(a => !x.act?.[a.id]), noNote = acts.filter(a => x.act?.[a.id] && x.aig?.[a.id]?.score == null);
+  if (noAct.length) out.push(`${noAct.length} Skill Activit${noAct.length > 1 ? 'ies' : 'y'} not submitted: ${noAct.map(a => esc(a.title)).join('; ')}`);
+  if (noNote.length) out.push(`${noNote.length} work note${noNote.length > 1 ? 's' : ''} not graded yet`);
+  const tkN = d.takeaways.filter((t, i) => x.tk?.[i]?.score == null).length;
+  if (tkN) out.push(`${tkN} Takeaway${tkN > 1 ? 's' : ''} not answered`);
+  if ((x.kc?.best ?? -1) < PASS) out.push(x.kc ? `Knowledge Check below ${PASS}% (best ${x.kc.best}%)` : 'Knowledge Check not taken');
+  return out;
+}
+// Daily compliance: the share of the day's outputs handed in (activities, work notes, takeaways, a passed check)
+function compliance(S) {
+  let got = 0, all = 0;
+  D.forEach(d => { const x = S.days?.[d.day] || {}; d.practiceLab.activities.forEach(a => { all += 2; if (x.act?.[a.id]) got++; if (x.aig?.[a.id]?.score != null) got++; });
+    d.takeaways.forEach((t, i) => { all++; if (x.tk?.[i]?.score != null) got++; }); all++; if ((x.kc?.best ?? -1) >= PASS) got++; });
+  return all ? Math.round(100 * got / all) : null;
+}
+function dailyRows(S, R, id) {
+  return D.map((d, n) => { const x = S.days?.[d.day] || {}, rv = R?.days?.[d.day], miss = dayMissing(S, d);
+    const acts = d.practiceLab.activities, has = x.kc || Object.keys(x.act || {}).length;
+    const tasks = avg(acts.map(a => x.act?.[a.id]?.score).filter(fin)), notes = avg(acts.map(a => x.aig?.[a.id]?.score).filter(fin));
+    return `<details class="dr" ${n === 0 || has ? 'open' : ''}><summary><span class="dn">Day ${d.day}</span><span class="dt">${esc(d.title)}</span>
+      <span class="dc"><em>Check</em>${chip(x.kc?.best ?? null)}</span><span class="dc"><em>Tasks</em>${chip(tasks)}</span><span class="dc"><em>Notes</em>${chip(notes)}</span><span class="dc"><em>Trainer</em>${chip(rv?.score ?? null)}</span>${miss.length ? `<span class="mz">⚠ ${miss.length} issue${miss.length > 1 ? 's' : ''}</span>` : '<span class="mz ok">✓ Complete</span>'}</summary>
+      <div class="drb">
+        ${miss.length ? `<div class="alert"><b>⚠ Needs attention</b><ul>${miss.map(m => `<li>${m}</li>`).join('')}</ul></div>` : ''}
+        <div class="drg"><div><div class="lbl">Daily outputs</div>
+          ${acts.map((a, i) => `<div class="kv"><span>${two(i + 1)} ${esc(a.title)}</span><span class="kvc">${chip(x.act?.[a.id]?.score ?? null, x.act?.[a.id] ? 'Tasks ' + x.act[a.id].score + '%' : null)}${chip(x.aig?.[a.id]?.score ?? null, x.aig?.[a.id] ? (x.aig[a.id].by === 'self' ? 'Self ' : 'AI ') + x.aig[a.id].score + '%' : null)}</span></div>`).join('')}
+          ${d.takeaways.map((t, i) => `<div class="kv"><span>Takeaway ${i + 1}${x.tk?.[i]?.by === 'self' ? ' (self)' : ''}</span>${chip(x.tk?.[i]?.score ?? null)}</div>`).join('')}
+          <div class="kv"><span>Knowledge Check · ${x.kc?.attempts || 0} attempt${x.kc?.attempts === 1 ? '' : 's'}</span>${chip(x.kc?.best ?? null)}</div></div>
+        <div><div class="lbl">Day score · Trainer Review</div>
+          ${id ? `<div class="trv" data-day="${d.day}"><input type="number" min="0" max="100" inputmode="numeric" aria-label="Day ${d.day} trainer score" placeholder="Score 0–100" value="${rv?.score ?? ''}"><button class="btn pri" type="button">Save</button><textarea aria-label="Day ${d.day} trainer note" placeholder="Note to the trainee">${esc(rv?.note || '')}</textarea></div>` : ''}
+          ${Object.keys(x.aig || {}).length ? `<details class="wk"><summary>Graded work notes</summary>${acts.filter(a => x.aig?.[a.id]?.draft).map(a => { const g = x.aig[a.id]; return `<p><b>${esc(a.title)} · ${g.score ?? '–'}%</b>${g.summary ? `\n${esc(g.summary)}` : ''}\n<i>${esc(g.draft)}</i></p>`; }).join('')}</details>` : ''}</div></div>
+      </div></details>`; }).join('');
+}
 function adminSheet(h, rows) {
   const nm = trName, legend = LEGEND;
   const batches = [...new Set(rows.map(r => r.batch || ''))].sort();
@@ -1612,20 +1726,38 @@ function adminSheet(h, rows) {
   const cols = [['name', 'Trainee'], ['batch', 'Batch'], ...D.map(d => ['d' + d.day, 'KC D' + d.day]), ['kc', 'Knowledge Checks'], ['tk', 'Takeaways'], ['act', 'Skill Activities'], ['aig', 'AI Grader'], ['tr', 'Trainer'], ['final', 'Final'], ['overall', 'Overall'], ['passed', 'Days passed'], ['result', 'Result']];
   const sel = list.find(r => r.id === scSel);
   const pass = rows.filter(r => r.sys.result === 'Ready').length;
-  app.innerHTML = adminShell(h, admHead('🏅 Scorecards', scBatch ? 'Batch ' + esc(scBatch) : 'All batches', `<span>${rows.length} trainee${rows.length === 1 ? '' : 's'}</span><span>${pass} ready</span>`,
-    `Batch <select id="bsel" aria-label="Batch"><option value="">All batches</option>${batches.map(b => `<option value="${esc(b)}" ${b === scBatch ? 'selected' : ''}>${esc(b || 'No batch')}</option>`).join('')}</select><button type="button" id="csv">⬇ Download</button><button type="button" id="scref">↻ Refresh</button>`) +
-    admCard('🏅 Scores', `${list.length} row${list.length === 1 ? '' : 's'}`, `<p style="margin:0">Click a trainee for their card and Trainer Review. Updates live as they work.</p><div class="tbl"><table><thead><tr>${cols.map(([k, l]) => `<th class="${k === 'name' || k === 'batch' ? '' : 'c'}"><button data-k="${k}">${l}${scSort.k === k ? (scSort.dir > 0 ? ' ▲' : ' ▼') : ''}</button></th>`).join('')}</tr></thead>
-    <tbody>${list.map(r => { const s = {...r.sys, days: r.summary.days}; return `<tr class="rw ${r.id === scSel ? 'on' : ''}" data-id="${esc(r.id)}" tabindex="0"><td><b>${esc(nm(r))}</b></td><td>${esc(r.batch || '–')}</td>${D.map((d, i) => `<td class="c">${chip(s.days?.[i] ?? null)}</td>`).join('')}<td class="c">${chip(s.kc)}</td><td class="c">${chip(s.tk)}</td><td class="c">${chip(s.act)}</td><td class="c">${chip(s.aig)}</td><td class="c">${chip(s.tr)}</td><td class="c">${chip(s.final)}</td><td class="c">${chip(s.overall)}</td><td class="c">${s.passed}/${D.length}</td><td class="c">${resChip(s.result)}</td></tr>`; }).join('') || `<tr><td colspan="${cols.length}" style="white-space:normal">No trainee scores yet. Trainees appear here once they open the course from its shared link and start working. Share it with them as Contributors so their scores can save.</td></tr>`}</tbody></table></div>${legend}`) +
-    (sel ? `<div class="wp"><div class="lbl k">Trainer Review · ${esc(nm(sel))}</div><p style="margin:0">Score each day's work 0–100 and leave a note. It counts as the Trainer Review grading system and the trainee sees it on their Scorecard.</p></div>` + personDetail(sel.state || {days: {}}, nm(sel), RT.rev[sel.id] || null, sel.id) : ''));
-  if (sel) wireReviews(sel.id);
+  const table = `<div class="tbl"><table><thead><tr>${cols.map(([k, l]) => `<th class="${k === 'name' || k === 'batch' ? '' : 'c'}"><button data-k="${k}">${l}${scSort.k === k ? (scSort.dir > 0 ? ' ▲' : ' ▼') : ''}</button></th>`).join('')}</tr></thead>
+    <tbody>${list.map(r => { const s = {...r.sys, days: r.summary.days}; return `<tr class="rw ${r.id === scSel ? 'on' : ''}" data-id="${esc(r.id)}" tabindex="0"><td><b>${esc(nm(r))}</b></td><td>${esc(r.batch || '–')}</td>${D.map((d, i) => `<td class="c">${chip(s.days?.[i] ?? null)}</td>`).join('')}<td class="c">${chip(s.kc)}</td><td class="c">${chip(s.tk)}</td><td class="c">${chip(s.act)}</td><td class="c">${chip(s.aig)}</td><td class="c">${chip(s.tr)}</td><td class="c">${chip(s.final)}</td><td class="c">${chip(s.overall)}</td><td class="c">${s.passed}/${D.length}</td><td class="c">${resChip(s.result)}</td></tr>`; }).join('') || `<tr><td colspan="${cols.length}" style="white-space:normal">No trainee scores yet. Trainees appear here once they open the course from its shared link and start working. Share it with them as Contributors so their scores can save.</td></tr>`}</tbody></table></div>${legend}`;
+  let body;
+  if (sel) {
+    const S = sel.state || {days: {}}, R = RT.rev[sel.id] || null, sy = systems(S, R), asmt = avg([sy.kc, sy.final].filter(fin)), cp = compliance(S);
+    const tabs = [['daily', '📋 Daily Outputs & Day Scores'], ['kc', '✅ Knowledge Checks'], ['sys', '🏅 Grading Systems'], ['sheet', '📊 Batch Scores']];
+    const kcTab = `<div class="tbl"><table><thead><tr><th>Day</th><th>Topic</th><th class="c">Best</th><th class="c">Last</th><th class="c">Attempts</th><th class="c">Status</th></tr></thead><tbody>${D.map(d => { const k = S.days?.[d.day]?.kc; return `<tr><td><b>Day ${d.day}</b></td><td style="white-space:normal">${esc(d.title)}</td><td class="c">${chip(k?.best ?? null)}</td><td class="c">${chip(k?.last ?? null)}</td><td class="c">${k?.attempts || 0}</td><td class="c">${k ? (k.best >= PASS ? '<span class="res ok">Passed</span>' : '<span class="res mid">Below 70%</span>') : '<span class="res no">Not taken</span>'}</td></tr>`; }).join('')}<tr><td><b>Final</b></td><td>Final Assessment · 25 questions</td><td class="c">${chip(S.final?.best ?? null)}</td><td class="c">${chip(S.final?.last ?? null)}</td><td class="c">${S.final?.attempts || 0}</td><td class="c">${S.final ? '<span class="res ok">Taken</span>' : '<span class="res no">Not taken</span>'}</td></tr></tbody></table></div>`;
+    const sysTab = `<div class="systems">${SYS.map(([k, t, x]) => `<div class="sys"><span class="k">${t}</span><span class="v ${tint(sy[k])}">${sy[k] == null ? '–' : sy[k] + '%'}</span><small>${x}</small></div>`).join('')}</div>${legend}`;
+    body = `<div class="bs-sum"><div class="bs-who"><small>Trainee</small><b>${esc(nm(sel))}</b><span>${esc(sel.batch || 'No batch')} · ${sy.passed}/${D.length} days passed</span></div>
+        <div class="bs-p"><small>Overall</small><b class="${tint(sy.overall)}">${sy.overall ?? '–'}${sy.overall == null ? '' : '%'}</b></div>
+        <div class="bs-p"><small>Assessment</small><b class="${tint(asmt)}">${asmt ?? '–'}${asmt == null ? '' : '%'}</b></div>
+        <div class="bs-p"><small>Daily compliance</small><b class="${tint(cp)}">${cp ?? '–'}${cp == null ? '' : '%'}</b></div>
+        <div class="bs-p">${resChip(sy.result)}</div></div>
+      <nav class="bs-tabs" role="tablist">${tabs.map(([k, t]) => `<button type="button" role="tab" data-tab="${k}" aria-selected="${scTab === k}">${t}</button>`).join('')}</nav>
+      <div class="bs-pane">${scTab === 'kc' ? kcTab : scTab === 'sys' ? sysTab : scTab === 'sheet' ? table : `<p class="bs-note">Open a day to see its outputs, what is missing, and to score it. The day score counts as the Trainer Review and the trainee sees your note on their Scorecard.</p>${dailyRows(S, R, sel.id)}`}</div>`;
+  } else body = `<p class="bs-note">Pick a trainee above, or click a row, for their Batch Sheet: daily outputs, missed items and day scores.</p>${table}`;
+  app.innerHTML = adminShell(h, `<div class="bs">
+    <div class="bs-hd"><div><div class="ey">Legal Support Help · US Immigration Law Training</div><h2>🏅 Batch Sheet</h2><div class="sb">${scBatch ? 'Batch ' + esc(scBatch) : 'All batches'} · ${rows.length} trainee${rows.length === 1 ? '' : 's'} · ${pass} ready</div></div>
+      <div class="bs-act"><button type="button" id="csv">⬇ Download</button><button type="button" class="gold" id="scref">↻ Update all scores</button></div>
+      <div class="bs-sel"><label>Batch <select id="bsel" aria-label="Batch"><option value="">All batches</option>${batches.map(b => `<option value="${esc(b)}" ${b === scBatch ? 'selected' : ''}>${esc(b || 'No batch')}</option>`).join('')}</select></label>
+        <label>Trainee <select id="tsel" aria-label="Trainee"><option value="">Whole batch</option>${list.map(r => `<option value="${esc(r.id)}" ${r.id === scSel ? 'selected' : ''}>${esc(nm(r))}</option>`).join('')}</select></label></div></div>
+    ${body}</div>`);
+  if (sel) { wireReviews(sel.id); document.querySelectorAll('.bs-tabs button').forEach(b => b.onclick = () => { scTab = b.dataset.tab; adminPage(); }); }
   document.querySelectorAll('.tbl th button[data-k]').forEach(b => b.onclick = () => { const k = b.dataset.k; scSort = {k, dir: scSort.k === k ? -scSort.dir : (k === 'name' || k === 'batch' ? 1 : -1)}; adminPage(); });
-  document.querySelectorAll('tr.rw').forEach(tr => { const f = () => { scSel = scSel === tr.dataset.id ? null : tr.dataset.id; adminPage(); }; tr.onclick = f; tr.onkeydown = e => { if (e.key === 'Enter') f(); }; });
+  document.querySelectorAll('tr.rw').forEach(tr => { const f = () => { scSel = scSel === tr.dataset.id ? null : tr.dataset.id; scTab = 'daily'; adminPage(); }; tr.onclick = f; tr.onkeydown = e => { if (e.key === 'Enter') f(); }; });
   document.getElementById('bsel').onchange = e => { scBatch = e.target.value; adminPage(); };
+  document.getElementById('tsel').onchange = e => { scSel = e.target.value || null; scTab = 'daily'; adminPage(); };
   const sub = (h.match(/-(csv|review)$/) || [])[1];
   document.getElementById('scref').onclick = () => adminPage();
   if (sub) { history.replaceState(null, '', '#admin'); const cv = document.getElementById('csv');
     if (sub === 'csv') { cv.focus(); setTimeout(() => cv.click(), 0); }
-    else if (sub === 'review' && !sel && list[0]) { scSel = list[0].id; adminPage(); setTimeout(() => document.querySelector('.trv')?.scrollIntoView({block: 'start'}), 50); return; }
+    else if (sub === 'review' && !sel && list[0]) { scSel = list[0].id; scTab = 'daily'; adminPage(); setTimeout(() => document.querySelector('.trv')?.scrollIntoView({block: 'start'}), 50); return; }
     else document.querySelector('.tbl')?.scrollIntoView({block: 'start'}); }
   document.getElementById('csv').onclick = async () => {
     const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
