@@ -12,8 +12,8 @@
    Laid out like the Settlement course's portal simulations: the case file on the left (papers are added as
    you go), the website on the right with its menu, the page for the step lit, what the page shows, and
    "Your move". Step kinds: choice (one answer), fields (type what the page or the file shows), pick (select
-   every item that applies, one point per item). Scored as a share of points; kept as practice, outside the
-   Scorecard.
+   every item that applies, one point per item). Scored as a share of points; the latest attempt counts in the
+   Scorecard's Skill Activities, like the day's five activities.
    ============================================================ */
 window.WEBSIMS = {
   1: {

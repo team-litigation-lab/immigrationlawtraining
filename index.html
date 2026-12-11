@@ -948,7 +948,7 @@ function systems(S, R) {
   const days = D.map(d => S.days?.[d.day] || {});
   const kc = days.map(x => x.kc?.best).filter(fin);
   const tk = days.flatMap(x => Object.values(x.tk || {}).map(t => t.score)).filter(fin);
-  const act = days.flatMap(x => Object.values(x.act || {}).map(a => a.score)).filter(fin);
+  const act = days.flatMap(x => [...Object.values(x.act || {}).map(a => a.score), x.web?.score]).filter(fin);
   const aig = days.flatMap(x => Object.values(x.aig || {}).map(a => a.score)).filter(fin);
   const tr = D.map(d => R?.days?.[d.day]?.score).filter(fin);
   const s = {kc: avg(kc), tk: avg(tk), act: avg(act), aig: avg(aig), tr: avg(tr), final: fin(S.final?.best) ? S.final.best : null};
@@ -962,7 +962,7 @@ const resChip = r => `<span class="res ${r === 'Ready' ? 'ok' : r === 'Below sta
 const SYS = [
   ['kc', 'Knowledge Checks', "Each day's 20-question check; 70% passes and opens the next day"],
   ['tk', 'Takeaways', 'The written Knowledge Check answers, AI-graded against a rubric'],
-  ['act', 'Skill Activities', "Each activity's tasks on the day's case file, latest attempt"],
+  ['act', 'Skill Activities', "Each activity's tasks on the day's case file, and the day's Las Vegas Website Simulator, latest attempt"],
   ['aig', 'AI Grader', "Each activity's written work note, graded against the case file; latest of 3 attempts"],
   ['tr', 'Trainer Review', "Your trainer's score on each day's work, with their note"],
   ['final', 'Final Assessment', 'Twenty-five questions across all five days, best attempt'],
@@ -1010,7 +1010,7 @@ async function loadMyReview() {
 /* ---------- gating ---------- */
 const unlocked = day => day === 1 || RT.trainer || (dp(day - 1).kc?.best ?? -1) >= PASS;
 const seenPct = d => Math.round(100 * dp(d.day).seen.filter(k => k <= d.slides.length).length / d.slides.length);
-const labPct = d => avg(Object.values(dp(d.day).act).map(a => a.score));
+const labPct = d => avg([...Object.values(dp(d.day).act).map(a => a.score), dp(d.day).web?.score].filter(fin));
 
 /* ---------- top bar: the LSH course pattern (logo and course name, then the course's sections) ---------- */
 const PORTAL_URL = 'https://cm-training-activity.pages.dev/programs.html';   // 🎓 the LSH Academy Index, last on the bar as in every LSH course
@@ -1127,7 +1127,7 @@ function hub(kind) {
     ${pageHead(isLab ? 'Practice Lab' : 'Knowledge Checks', isLab ? 'Skill Activities on a live client file · latest attempt counts' : `Twenty questions a day · ${PASS}% opens the next day`)}
     <div class="daygrid">${cards}</div>
     <div class="statband">${isLab
-      ? `<div class="st"><span class="num">${s.act ?? 0}%</span><span class="lbl">Skill Activities average</span></div><div class="st"><span class="num">${D.reduce((a, d) => a + Object.keys(dp(d.day).act).length, 0)} / 25</span><span class="lbl">Activities done</span></div><div class="st"><span class="num">5</span><span class="lbl">Client files</span></div>`
+      ? `<div class="st"><span class="num">${s.act ?? 0}%</span><span class="lbl">Skill Activities average</span></div><div class="st"><span class="num">${D.reduce((a, d) => a + Object.keys(dp(d.day).act).length + (dp(d.day).web ? 1 : 0), 0)} / ${D.reduce((a, d) => a + d.practiceLab.activities.length + (WS_OF(d) ? 1 : 0), 0)}</span><span class="lbl">Activities done</span></div><div class="st"><span class="num">5</span><span class="lbl">Client files</span></div>`
       : `<div class="st"><span class="num">${s.kc ?? 0}%</span><span class="lbl">Knowledge Check average</span></div><div class="st"><span class="num">${s.passed} / ${D.length}</span><span class="lbl">Days passed</span></div><div class="st"><span class="num">${s.tk ?? 0}%</span><span class="lbl">Takeaways average</span></div><a class="st hot" href="#final"><span class="num">${P.final?.best ?? 0}%</span><span class="lbl">🎓 Final Assessment<em>25 questions · open it here</em></span></a>`}
       <a class="st" href="#scorecards"><span class="num">${s.overall ?? 0}%</span><span class="lbl">My Score Card</span></a></div>
     ${homeBar()}
@@ -1270,6 +1270,7 @@ function lessonCardSlide(d) {
   const rows = [
     ['s1', `Classroom Discussion: ${d.title}`, 'Classroom'],
     ...L.activities.map((a, i) => [`lab-${i + 1}`, a.title, 'Read & Do', p.act[a.id]?.score]),
+    ...(WS_OF(d) ? [['web', WS_OF(d).title, 'Website Sim', p.web?.score]] : []),
     ['quiz', `Knowledge Check · 70% opens ${next}`, 'Assessment', p.kc?.best, 1],
     ['quiz-tk', 'Process Questions: Submit', 'Assessment', avg(Object.values(p.tk).map(t => t.score)), 1],
   ];
@@ -1283,7 +1284,7 @@ function lessonCardSlide(d) {
       <div class="fl o">🎯 Objective</div><p class="obj">${esc(d.objective)}</p>
       <div class="fl o">Process Questions / Key Takeaways</div>
       <ul class="kt">${keys.map(k => `<li>${esc(k)}</li>`).join('')}</ul>
-      <div class="flow4" role="img" aria-label="Today: Lesson Deck, then the Practice Lab, then the Knowledge Check, then ${next}"><span class="fs on">▶ Lesson Deck<small>${d.slides.length} slides</small></span><i aria-hidden="true"></i><span class="fs">🧪 Practice Lab<small>${L.activities.length} Skill Activities</small></span><i aria-hidden="true"></i><span class="fs">✅ Knowledge Check<small>${PASS}% to pass</small></span><i aria-hidden="true"></i><span class="fs nx">🔓 ${next[0].toUpperCase() + next.slice(1)}</span></div>
+      <div class="flow4" role="img" aria-label="Today: Lesson Deck, then the Practice Lab, then the Knowledge Check, then ${next}"><span class="fs on">▶ Lesson Deck<small>${d.slides.length} slides</small></span><i aria-hidden="true"></i><span class="fs">🧪 Practice Lab<small>${L.activities.length} Skill Activities${WS_OF(d) ? ' + website sim' : ''}</small></span><i aria-hidden="true"></i><span class="fs">✅ Knowledge Check<small>${PASS}% to pass</small></span><i aria-hidden="true"></i><span class="fs nx">🔓 ${next[0].toUpperCase() + next.slice(1)}</span></div>
       <a class="kpl" href="#day-${d.day}-notes">📝 Key Points and glossary →</a>
     </div></div>`;
 }
@@ -1299,7 +1300,7 @@ function openRoadmap(curDay, curSlide) {
       return `<div class="rm-d ${d.day === curDay ? 'cur' : ''}"><div class="rm-dh"><b>Day ${d.day}</b>${u ? (kb != null ? chip(kb) : '') : '<span class="pill lock">🔒 Locked</span>'}<span>${esc(d.title)}</span></div>
         ${it('', '00', 'Lesson Card', 'Task sequence and focus', d.day === curDay && curSlide === 0)}
         ${d.sections.map((x, i) => it('-s' + x.start, two(i + 1), x.title, `Slides ${x.start}–${x.end}`, d.day === curDay && curSlide >= x.start && curSlide <= x.end)).join('')}
-        ${it('-lab', '🧪', 'Practice Lab', '5 Skill Activities')}${it('-quiz', '✅', 'Knowledge Check', '20 questions · 70% to pass')}</div>`; }).join('')}</div></div>`;
+        ${it('-lab', '🧪', 'Practice Lab', '5 Skill Activities + Website Simulator')}${it('-quiz', '✅', 'Knowledge Check', '20 questions · 70% to pass')}</div>`; }).join('')}</div></div>`;
   document.body.appendChild(w);
   const close = () => { closeRoadmap(); back?.focus?.(); };
   w.querySelector('#rmx').onclick = close;
@@ -1427,14 +1428,14 @@ function labShell(d, k, main) {
 /* ---------- 🌐 Las Vegas Website Simulators (#day-N-web): data/websims.js ----------
    The Practice Lab layout of the LSH portal simulations: the case file on the left (papers arrive as you go), the
    practice copy of the website on the right (address bar, practice banner with the real site, menu with the step's
-   page lit, what the page shows, Your move). Practice only: kept under dp(day).web, outside the Scorecard. */
+   page lit, what the page shows, Your move). Scored like a Skill Activity: the latest attempt (dp(day).web.score) counts in the Scorecard's Skill Activities. */
 const WS_OF = d => (window.WEBSIMS || {})[d.day] || null;
 const WSRUN = {};
 const wsPts = st => st.t === 'fields' ? st.fields.length : st.t === 'pick' ? st.items.length : 1;
 function webSide(d, k) {
   const w = WS_OF(d); if (!w) return '';
   const r = dp(d.day).web, on = k === 'web';
-  return `<a class="la ws-la ${on ? 'on' : r ? 'ok' : ''}" href="#day-${d.day}-web" ${on ? 'aria-current="step"' : ''}><span class="b">🌐</span><span class="t">${esc(w.title)}<small>Website Simulator · ${r ? 'best ' + r.best + '%' : (w.minutes || 10) + ' min'}</small></span></a>`;
+  return `<a class="la ws-la ${on ? 'on' : r ? 'ok' : ''}" href="#day-${d.day}-web" ${on ? 'aria-current="step"' : ''}><span class="b">🌐</span><span class="t">${esc(w.title)}<small>Website Simulator · ${r ? r.score + '%' : (w.minutes || 10) + ' min'}</small></span></a>`;
 }
 function webSim(d) {
   const w = WS_OF(d), run = WSRUN[d.day] ||= {at: 0, pts: 0, got: 0, answered: false, started: false, input: null, res: []}, S = w.site, st = w.steps[run.at], done = run.at >= w.steps.length;
@@ -1446,11 +1447,11 @@ function webSim(d) {
   const page = done ? S.nav[S.nav.length - 1] : (st.page || S.nav[0]);
   const id = `ws${d.day}`;
   let body;
-  if (!run.started) body = `<div class="ws-intro"><h4>${esc(w.title)}</h4><p>${esc(w.intro)}</p><p class="ws-meta">${w.steps.length} steps · scored out of 100 · practice: not part of your Scorecard${rec ? ` · your best so far: ${rec.best}%` : ''}</p><button class="btn pri" id="wsgo">Start the simulation →</button></div>`;
+  if (!run.started) body = `<div class="ws-intro"><h4>${esc(w.title)}</h4><p>${esc(w.intro)}</p><p class="ws-meta">${w.steps.length} steps · scored out of 100 · counts in your Scorecard as a Skill Activity (latest attempt)${rec ? ` · your last score: ${rec.score}%` : ''}</p><button class="btn pri" id="wsgo">Start the simulation →</button></div>`;
   else if (done) { const sc = Math.round(100 * run.got / max);
     body = `<div class="ws-intro"><h4>Simulation complete: ${sc}%</h4><p>${run.got} of ${max} points. ${sc >= 85 ? 'Well done: you used the site the way the job does.' : sc >= 70 ? 'Good work. Review the steps you missed below.' : 'Review the feedback below, then try again.'}</p>
       <ul class="ws-rv">${w.steps.map((x, i) => `<li class="${run.res[i] === wsPts(x) ? 'ok' : 'no'}"><span>${i + 1}. ${esc(x.q)}</span><b>${run.res[i] ?? 0}/${wsPts(x)}</b></li>`).join('')}</ul>
-      <div class="ws-next"><button class="btn lt" id="wsagain">Try again</button><a class="btn pri" href="#day-${d.day}-quiz">Knowledge Check →</a></div></div>`; }
+      <div class="ws-next"><button class="btn lt" id="wsagain">Try again</button><span class="ws-meta">Saved to your Scorecard.</span><a class="btn pri" href="#day-${d.day}-quiz">Knowledge Check →</a></div></div>`; }
   else {
     const scr = (st.screen || []).length ? `<div class="ws-screen">${st.screen.map((l, i) => `<div class="${i ? '' : 'h'}">${esc(l)}</div>`).join('')}</div>` : '';
     let ask = '';
@@ -1470,7 +1471,7 @@ function webSim(d) {
       <div class="ws-banner">🧪 Practice copy · Not the real website · Nothing you enter is sent anywhere · <a href="${S.real}" target="_blank" rel="noopener">Real site: ${esc(S.realName)} ↗</a></div>
       <div class="ws-sh"><span class="ws-logo">LSH</span><div><b>${esc(S.brand)}</b><small>${esc(S.tag)}</small></div><span class="ws-user">👤 Alvarez Immigration Law · practice account</span></div>
       <div class="ws-sb"><nav class="ws-nav" aria-label="${esc(S.name)} menu">${S.nav.map(n => `<span class="${n === page && run.started ? 'on' : ''}">${esc(n)}</span>`).join('')}</nav><div class="ws-main">${body}</div></div></div>`;
-  app.innerHTML = labShell(d, 'web', `<div class="l4h"><div><h2>${esc(w.title)} <span class="sa">Website Simulator</span></h2><p><b>Site:</b> a practice copy of ${esc(S.name)}, used by legal assistants in Las Vegas.</p></div><span class="pill">${w.minutes || 10} min</span>${rec ? chip(rec.best, 'Best ' + rec.best + '%') : ''}</div>
+  app.innerHTML = labShell(d, 'web', `<div class="l4h"><div><h2>${esc(w.title)} <span class="sa">Website Simulator</span></h2><p><b>Site:</b> a practice copy of ${esc(S.name)}, used by legal assistants in Las Vegas.</p></div><span class="pill">${w.minutes || 10} min</span>${rec ? chip(rec.score, 'Last ' + rec.score + '%') : ''}</div>
     <div class="ws-box">${head}<div class="ws-work">${file}${site}</div></div>`);
   const $w = s => app.querySelector(s), rerender = () => { webSim(d); const m = app.querySelector('.ws-main'); if (m) m.scrollTop = 0; };
   if (!run.started) { $w('#wsgo').onclick = () => { run.started = true; rerender(); }; return; }
@@ -1497,7 +1498,7 @@ const toastWs = m => { const el = app.querySelector('.ws-main'); if (!el) return
 const caseBanner = L => `<div class="case4"><span aria-hidden="true">📁</span><div><small>Your Case</small><b>${esc(L.caseFile.client)}</b> · ${esc(L.caseFile.matter)}</div></div>`;
 function labHome(d) {
   const L = d.practiceLab, p = dp(d.day), lp = labPct(d), fa = firstOpenAct(d) || 1;
-  app.innerHTML = labShell(d, 0, `<div class="l4h"><div><h2>${esc(L.title)} <span class="sa">Practice Lab</span></h2><p>Five graded Skill Activities on one client file, each with an AI-graded work note. Latest attempt counts; all feed your Scorecard.</p></div>${lp == null ? '' : chip(lp, 'Lab ' + lp + '%')}</div>
+  app.innerHTML = labShell(d, 0, `<div class="l4h"><div><h2>${esc(L.title)} <span class="sa">Practice Lab</span></h2><p>Five graded Skill Activities on one client file, each with an AI-graded work note, plus a Las Vegas Website Simulator. Latest attempt counts; all feed your Scorecard.</p></div>${lp == null ? '' : chip(lp, 'Lab ' + lp + '%')}</div>
     ${caseBanner(L)}
     <div class="l4b one"><div class="wp">
       <div><div class="lbl">Situation</div><p>${esc(L.caseFile.summary)}</p></div>
@@ -1774,6 +1775,7 @@ function personDetail(S, name, R, editId) {
   <div class="wp"><div class="lbl k">${esc(name)} · by day</div><div class="dgrid">${D.map(d => { const x = S.days?.[d.day] || {}, rv = R?.days?.[d.day];
     return `<div class="dd"><h3>Day ${d.day}</h3><div class="kv">Knowledge Check ${chip(x.kc?.best ?? null)}</div><div class="kv">Attempts <span>${x.kc?.attempts || 0}</span></div>
     ${d.practiceLab.activities.map((a, i) => `<div class="kv"><span>${two(i + 1)} ${esc(a.title)}</span><span style="display:flex;flex-direction:column;gap:3px;align-items:flex-end">${chip(x.act?.[a.id]?.score ?? null, x.act?.[a.id] ? 'Tasks ' + x.act[a.id].score + '%' : null)}${chip(x.aig?.[a.id]?.score ?? null, x.aig?.[a.id] ? (x.aig[a.id].by === 'self' ? 'Self ' : 'AI ') + x.aig[a.id].score + '%' : null)}</span></div>`).join('')}
+    ${WS_OF(d) ? `<div class="kv"><span>🌐 ${esc(WS_OF(d).title)}</span><span class="kvc">${chip(x.web?.score ?? null, x.web ? 'Website ' + x.web.score + '%' : null)}</span></div>` : ''}
     ${d.takeaways.map((t, i) => `<div class="kv"><span>Takeaway ${i + 1}${x.tk?.[i]?.by === 'self' ? ' (self)' : ''}</span>${chip(x.tk?.[i]?.score ?? null)}</div>`).join('')}
     <div class="kv"><span>Trainer Review</span>${chip(rv?.score ?? null)}</div>${rv?.note && !editId ? `<p style="font-size:14px;margin:4px 0 0"><b>Trainer:</b> ${esc(rv.note)}</p>` : ''}
     ${editId ? `<div class="trv" data-day="${d.day}"><input type="number" min="0" max="100" inputmode="numeric" aria-label="Day ${d.day} trainer score" placeholder="Score 0–100" value="${rv?.score ?? ''}"><button class="btn pri" type="button">Save</button><textarea aria-label="Day ${d.day} trainer note" placeholder="Note to the trainee">${esc(rv?.note || '')}</textarea></div>` : ''}
@@ -1815,6 +1817,7 @@ function dayMissing(S, d) {
   const acts = d.practiceLab.activities;
   const noAct = acts.filter(a => !x.act?.[a.id]), noNote = acts.filter(a => x.act?.[a.id] && x.aig?.[a.id]?.score == null);
   if (noAct.length) out.push(`${noAct.length} Skill Activit${noAct.length > 1 ? 'ies' : 'y'} not submitted: ${noAct.map(a => esc(a.title)).join('; ')}`);
+  if (WS_OF(d) && !x.web) out.push(`Website Simulator not completed: ${esc(WS_OF(d).title)}`);
   if (noNote.length) out.push(`${noNote.length} work note${noNote.length > 1 ? 's' : ''} not graded yet`);
   const tkN = d.takeaways.filter((t, i) => x.tk?.[i]?.score == null).length;
   if (tkN) out.push(`${tkN} Takeaway${tkN > 1 ? 's' : ''} not answered`);
@@ -1825,19 +1828,21 @@ function dayMissing(S, d) {
 function compliance(S) {
   let got = 0, all = 0;
   D.forEach(d => { const x = S.days?.[d.day] || {}; d.practiceLab.activities.forEach(a => { all += 2; if (x.act?.[a.id]) got++; if (x.aig?.[a.id]?.score != null) got++; });
+    if (WS_OF(d)) { all++; if (x.web) got++; }
     d.takeaways.forEach((t, i) => { all++; if (x.tk?.[i]?.score != null) got++; }); all++; if ((x.kc?.best ?? -1) >= PASS) got++; });
   return all ? Math.round(100 * got / all) : null;
 }
 function dailyRows(S, R, id) {
   return D.map((d, n) => { const x = S.days?.[d.day] || {}, rv = R?.days?.[d.day], miss = dayMissing(S, d);
     const acts = d.practiceLab.activities, has = x.kc || Object.keys(x.act || {}).length;
-    const tasks = avg(acts.map(a => x.act?.[a.id]?.score).filter(fin)), notes = avg(acts.map(a => x.aig?.[a.id]?.score).filter(fin));
+    const tasks = avg([...acts.map(a => x.act?.[a.id]?.score), x.web?.score].filter(fin)), notes = avg(acts.map(a => x.aig?.[a.id]?.score).filter(fin));
     return `<details class="dr" ${n === 0 || has ? 'open' : ''}><summary><span class="dn">Day ${d.day}</span><span class="dt">${esc(d.title)}</span>
       <span class="dc"><em>Check</em>${chip(x.kc?.best ?? null)}</span><span class="dc"><em>Tasks</em>${chip(tasks)}</span><span class="dc"><em>Notes</em>${chip(notes)}</span><span class="dc"><em>Trainer</em>${chip(rv?.score ?? null)}</span>${miss.length ? `<span class="mz">⚠ ${miss.length} issue${miss.length > 1 ? 's' : ''}</span>` : '<span class="mz ok">✓ Complete</span>'}</summary>
       <div class="drb">
         ${miss.length ? `<div class="alert"><b>⚠ Needs attention</b><ul>${miss.map(m => `<li>${m}</li>`).join('')}</ul></div>` : ''}
         <div class="drg"><div><div class="lbl">Daily outputs</div>
           ${acts.map((a, i) => `<div class="kv"><span>${two(i + 1)} ${esc(a.title)}</span><span class="kvc">${chip(x.act?.[a.id]?.score ?? null, x.act?.[a.id] ? 'Tasks ' + x.act[a.id].score + '%' : null)}${chip(x.aig?.[a.id]?.score ?? null, x.aig?.[a.id] ? (x.aig[a.id].by === 'self' ? 'Self ' : 'AI ') + x.aig[a.id].score + '%' : null)}</span></div>`).join('')}
+          ${WS_OF(d) ? `<div class="kv"><span>🌐 ${esc(WS_OF(d).title)}</span><span class="kvc">${chip(x.web?.score ?? null, x.web ? 'Website ' + x.web.score + '%' : null)}</span></div>` : ''}
           ${d.takeaways.map((t, i) => `<div class="kv"><span>Takeaway ${i + 1}${x.tk?.[i]?.by === 'self' ? ' (self)' : ''}</span>${chip(x.tk?.[i]?.score ?? null)}</div>`).join('')}
           <div class="kv"><span>Knowledge Check · ${x.kc?.attempts || 0} attempt${x.kc?.attempts === 1 ? '' : 's'}</span>${chip(x.kc?.best ?? null)}</div></div>
         <div><div class="lbl">Day score · Trainer Review</div>
