@@ -840,6 +840,61 @@ table.rk tr.h-n{color:#475569}
   main.fit .tips4{flex:none;max-height:30%;overflow:auto}
 }
 @media(max-width:1000px){.l4{grid-template-columns:minmax(0,1fr)}.l4s{flex-direction:row;overflow-x:auto;padding:8px}.l4sh{display:none}.la{flex:none;max-width:230px}.l4b{grid-template-columns:minmax(0,1fr);padding:10px 12px}.case4{align-items:flex-start;margin-inline:12px}.l4h{padding:10px 12px}.l4a{padding:0 12px 12px}}
+
+/* 🌐 Website Simulator: the case file beside a practice copy of the website (the LSH portal-simulation layout) */
+.ws-box{display:flex;flex-direction:column;gap:8px;padding:10px 14px 12px;min-height:0}
+.ws-head{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ws-head .mono{display:inline-flex;align-items:center;gap:8px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:800;color:#1A2238}
+.ws-dots{display:inline-flex;gap:4px}.ws-dots i{width:9px;height:9px;border-radius:50%;background:#D5D9E6}.ws-dots i.on{background:#D97706}.ws-dots i.done{background:#1A2238}
+.ws-work{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:12px;align-items:start}
+.ws-file{background:#FFFDF8;border:1px solid #E7DFCF;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.ws-file-h{background:#1A2238;color:#fff;padding:8px 14px;font-size:14px;font-weight:700;line-height:1.35;border-bottom:3px solid #F59E0B}.ws-file-h b{color:#FCD34D}
+.ws-doc{padding:10px;display:flex;flex-direction:column;gap:8px;background:#E5E7EB}
+.ws-paper{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);padding:8px 12px;font-size:14.5px;line-height:1.45;color:#111827}
+.ws-paper p{margin:3px 0}.ws-ph{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#B45309;border-bottom:1px solid #E5E7EB;padding-bottom:3px;margin-bottom:4px}
+.ws-paper.fresh{outline:2px solid #3B82F6}
+.ws-site{background:#fff;border:1px solid #C9D2E3;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.ws-url{display:flex;align-items:center;gap:10px;background:#E8EBF2;padding:6px 10px}
+.ws-tl{display:inline-flex;gap:5px}.ws-tl i{width:10px;height:10px;border-radius:50%;background:#FF5F57}.ws-tl i:nth-child(2){background:#FEBC2E}.ws-tl i:nth-child(3){background:#28C840}
+.ws-addr{flex:1;min-width:0;background:#fff;border-radius:999px;padding:3px 12px;font:600 13px ui-monospace,Menlo,monospace;color:#3C4A63;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ws-banner{background:#FFF4CC;color:#6B4E00;font-weight:800;font-size:13px;padding:4px 12px;border-bottom:1px solid #E9D48A}.ws-banner a{color:#7C2D12}
+.ws-sh{display:flex;align-items:center;gap:12px;background:var(--site);color:#fff;padding:8px 16px}
+.ws-sh b{display:block;font-size:17px;letter-spacing:.08em}.ws-sh small{display:block;opacity:.85;font-size:12px}
+.ws-logo{font-weight:900;font-size:13px;background:#fff;color:var(--site);border-radius:6px;padding:3px 6px;letter-spacing:.04em}
+.ws-sh>div{min-width:0}
+.ws-user{margin-left:auto;flex:none;max-width:160px;font-size:12px;line-height:1.3;opacity:.9;text-align:right}
+.ws-sb{display:flex;min-height:0}
+.ws-nav{display:flex;flex-direction:column;gap:2px;background:#F2F4F8;padding:8px;min-width:170px;border-right:1px solid #DDE3EE}
+.ws-nav span{padding:6px 10px;border-radius:6px;font-size:14px;color:#3C4A63}.ws-nav span.on{background:var(--site);color:#fff;font-weight:800}
+.ws-main{flex:1;min-width:0;padding:12px 18px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.ws-main h4{align-self:stretch;margin:0;color:var(--site);font-size:19px;border-bottom:2px solid var(--site);padding-bottom:4px}
+.ws-screen{align-self:stretch;background:#FAFBFD;border:1px solid #DDE3EE;border-radius:8px;padding:6px 10px;font-size:14.5px;font-weight:600;line-height:1.45;color:#1F2937}.ws-screen .h{font-weight:800;color:var(--site)}
+.ws-move{font-size:12.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#B91C1C}
+.ws-q{margin:0;font-size:19px;font-weight:800;line-height:1.3;color:#1A2238}
+.ws-opts,.ws-fields,.ws-picks{align-self:stretch;display:flex;flex-direction:column;gap:7px}
+.ws-opt{text-align:left;font:inherit;font-size:16px;font-weight:700;line-height:1.35;padding:9px 14px;border-radius:10px;border:1.5px solid #CFD4E2;background:#fff;color:#1A2238;cursor:pointer}
+.ws-opt:hover:not(:disabled){border-color:var(--site);background:#F8FAFC}.ws-opt:disabled{cursor:default;opacity:.75}
+.ws-opt.ok{border-color:#15803D;background:#E3F3EA;opacity:1}.ws-opt.bad{border-color:#B91C1C;background:#FBE4E1;opacity:1}
+.ws-field{display:flex;flex-direction:column;gap:3px}.ws-field span{font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#4A5160}
+.ws-field input{font:inherit;font-size:17px;font-weight:700;padding:8px 12px;border-radius:10px;border:1.5px solid #CFD4E2}
+.ws-field input.ok{border-color:#15803D;background:#E3F3EA}.ws-field input.bad{border-color:#B91C1C;background:#FBE4E1}.ws-field small{color:#8A1C12;font-weight:700}
+.ws-pick{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:1.5px solid #C9D2E3;border-radius:10px;padding:7px 12px;font-size:15.5px;font-weight:700;cursor:pointer;background:#fff}
+.ws-pick input{width:18px;height:18px;flex:none;margin:0}.ws-pick.ok{background:#E3F3EA;border-color:#86C9A0}.ws-pick.bad{background:#FBE4E1;border-color:#E8A49B}.ws-pick em{font-size:12px;font-style:normal;color:#15803D;margin-left:auto}
+.ws-fb{align-self:stretch;padding:8px 12px;border-radius:10px;font-size:15px;font-weight:600;line-height:1.4}.ws-fb.ok{background:#E3F3EA;color:#0E5A3A}.ws-fb.no{background:#FBE4E1;color:#8A1C12}
+.ws-warn{color:#B91C1C;font-weight:800;font-size:14px}
+.ws-intro{align-self:stretch;display:flex;flex-direction:column;gap:8px}.ws-intro h4{border:0}.ws-intro p{margin:0;font-size:16.5px;font-weight:600;line-height:1.5;color:#1F2937}.ws-intro .btn{align-self:flex-start}
+.ws-meta{color:#475569!important;font-size:14px!important;font-weight:700!important}
+.ws-rv{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}.ws-rv li{display:flex;justify-content:space-between;gap:12px;padding:6px 12px;border-radius:8px;font-size:14.5px;font-weight:700}.ws-rv li.ok{background:#E3F3EA;color:#0E5A3A}.ws-rv li.no{background:#FBE4E1;color:#8A1C12}
+.ws-next{display:flex;gap:8px;flex-wrap:wrap}
+@media(min-width:1001px) and (min-height:480px){
+  main.fit .ws-box{flex:1;min-height:0}
+  main.fit .ws-work{flex:1;min-height:0;align-items:stretch;grid-template-rows:minmax(0,1fr)}
+  main.fit .ws-file,main.fit .ws-site{min-height:0}
+  main.fit .ws-doc{flex:1;min-height:0;overflow:auto;scrollbar-width:thin}
+  main.fit .ws-sb{flex:1}
+  main.fit .ws-nav,main.fit .ws-main{overflow:auto;scrollbar-width:thin}
+}
+@media(max-width:1000px){.ws-work{grid-template-columns:minmax(0,1fr)}.ws-sb{flex-direction:column}.ws-nav{flex-direction:row;flex-wrap:wrap;min-width:0;border-right:0;border-bottom:1px solid #DDE3EE}.ws-sh{flex-wrap:wrap}.ws-user{margin-left:0;white-space:normal}.ws-box{padding:10px 12px}}
 </style>
 
 <header class="bar">
@@ -852,6 +907,7 @@ table.rk tr.h-n{color:#475569}
 <footer class="band foot"><div class="wrap fnav" id="fnav"></div><div class="wrap"><b>© 2026 Legal Support Help. All Rights Reserved.</b> · LSH US Immigration Law Training · Lab case files use fictional clients for practice.</div></footer>
 
 <script src="data/course.js"></script>
+<script src="data/websims.js"></script>
 <script src="grading.js"></script>
 <script>
 {
@@ -1358,14 +1414,86 @@ function labShell(d, k, main) {
   const L = d.practiceLab, p = dp(d.day), n = L.activities.length, kcOk = (p.kc?.best ?? -1) >= PASS;
   const side = L.activities.map((a, i) => { const r = p.act[a.id], on = i + 1 === k;
     return `<a class="la ${on ? 'on' : r ? 'ok' : ''}" href="#day-${d.day}-lab-${i + 1}" ${on ? 'aria-current="step"' : ''}><span class="b">${r && !on ? '✓' : i + 1}</span><span class="t">${esc(a.title)}<small>${r ? r.score + '%' : (a.minutes || 10) + ' min'}</small></span></a>`; }).join('')
+    + webSide(d, k)
     + `<a class="la ${kcOk ? 'ok' : ''}" href="#day-${d.day}-quiz"><span class="b">${kcOk ? '✓' : n + 1}</span><span class="t">Knowledge Check<small>${PASS}% to pass</small></span></a>`;
   return `<section class="band"><div class="wrap"><div class="lc lab4">
-    <div class="crumb"><a class="backp" href="#day-${d.day}">← Back to Day ${d.day}</a><span>Practice Lab · Day ${d.day} · ${k ? `Activity ${k} of ${n} · <b>${esc(L.activities[k - 1].title)}</b>` : `<b>${esc(L.title)}</b>`}</span></div>
+    <div class="crumb"><a class="backp" href="#day-${d.day}">← Back to Day ${d.day}</a><span>Practice Lab · Day ${d.day} · ${k === 'web' ? `Website Simulator · <b>${esc(WS_OF(d).title)}</b>` : k ? `Activity ${k} of ${n} · <b>${esc(L.activities[k - 1].title)}</b>` : `<b>${esc(L.title)}</b>`}</span></div>
     <div class="l4"><aside class="l4s"><div class="l4sh">Day ${d.day}'s Activities</div><a class="la ${k ? '' : 'on'}" href="#day-${d.day}-lab"><span class="b">📂</span><span class="t">Case File<small>${esc(L.caseFile.client.split(' (')[0])}</small></span></a>${side}</aside>
     <div class="l4m">${main}</div></div>
     ${flowBar(d)}
   </div></div></section>`;
 }
+
+/* ---------- 🌐 Las Vegas Website Simulators (#day-N-web): data/websims.js ----------
+   The Practice Lab layout of the LSH portal simulations: the case file on the left (papers arrive as you go), the
+   practice copy of the website on the right (address bar, practice banner with the real site, menu with the step's
+   page lit, what the page shows, Your move). Practice only: kept under dp(day).web, outside the Scorecard. */
+const WS_OF = d => (window.WEBSIMS || {})[d.day] || null;
+const WSRUN = {};
+const wsPts = st => st.t === 'fields' ? st.fields.length : st.t === 'pick' ? st.items.length : 1;
+function webSide(d, k) {
+  const w = WS_OF(d); if (!w) return '';
+  const r = dp(d.day).web, on = k === 'web';
+  return `<a class="la ws-la ${on ? 'on' : r ? 'ok' : ''}" href="#day-${d.day}-web" ${on ? 'aria-current="step"' : ''}><span class="b">🌐</span><span class="t">${esc(w.title)}<small>Website Simulator · ${r ? 'best ' + r.best + '%' : (w.minutes || 10) + ' min'}</small></span></a>`;
+}
+function webSim(d) {
+  const w = WS_OF(d), run = WSRUN[d.day] ||= {at: 0, pts: 0, got: 0, answered: false, started: false, input: null, res: []}, S = w.site, st = w.steps[run.at], done = run.at >= w.steps.length;
+  const max = w.steps.reduce((a, x) => a + wsPts(x), 0), rec = dp(d.day).web;
+  const papers = w.steps.filter((x, i) => x.issues && (i < run.at || (i === run.at && run.answered))).map(x => x.issues);
+  const file = `<section class="ws-file" aria-label="Case file"><div class="ws-file-h">📂 Case file · <b>${esc(w.client)}</b></div><div class="ws-doc">
+      <div class="ws-paper"><div class="ws-ph">Intake summary</div>${w.brief.map(l => `<p>${esc(l)}</p>`).join('')}</div>
+      ${papers.map((x, i) => `<div class="ws-paper ${i === papers.length - 1 && run.answered ? 'fresh' : ''}"><div class="ws-ph">${esc(x.title)}</div>${x.lines.map(l => `<p>${esc(l)}</p>`).join('')}</div>`).join('')}</div></section>`;
+  const page = done ? S.nav[S.nav.length - 1] : (st.page || S.nav[0]);
+  const id = `ws${d.day}`;
+  let body;
+  if (!run.started) body = `<div class="ws-intro"><h4>${esc(w.title)}</h4><p>${esc(w.intro)}</p><p class="ws-meta">${w.steps.length} steps · scored out of 100 · practice: not part of your Scorecard${rec ? ` · your best so far: ${rec.best}%` : ''}</p><button class="btn pri" id="wsgo">Start the simulation →</button></div>`;
+  else if (done) { const sc = Math.round(100 * run.got / max);
+    body = `<div class="ws-intro"><h4>Simulation complete: ${sc}%</h4><p>${run.got} of ${max} points. ${sc >= 85 ? 'Well done: you used the site the way the job does.' : sc >= 70 ? 'Good work. Review the steps you missed below.' : 'Review the feedback below, then try again.'}</p>
+      <ul class="ws-rv">${w.steps.map((x, i) => `<li class="${run.res[i] === wsPts(x) ? 'ok' : 'no'}"><span>${i + 1}. ${esc(x.q)}</span><b>${run.res[i] ?? 0}/${wsPts(x)}</b></li>`).join('')}</ul>
+      <div class="ws-next"><button class="btn lt" id="wsagain">Try again</button><a class="btn pri" href="#day-${d.day}-quiz">Knowledge Check →</a></div></div>`; }
+  else {
+    const scr = (st.screen || []).length ? `<div class="ws-screen">${st.screen.map((l, i) => `<div class="${i ? '' : 'h'}">${esc(l)}</div>`).join('')}</div>` : '';
+    let ask = '';
+    if (st.t === 'choice') ask = `<div class="ws-opts">${st.options.map((o, i) => `<button type="button" class="ws-opt ${run.answered ? (o.ok ? 'ok' : run.input === i ? 'bad' : '') : ''}" data-i="${i}" ${run.answered ? 'disabled' : ''}>${esc(o.a)}</button>`).join('')}</div>`;
+    else if (st.t === 'fields') ask = `<div class="ws-fields">${st.fields.map((f, i) => { const v = run.answered ? run.input[i] : '', ok = run.answered && new RegExp(f.re, 'i').test(v.trim());
+        return `<label class="ws-field"><span>${esc(f.label)}</span><input id="${id}f${i}" value="${esc(v)}" ${run.answered ? 'disabled' : ''} class="${run.answered ? (ok ? 'ok' : 'bad') : ''}" autocomplete="off">${run.answered && !ok ? `<small>Answer: ${esc(f.answer)}</small>` : ''}</label>`; }).join('')}</div>`;
+    else if (st.t === 'pick') ask = `<div class="ws-picks">${st.items.map((it, i) => { const on = run.answered && run.input.includes(i), right = on === !!it.ok;
+        return `<label class="ws-pick ${run.answered ? (right ? 'ok' : 'bad') : ''}"><input type="checkbox" value="${i}" ${on ? 'checked' : ''} ${run.answered ? 'disabled' : ''}><span>${esc(it.a)}</span>${run.answered && it.ok ? '<em>should be selected</em>' : ''}</label>`; }).join('')}</div>`;
+    const fbTxt = st.t === 'choice' ? (run.answered ? st.options[run.input].fb : '') : (st.fb || '');
+    const ok = run.answered && run.res[run.at] === wsPts(st);
+    body = `<h4>${esc(page)}</h4>${scr}<div class="ws-move">Your move</div><p class="ws-q">${esc(st.q)}</p>${ask}
+      ${run.answered ? `<div class="ws-fb ${ok ? 'ok' : 'no'}"><b>${ok ? 'Correct.' : run.res[run.at] ? `${run.res[run.at]} of ${wsPts(st)} right.` : 'Not quite.'}</b> ${esc(fbTxt)}</div><button class="btn pri" id="wsnext">${run.at + 1 < w.steps.length ? 'Next step →' : 'See your score →'}</button>`
+        : st.t !== 'choice' ? `<button class="btn pri" id="wscheck">Check</button>` : ''}`;
+  }
+  const head = run.started ? `<div class="ws-head"><span class="mono">🎯 Step ${Math.min(run.at + 1, w.steps.length)} of ${w.steps.length}<span class="ws-dots">${w.steps.map((x, i) => `<i class="${i < run.at ? 'done' : i === run.at && !done ? 'on' : ''}"></i>`).join('')}</span></span><span class="mono">Score so far: ${run.got}</span></div>` : '';
+  const site = `<div class="ws-site" style="--site:${S.color}"><div class="ws-url"><span class="ws-tl"><i></i><i></i><i></i></span><span class="ws-addr">🔒 ${esc(S.url)}/${esc(page.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}</span></div>
+      <div class="ws-banner">🧪 Practice copy · Not the real website · Nothing you enter is sent anywhere · <a href="${S.real}" target="_blank" rel="noopener">Real site: ${esc(S.realName)} ↗</a></div>
+      <div class="ws-sh"><span class="ws-logo">LSH</span><div><b>${esc(S.brand)}</b><small>${esc(S.tag)}</small></div><span class="ws-user">👤 Alvarez Immigration Law · practice account</span></div>
+      <div class="ws-sb"><nav class="ws-nav" aria-label="${esc(S.name)} menu">${S.nav.map(n => `<span class="${n === page && run.started ? 'on' : ''}">${esc(n)}</span>`).join('')}</nav><div class="ws-main">${body}</div></div></div>`;
+  app.innerHTML = labShell(d, 'web', `<div class="l4h"><div><h2>${esc(w.title)} <span class="sa">Website Simulator</span></h2><p><b>Site:</b> a practice copy of ${esc(S.name)}, used by legal assistants in Las Vegas.</p></div><span class="pill">${w.minutes || 10} min</span>${rec ? chip(rec.best, 'Best ' + rec.best + '%') : ''}</div>
+    <div class="ws-box">${head}<div class="ws-work">${file}${site}</div></div>`);
+  const $w = s => app.querySelector(s), rerender = () => { webSim(d); const m = app.querySelector('.ws-main'); if (m) m.scrollTop = 0; };
+  if (!run.started) { $w('#wsgo').onclick = () => { run.started = true; rerender(); }; return; }
+  if (done) { $w('#wsagain').onclick = () => { WSRUN[d.day] = {at: 0, pts: 0, got: 0, answered: false, started: true, input: null, res: []}; rerender(); }; return; }
+  const record = (v, input) => { run.answered = true; run.input = input; run.res[run.at] = v; run.got += v; rerender(); };
+  if (!run.answered) {
+    if (st.t === 'choice') app.querySelectorAll('.ws-opt').forEach(b => b.onclick = () => record(st.options[+b.dataset.i].ok ? 1 : 0, +b.dataset.i));
+    else $w('#wscheck').onclick = () => {
+      if (st.t === 'fields') { const v = st.fields.map((f, i) => $w(`#${id}f${i}`).value || '');
+        if (v.some(x => !x.trim())) { toastWs('Fill in every box first.'); return; }
+        record(st.fields.filter((f, i) => new RegExp(f.re, 'i').test(v[i].trim())).length, v); }
+      else { const on = [...app.querySelectorAll('.ws-pick input:checked')].map(x => +x.value);
+        if (!on.length) { toastWs('Select at least one item.'); return; }
+        record(st.items.filter((it, i) => on.includes(i) === !!it.ok).length, on); }
+    };
+  } else $w('#wsnext').onclick = () => {
+    run.at++; run.answered = false; run.input = null;
+    if (run.at >= w.steps.length) { const sc = Math.round(100 * run.got / max), p = dp(d.day), r = p.web;
+      p.web = {score: sc, best: Math.max(r?.best || 0, sc), attempts: (r?.attempts || 0) + 1, at: new Date().toISOString()}; save(); }
+    rerender();
+  };
+}
+const toastWs = m => { const el = app.querySelector('.ws-main'); if (!el) return; let t = el.querySelector('.ws-warn'); if (!t) { t = document.createElement('div'); t.className = 'ws-warn'; el.appendChild(t); } t.textContent = m; };
 const caseBanner = L => `<div class="case4"><span aria-hidden="true">📁</span><div><small>Your Case</small><b>${esc(L.caseFile.client)}</b> · ${esc(L.caseFile.matter)}</div></div>`;
 function labHome(d) {
   const L = d.practiceLab, p = dp(d.day), lp = labPct(d), fa = firstOpenAct(d) || 1;
@@ -1375,7 +1503,7 @@ function labHome(d) {
       <div><div class="lbl">Situation</div><p>${esc(L.caseFile.summary)}</p></div>
       <div><div class="lbl">Your Role</div><p>${esc(L.role)}. Atty. Maya Alvarez supervises the file and makes every legal call.</p></div>
       <div><div class="lbl">Scoring</div><ul><li>Each Skill Activity is scored on its latest attempt: the share of tasks you get right.</li><li>Then the AI Grader scores your written work note against the case file: accuracy, completeness, scope and writing. Three attempts; the latest counts.</li><li>Ordering tasks give partial credit for each step in the right place.</li><li>Scores are tinted green at 85% and up, amber 70 to 84%, red under 70%.</li></ul></div></div></div>
-    <div class="l4a"><a class="btn dk4 go" href="#day-${d.day}-lab-${fa}">▶ ${Object.keys(p.act).length ? 'Continue' : 'Start'}: Skill Activity ${two(fa)}</a><a class="btn dk4" href="#day-${d.day}-s1">📖 Lesson Deck</a><a class="btn dk4" href="${ELEV8_LAB}" target="_blank" rel="noopener">🛂 Practice Tools ↗</a></div>`);
+    <div class="l4a"><a class="btn dk4 go" href="#day-${d.day}-lab-${fa}">▶ ${Object.keys(p.act).length ? 'Continue' : 'Start'}: Skill Activity ${two(fa)}</a><a class="btn dk4" href="#day-${d.day}-s1">📖 Lesson Deck</a>${WS_OF(d) ? `<a class="btn dk4" href="#day-${d.day}-web">🌐 Las Vegas Website Simulator</a>` : ''}<a class="btn dk4" href="${ELEV8_LAB}" target="_blank" rel="noopener">🛂 Practice Tools ↗</a></div>`);
 }
 function activity(d, k) {
   const L = d.practiceLab, a = L.activities[k - 1];
@@ -1933,7 +2061,7 @@ function route() {
   const h = (location.hash || '#overview').slice(1);
   app.classList.add('fit');   // every page fits one laptop / desktop screen; long content scrolls inside its own panel (phones scroll as usual)
   nav(h);
-  const m = h.match(/^day-(\d)(?:-(slides|notes|lab|quiz|quiz-tk|s(\d+)|lab-(\d)))?$/);
+  const m = h.match(/^day-(\d)(?:-(slides|notes|lab|web|quiz|quiz-tk|s(\d+)|lab-(\d)))?$/);
   const d = m && D.find(x => x.day === +m[1]);
   if (d) {
     if (!unlocked(d.day)) { lockedPage(d); app.dataset.day = ''; window.scrollTo(0, 0); return; }
@@ -1942,6 +2070,7 @@ function route() {
     app.dataset.day = '';
     if (t === 'notes') notes(d);
     else if (t === 'lab') labHome(d);
+    else if (t === 'web') { if (WS_OF(d)) webSim(d); else labHome(d); }
     else if (m[4]) activity(d, +m[4]);
     else if (t === 'quiz') quizPage(d);
     else if (t === 'quiz-tk') { quizPage(d, true); return; }
