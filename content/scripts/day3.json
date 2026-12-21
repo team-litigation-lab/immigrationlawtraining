@@ -1,0 +1,245 @@
+{
+  "1": {
+    "say": "• Welcome trainees to Day 3 of the Immigration Law training\n• Today moves from family cases to employment, humanitarian and naturalization cases\n• The day closes with a Practice Lab on the Okafor family file and a Knowledge Check"
+  },
+  "2": {
+    "say": "• Objective: understand employment-based visas, H-1B applications and PERM labor certifications\n• Also asylum and refugee processes, deportation defense and naturalization\n• The aim is to help legal support staff navigate these complex topics with confidence"
+  },
+  "3": {
+    "say": "• Walk through the agenda in order: employment-based visas, H-1B, then PERM\n• Next asylum and refugee cases, deportation defense and naturalization\n• Finish with the forms and waivers that appear across all of these case types"
+  },
+  "4": {
+    "say": "• Employment-based immigration: getting a visa or green card through a job in the U.S.\n• It fills skill gaps in the U.S. labor market and gives employers access to critical workers\n• Knowing the categories, requirements and processes matters to both employers and immigrants"
+  },
+  "5": {
+    "say": "• EB-1 priority workers: people with extraordinary ability or significant managerial experience\n• EB-1A extraordinary ability; EB-1B outstanding professors and researchers; EB-1C multinational executives and managers\n• File Form I-140, the immigrant petition for a worker, with supporting evidence\n• No labor certification is required for EB-1"
+  },
+  "6": {
+    "say": "• EB-3 fills a wide range of employment needs in the U.S. labor market\n• Skilled workers need at least two years of training or experience; professionals hold a bachelor's degree\n• Other workers are unskilled roles needing less than two years of experience\n• EB-3 requires labor certification, then Form I-140\n• Daniel Okafor's file is an EB-3 Professional case with an approved I-140"
+  },
+  "7": {
+    "say": "• EB-4 special immigrants: groups with unique circumstances\n• Includes religious workers and certain former U.S. government employees\n• Also juveniles and Afghan or Iraqi translators\n• The filing form is Form I-360, not the I-140"
+  },
+  "8": {
+    "say": "• EB-5 encourages foreign investment that creates U.S. jobs\n• Investment of $1,050,000, or $800,000 in a targeted employment area or infrastructure project, creating 10 full-time jobs\n• Amounts adjust for inflation on Jan. 1, 2027, so always confirm the current figure\n• File I-526E for a regional center or I-526 for a standalone investment; this brings a conditional green card\n• Form I-829 removes conditions, filed in the 90 days before the 2-year anniversary",
+    "ask": "Which form removes the conditions on an EB-5 green card?"
+  },
+  "9": {
+    "say": "• Adjustment of status: applying for a green card on Form I-485 without leaving the U.S.\n• The client must be the beneficiary of an I-140 that is approved, pending and later approved, or filed together with the I-485\n• For Daniel Okafor, the approved I-140 is the starting point"
+  },
+  "10": {
+    "say": "• Three in-country requirements to check\n• A properly filed Form I-485\n• The client was inspected and admitted, or inspected and paroled, into the U.S.\n• The client is physically present in the U.S. on the day the I-485 is filed"
+  },
+  "11": {
+    "say": "• INA 204(j) is job portability: an approved I-140 can stay valid for a new job\n• The new job must be in the same or similar occupational classification\n• The I-485 must have been pending 180 days or more\n• No bars to adjustment, admissible or waiver-eligible, and favorable USCIS discretion still apply"
+  },
+  "12": {
+    "say": "• The remaining requirements for a client in the U.S.\n• None of the bars to adjustment of status apply\n• The client is admissible, or eligible for a waiver of inadmissibility or other relief\n• The client merits USCIS's favorable discretion, meaning USCIS chooses to approve"
+  },
+  "13": {
+    "say": "• A client in the U.S. who qualifies as EB-1, EB-2 or EB-3 can file Form I-485\n• This lets them apply for a green card while staying in the country\n• That process is called adjustment of status"
+  },
+  "14": {
+    "say": "• Three timing options for filing Form I-485\n• Concurrently: filed together with the I-140\n• While the I-140 is pending\n• After the I-140 is approved and remains valid, as in Daniel Okafor's case",
+    "ask": "What are the three points at which Form I-485 can be filed?"
+  },
+  "15": {
+    "say": "• The principal applicant is the beneficiary of the I-140\n• The principal files Form I-485 with supporting documentation\n• The next slides list the 15 components of the principal's package"
+  },
+  "16": {
+    "say": "• Item 1: Form I-485 itself, completed and submitted\n• Item 2: the I-797 approval or receipt notice for the I-140, skipped only when filing concurrently\n• Item 3: Supplement J confirms the job offer is valid and the client plans to accept it\n• Supplement J is not needed when filing with the I-140, on a National Interest Waiver, or for extraordinary ability\n• For Daniel Okafor, the I-140 is already approved, so include the I-797 and Supplement J"
+  },
+  "17": {
+    "say": "• Item 4: two recent passport-style photographs\n• Item 5: a copy of a government-issued photo ID\n• Item 6: a copy of the birth certificate\n• Item 7: proof the client has kept lawful status since arrival, or is exempt under INA 245(k)\n• Collect these for Daniel, Amara and Tobi Okafor"
+  },
+  "18": {
+    "say": "• Item 8: passport pages with the visa and admission or parole stamp, if applicable\n• Include Form I-94, the arrival and departure record; an electronic I-94 prints from the CBP website\n• Item 9: Form I-864, the affidavit of support, only when a relative or a relative-owned entity of 5% or more filed the I-140\n• Brightline Analytics is Daniel's employer, not a relative, so confirm with the attorney whether it applies"
+  },
+  "19": {
+    "say": "• Item 10: Form I-693, the medical exam report, must be submitted with the I-485\n• Item 11: if applicable, Form I-601 to waive inadmissibility or Form I-212 to reapply after removal\n• Item 12: certified police and court records for any charge, arrest or conviction\n• Records are needed regardless of how the case ended"
+  },
+  "20": {
+    "say": "• Item 13: for J-1 or J-2 holders, proof of compliance with or a waiver of the 2-year home residence rule\n• Item 14: for A, G or E status, Forms I-508 and I-566\n• Item 15: Supplement A, if adjusting under Section 245(i)\n• These apply only in specific situations; flag any that might apply for the attorney"
+  },
+  "21": {
+    "say": "• Form I-485 and certain other forms carry filing fees\n• Submit the correct fee unless the client qualifies for a fee waiver\n• Check the USCIS Fee Schedule before every filing\n• Pay by Form G-1650 for ACH or G-1450 for card; checks are no longer accepted",
+    "ask": "Which payment forms can be used for USCIS filing fees?"
+  },
+  "22": {
+    "say": "• Derivatives are the principal's spouse and children\n• A derivative can file with the principal's I-485, while it is pending, or after approval\n• After approval, the principal must still be an LPR and the relationship must have existed at approval\n• The client must currently be the principal's spouse or child\n• Amara and Tobi Okafor would file derivative I-485s with Daniel's"
+  },
+  "23": {
+    "say": "• Derivatives must also be inspected and admitted or paroled, with no bars to adjustment\n• They must merit favorable USCIS discretion and be admissible or waiver-eligible\n• A visa must be immediately available both at filing and when USCIS decides\n• Check the Visa Bulletin and the Adjustment of Status Filing Charts"
+  },
+  "24": {
+    "say": "• Where to file depends on the category; use the Direct Filing Addresses for Form I-485 page\n• Do not file until a visa is available in the category\n• Fee: $1,440 generally; $950 for applicants under 14 filing with a parent's I-485, which fits Tobi at age 12\n• Since Sept. 18, 2026, only the 09/18/26 edition of Form I-485 is accepted, with no grace period",
+    "ask": "Which I-485 fee applies to Tobi Okafor if he files with Daniel's I-485?"
+  },
+  "25": {
+    "say": "• A preview of two core naturalization requirements\n• LPR status: a green card holder for at least five years, or three if married to a U.S. citizen\n• Continuous residence for the same period\n• An absence over six months is presumed to break it; one year or more breaks it\n• Daniel Okafor's citizenship question starts here, after he becomes an LPR"
+  },
+  "26": {
+    "say": "• A one-page checklist of initial evidence for the employment-based principal\n• It repeats the core items: photos, ID, birth certificate, admission records, I-797 and lawful status\n• It adds job offer confirmation and, for self-petitioners, a signed statement of intent to work in the I-140 field\n• Use it to check Daniel Okafor's package is complete"
+  },
+  "27": {
+    "say": "• Special Immigrant Juvenile filings use a similar checklist\n• The immigrant category document is a concurrently filed, pending or approved Form I-360\n• Include criminal dispositions if available, and I-601, J-1 or J-2 and I-508 documents if applicable\n• Submitting all initial evidence with the I-485 saves time",
+    "ask": "Which form establishes the immigrant category for a Special Immigrant Juvenile?"
+  },
+  "28": {
+    "say": "• Temporary visas are non-immigrant visas for a set purpose\n• H visas: specialty occupations\n• O visas: people with extraordinary ability or achievement\n• E visas: treaty traders and qualified employees, plus certain Australian specialty occupation professionals"
+  },
+  "29": {
+    "say": "• Special visas cover specific situations or groups\n• U visa: victims of certain crimes who suffered harm and will assist law enforcement\n• T visa: victims of human trafficking, encouraging reporting without fear of deportation\n• R visa: religious workers; S visa: witnesses or informants who need protection"
+  },
+  "30": {
+    "say": "• J visa: exchange visitors such as students, trainees, teachers and research scholars\n• D visa: airline and ship crew coming temporarily to work on board\n• P visa: athletes, artists and entertainers in established groups, or internationally recognized athletes\n• Special visas serve people who do not fit the standard categories",
+    "ask": "Which visa covers victims of human trafficking?"
+  },
+  "31": {
+    "say": "• H-1B: a non-immigrant visa for specialty occupations\n• It lets U.S. companies employ foreign workers with theoretical or technical expertise\n• Typical fields: IT, engineering, mathematics and medicine\n• Daniel Okafor, a software engineer, has spent four years in H-1B status"
+  },
+  "32": {
+    "say": "• The job must be a specialty occupation, usually requiring a bachelor's degree or higher\n• The worker must hold that degree or its equivalent\n• Both the job and the worker must qualify"
+  },
+  "33": {
+    "say": "• An employer must sponsor the worker and file on their behalf\n• LCA, the Labor Condition Application: a DOL filing promising to pay the prevailing wage\n• The employer then files Form I-129 with USCIS, with the LCA and supporting documents"
+  },
+  "34": {
+    "say": "• The annual cap is 65,000 H-1B visas\n• An extra 20,000 are set aside for holders of U.S. advanced degrees\n• When registrations exceed the cap, USCIS runs a lottery\n• Since 2026 that selection is weighted by wage level"
+  },
+  "35": {
+    "say": "• The initial H-1B period is up to three years, extendable to a maximum of six\n• Dual intent: H-1B holders may pursue a green card while in H-1B status\n• That sets H-1B apart from some other non-immigrant visas\n• This is why Daniel Okafor can pursue an EB-3 green card from H-1B status"
+  },
+  "36": {
+    "say": "• Spouses and children under 21 can accompany the H-1B holder in H-4 status\n• H-4 may allow work authorization under certain conditions\n• Amara Okafor is in H-4 status as Daniel's spouse"
+  },
+  "37": {
+    "say": "• H-1B rules change often; stay current with USCIS announcements\n• Wage-weighted selection began with the FY 2027 cap season, effective Feb. 27, 2026\n• A $100,000 payment for certain new petitions is being challenged in court\n• Confirm its current status before any advice is given",
+    "ask": "What does the employer file with DOL to confirm it will pay the prevailing wage?"
+  },
+  "38": {
+    "say": "• PERM: the labor certification an employer obtains to sponsor a worker for a green card\n• It is used in certain employment-based categories\n• Its purpose is to show no qualified U.S. workers are available for the position"
+  },
+  "39": {
+    "say": "• The employer must show the job is genuine and meets DOL requirements\n• The foreign worker must meet the job's minimum qualifications\n• On the Okafor file, confirm Brightline's PERM covered Daniel's real role"
+  },
+  "40": {
+    "say": "• Recruitment tests the U.S. labor market before filing\n• Post the job in places such as newspapers and online job boards\n• Document every recruitment effort and every response\n• If no qualified U.S. candidates apply, the employer can proceed"
+  },
+  "41": {
+    "say": "• After recruitment, the employer files ETA Form 9089 electronically with DOL\n• ETA Form 9089 is the PERM application itself\n• It includes details about the job, the employer and the foreign worker"
+  },
+  "42": {
+    "say": "• Processing times vary\n• DOL analyst review averages about 10 to 12 months as of fall 2026\n• Always check the DOL FLAG processing-times page for the current figure"
+  },
+  "43": {
+    "say": "• Once PERM is approved, the employer files Form I-140 with USCIS\n• After the I-140 is approved and a visa number is available, the worker applies for the green card\n• That is either adjustment of status in the U.S. or consular processing abroad\n• Daniel Okafor has reached this step: PERM approved and I-140 approved"
+  },
+  "44": {
+    "say": "• A PERM denial is not the end of the road\n• The employer can appeal the decision\n• Or re-file, addressing the reasons for denial"
+  },
+  "45": {
+    "say": "• Employers must stay compliant with recruitment and wage requirements throughout\n• Compliance runs for the whole process, not just at filing\n• Keep the recruitment and wage records organized on the file"
+  },
+  "46": {
+    "say": "• PERM now faces more scrutiny and longer processing times\n• Timely, thorough documentation is essential",
+    "ask": "Which form does the employer file with DOL after recruitment is complete?"
+  },
+  "47": {
+    "say": "• Asylum cases usually involve an interview with an asylum officer\n• If referred to immigration court, there is a hearing before an immigration judge\n• Since July 28, 2026, USCIS may refer some affirmative cases to court on the record without an interview"
+  },
+  "48": {
+    "say": "• If granted, asylum lets the person stay in the U.S.\n• An asylee can apply for a green card after one year"
+  },
+  "49": {
+    "say": "• Asylum seekers may apply for work authorization 150 days after filing\n• This holds only if the applicant has not caused delays\n• For Chidi Okafor, track the 150-day point from his August filing"
+  },
+  "50": {
+    "say": "• Asylum protects people in the U.S. or seeking entry\n• They have suffered persecution or have a well-founded fear of it\n• Well-founded fear: a reasonable basis to expect persecution\n• It must be based on race, religion, nationality, political opinion or a particular social group"
+  },
+  "51": {
+    "say": "• The five protected grounds are the core of every asylum claim\n• Race, religion and nationality\n• Membership in a particular social group\n• Political opinion\n• When reviewing Chidi Okafor's file, note which ground his claim relies on"
+  },
+  "52": {
+    "say": "• Applicant-caused delays can stop the work authorization clock\n• Examples: transferring the case, rescheduling, or missing an interview or biometrics\n• Also no competent interpreter, or asking to add evidence at or after the interview\n• Large evidence submissions right before an interview, or not acknowledging a decision in person when required"
+  },
+  "53": {
+    "say": "• Clients with an asylum or NACARA 203 interview can join remotely by telephone\n• This requires an attorney or accredited representative\n• Submit Form G-1593 to the asylum office\n• Read the form carefully and check with the attorney before proceeding"
+  },
+  "54": {
+    "say": "• Form I-730 lets an asylee petition for a spouse and children\n• Children must be unmarried and under 21\n• File within two years of the asylum grant, unless humanitarian reasons justify more time\n• There is no filing fee"
+  },
+  "55": {
+    "say": "• An asylee can file Form I-485 one year after the asylum grant\n• They can file for themselves and eligible family members\n• Point trainees to the Green Cards for Asylees and Asylum Questions and Answers pages"
+  },
+  "56": {
+    "say": "• EAD: the employment authorization document, or work permit card\n• Eligibility generally arises when the asylum case has been pending 180 days\n• Form I-765 under category (c)(8) may be filed 150 days after the asylum filing\n• Initial fee $560, renewal $280\n• Apply this timing to Chidi Okafor's EAD clock in the lab"
+  },
+  "57": {
+    "say": "• Asylum is filed on Form I-589, the Application for Asylum and for Withholding of Removal\n• File generally within one year of arriving in the U.S.; exceptions exist\n• $100 filing fee since July 2025, plus an annual fee while the case is pending\n• Check Chidi Okafor's file for the filing date and fees paid"
+  },
+  "58": {
+    "say": "• After filing, expect an asylum officer interview or a referral to immigration court\n• A referred case is heard by an immigration judge\n• Since July 28, 2026, some affirmative cases may be referred on the record without an interview\n• Chidi Okafor's case has just been referred to court; prepare the referral for attorney review"
+  },
+  "59": {
+    "say": "• Asylees can apply for a green card one year after the asylum grant\n• The one-year clock starts from the grant, not the filing"
+  },
+  "60": {
+    "say": "• A grant of asylum lets the person remain in the U.S.\n• A green card application follows after one year\n• This closes the asylum section",
+    "ask": "How many days after filing can an asylum applicant file for a (c)(8) EAD?"
+  },
+  "61": {
+    "say": "• A refugee is outside the U.S. and of special humanitarian concern\n• They have been persecuted, or fear persecution, on the same five grounds as asylum\n• They are not resettled in another country and are admissible to the U.S.\n• People who took part in persecution are excluded"
+  },
+  "62": {
+    "say": "• Refugees must be outside the U.S. when they apply\n• They apply through UNHCR, the U.N. refugee agency, or a U.S. embassy\n• This is the key difference from asylum, which is sought in the U.S. or at entry"
+  },
+  "63": {
+    "say": "• Refugees enter through designated refugee programs\n• They do not need to seek asylum after arrival"
+  },
+  "64": {
+    "say": "• Refugees can apply for a green card one year after entering the U.S.\n• Compare: asylees count one year from the grant, refugees from entry"
+  },
+  "65": {
+    "say": "• Refugees can work as soon as they arrive\n• Contrast with asylum seekers, who wait for the EAD timeline"
+  },
+  "66": {
+    "say": "• The refugee application often starts with a USCIS officer interview\n• If approved, a resettlement agency helps the refugee settle in the U.S.\n• Admissions are limited: the FY 2026 refugee ceiling is 17,500"
+  },
+  "67": {
+    "say": "• Both processes are complex; involve an immigration attorney or recognized organization\n• Evidence of country conditions is key: affidavits, news articles and expert testimony\n• Both can be denied and appealed, which can be long and complex\n• EAD card timing varies, and USCIS held asylum decisions from Nov. 2025; confirm current status",
+    "ask": "From where must a refugee apply for refugee status?"
+  },
+  "68": {
+    "say": "• Deportation defense: legal strategies to prevent removal from the U.S.\n• An immigration attorney is crucial during removal proceedings\n• Support staff prepare files; strategy stays with the attorney, as with Chidi Okafor's referral"
+  },
+  "69": {
+    "say": "• Form I-589: asylum and withholding of removal, also used in court\n• Form I-862, Notice to Appear: issued by the government to start removal proceedings, not an application\n• Form I-130: the petition that establishes a family relationship"
+  },
+  "70": {
+    "say": "• Asylum: a claim of persecution in the home country\n• Cancellation of removal for LPRs: 7 years of continuous residence and no aggravated felony\n• For non-LPRs: 10 years of presence and exceptional and extremely unusual hardship to a citizen or LPR spouse, parent or child\n• Also adjustment of status through family or employment, and waivers of inadmissibility\n• List the options for the attorney; choosing one is legal strategy",
+    "ask": "Is Form I-862 an application the client files?"
+  },
+  "71": {
+    "say": "• Naturalization: how a foreign national becomes a U.S. citizen\n• Seek legal representation, especially where deportation is involved\n• Documentation must be thorough and accurate\n• Watch deadlines for applications and renewals"
+  },
+  "72": {
+    "say": "• LPR for at least 5 years, or 3 if married to a U.S. citizen\n• Continuous residence during that period\n• Good moral character for the required period\n• Pass an English test and the 2025 civics test, 12 of 20 correct\n• Use these to frame Daniel Okafor's citizenship question for Atty. Alvarez"
+  },
+  "73": {
+    "say": "• Form N-400: the application for naturalization\n• Form N-648: medical certification for a disability exception, if applicable\n• File online for $710 or on paper for $760\n• Then biometrics and the interview, including the English and civics tests"
+  },
+  "74": {
+    "say": "• Waivers let people overcome certain grounds of inadmissibility or deportation\n• Form I-601: waives grounds such as unlawful presence or criminal convictions\n• Form I-601A provisional waiver: seeks an unlawful presence waiver before leaving for consular processing",
+    "ask": "Which waiver can be sought before leaving the U.S. for consular processing?"
+  },
+  "75": {
+    "say": "• Open the floor for questions on Day 3 topics\n• Revisit any form or waiver that caused confusion\n• Note questions that need the attorney's input"
+  },
+  "76": {
+    "say": "• Thank trainees for their work on Day 3\n• Hand over to the Practice Lab on the Okafor family file\n• Then complete the Day 3 Knowledge Check"
+  },
+  "77": {
+    "say": "• Close the Day 3 session\n• Remind trainees that legal advice and strategy stay with the attorney\n• Confirm everyone knows where to find the Practice Lab and Knowledge Check"
+  }
+}

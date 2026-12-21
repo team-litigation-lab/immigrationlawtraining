@@ -1,0 +1,265 @@
+{
+  "1": {
+    "say": "• Welcome trainees to Day 4 of the Legal Support Help Immigration Law training.\n• Today moves from the law itself to the Immigration Assistant's role, tools and daily workflows.\n• The day ends with a Practice Lab on a real-style client file and a Knowledge Check."
+  },
+  "2": {
+    "say": "• The objective: build the skills to use the technology and software immigration law practices rely on.\n• Focus is practical: how a Virtual Assistant does the work, not just what the law says.\n• Every tool covered today supports accurate filings and well-informed clients."
+  },
+  "3": {
+    "say": "• Walk through the seven agenda topics in order.\n• Role and soft skills, then tasks and workflows, then client communication.\n• Filing forms is the longest section: the step-by-step workflow and supporting documents.\n• Finish with legal research tools, case management systems, and billable hours and tracking."
+  },
+  "4": {
+    "say": "• The Immigration Legal Assistant supports clients and legal staff on asylum, status adjustment, guardianship and family-based petitions.\n• Works alongside Legal Services staff and interpreters to give culturally sensitive service.\n• Clear communication and careful document handling free attorneys to focus on strategy and representation.\n• On the Ferreira and Reyes file, legal judgment calls go to Atty. Alvarez; the assistant handles the workflow."
+  },
+  "5": {
+    "say": "• Immigration work demands precise accuracy; small errors can have serious consequences for clients.\n• Review documents closely, confirm forms are correctly completed, and verify deadlines and submission requirements.\n• Use checklists and proofreading strategies to stay focused and prevent oversights."
+  },
+  "6": {
+    "say": "• Assistants work with attorneys, clients and government agencies, so collaboration is constant.\n• Explain complex immigration concepts to clients in simple terms.\n• Relay updates to attorneys clearly and promptly.\n• Example: Ana Ferreira prefers Portuguese and texts, while Daniel Reyes prefers email."
+  },
+  "7": {
+    "say": "• A solid grasp of immigration law, policies and procedures is essential.\n• It underpins work on family-based petitions, employment visas and asylum applications.\n• Laws and procedures change, so staying current is part of the job."
+  },
+  "8": {
+    "say": "• Client information is sensitive; confidentiality best practices are required, not optional.\n• Keep electronic and physical files organized and use the case management software.\n• Follow data security protocols and keep accurate records at all times."
+  },
+  "9": {
+    "say": "• Assistants handle many cases at once, each with its own deadlines.\n• Prioritize tasks and build efficient filing systems.\n• Use calendars and project management tools to keep a structured workflow and meet client needs."
+  },
+  "10": {
+    "say": "• The legal environment is fast-paced; quality must hold while juggling many responsibilities.\n• Cover time management techniques and ways to stay productive under pressure.\n• Typical balance: answering client messages while preparing documents for submission.",
+    "ask": "Which of the six soft skills would most directly prevent a missed filing deadline?"
+  },
+  "11": {
+    "say": "• Section two: the core functions an immigration Virtual Assistant performs, twelve in total across four slides.\n• Case preparation: gathering and organizing documents for applications, petitions and cases.\n• Client interaction: collecting information, answering questions and giving case updates.\n• Document review: checking client-submitted documents for completeness and accuracy."
+  },
+  "12": {
+    "say": "• Form filing: preparing and filing forms with the right agencies, following procedural requirements.\n• Research: looking into immigration laws, policies and regulations to support attorneys.\n• Database management: keeping case management systems and client databases current to track progress and deadlines."
+  },
+  "13": {
+    "say": "• Compliance monitoring: staying updated on immigration laws and regulations.\n• Transcription and documentation: transcribing client interviews and attorney notes, then writing summaries or reports.\n• Scheduling: coordinating client and attorney appointments, consultations and hearings."
+  },
+  "14": {
+    "say": "• Billing support: tracking case hours and preparing invoices.\n• Client support: guiding clients from filing through understanding their case.\n• Administrative tasks: phones, emails and file organization.\n• These twelve roles together describe the assistant's full day.",
+    "ask": "Which role covers keeping deadlines current in the client database?"
+  },
+  "15": {
+    "say": "• Good communication builds trust and keeps clients informed and engaged throughout the case.\n• Set clear expectations: map out the process, timelines and potential outcomes.\n• Give clients a roadmap of each phase so they know what to expect."
+  },
+  "16": {
+    "say": "• Keep clients informed about case status even when nothing significant has changed.\n• Use the client's preferred method: email, phone call or text.\n• Ana Ferreira is anxious about delays, so regular text updates matter on her file."
+  },
+  "17": {
+    "say": "• Invite clients to share their concerns and questions.\n• Validate their feelings and offer reassurance and empathy.\n• Listening fully first makes the answer that follows more useful."
+  },
+  "18": {
+    "say": "• Cultural differences can shape how clients communicate.\n• Use interpreters when needed so the client truly understands.\n• For Ana Ferreira, that means communicating in Portuguese where possible."
+  },
+  "19": {
+    "say": "• Send written summaries of conversations, decisions made and next steps.\n• Help clients see why documentation matters in their case.\n• A short written recap after each call protects both the client and the firm."
+  },
+  "20": {
+    "say": "• Give clients informational materials about immigration law and their specific case.\n• Encourage feedback on how the firm communicates with them.\n• Feedback shows where explanations or update frequency need adjusting."
+  },
+  "21": {
+    "say": "• Stress that the client's information is kept confidential.\n• Build rapport so the client feels safe sharing openly.\n• Trust leads to more complete and honest information for the case."
+  },
+  "22": {
+    "say": "• Avoid legal jargon; explain terms in simple language.\n• Make sure clients fully understand their rights and options.\n• Explaining options stays within the role; legal advice goes to the attorney.",
+    "ask": "How would you update a client who prefers texts when there has been no change in their case?"
+  },
+  "23": {
+    "say": "• Section four: filing forms, the core workflow of the day.\n• Accurate forms support efficient processing, meet legal requirements and protect the client's interests.\n• Taking the time to file correctly makes the process smoother for the legal team and the client."
+  },
+  "24": {
+    "say": "• Why form compliance matters, part one.\n• It avoids delays and prevents denials.\n• It reduces RFEs: Requests for Evidence, where immigration authorities ask for more proof.\n• It enhances the firm's credibility."
+  },
+  "25": {
+    "say": "• Why form compliance matters, part two.\n• Legal compliance and client confidence.\n• Streamlined communication and cost efficiency.\n• Well-maintained records for the file."
+  },
+  "26": {
+    "say": "• Start from the client's immigration goals to decide which forms are needed.\n• I-130: the petition for a family member; I-485: the application to adjust status to permanent resident.\n• Check for supplementary forms, such as the I-864 affidavit of support from the financial sponsor.\n• The Ferreira and Reyes file uses all three: I-130, I-485 and I-864."
+  },
+  "27": {
+    "say": "• Build a checklist of required supporting documents, such as passports, birth and marriage certificates.\n• Work with the client to gather and verify every document.\n• The next slides break the checklist into categories."
+  },
+  "28": {
+    "say": "• Identity and civil documents: passport biographical page and visa stamps, birth certificate, national ID.\n• Birth certificates not in English need a translation.\n• Add marriage, divorce or annulment, death and name change documents where they apply."
+  },
+  "29": {
+    "say": "• Proof of legal status: visa copy if in the U.S. and the I-94 Arrival/Departure Record.\n• EAD: the Employment Authorization Document, if applicable.\n• Green Card copy if applying for renewal or citizenship."
+  },
+  "30": {
+    "say": "• Proof of relationship for family-based applications starts with the marriage certificate.\n• Add joint bank statements and lease or mortgage documents showing a shared home.\n• Photos together and affidavits from friends or family confirm the relationship.\n• For Ana and Daniel, this proves a genuine marriage."
+  },
+  "31": {
+    "say": "• Financial documents: tax returns for the past 3 years.\n• Bank statements and pay stubs for the recent 3 to 6 months.\n• Employer letter confirming position and salary.\n• Form I-864, the Affidavit of Support, when sponsoring someone, as Daniel Reyes is."
+  },
+  "32": {
+    "say": "• Immigration-specific documents where they apply.\n• Form I-797: the Notice of Action issued on a filing.\n• Previous immigration filings and any asylum or refugee documents."
+  },
+  "33": {
+    "say": "• Criminal and background records apply only to some cases.\n• Police clearance certificates if required.\n• Court disposition records for any past legal issues, and an FBI background check if needed."
+  },
+  "34": {
+    "say": "• Medical records: Form I-693, the medical examination for a green card, plus vaccination records.\n• Per the glossary, the I-693 must now be filed with the I-485.\n• Business, investment or employment cases add offer letters, ownership documents, investment records and recommendation letters."
+  },
+  "35": {
+    "say": "• Fill out forms carefully; every answer must match the supporting documents.\n• Always download the most recent form version from the USCIS website.\n• USCIS: U.S. Citizenship and Immigration Services, the agency that publishes forms and filing addresses."
+  },
+  "36": {
+    "say": "• Internal review: check completed forms thoroughly for errors and omissions.\n• Client review: share the forms so the client can approve them and clarify any discrepancies.\n• Both reviews happen before anything is signed."
+  },
+  "37": {
+    "say": "• Get every required signature: the client, any co-applicants and sponsors.\n• Check that all dates are filled in accurately.\n• On the Ferreira and Reyes file, Daniel signs as petitioner and sponsor and Ana as applicant."
+  },
+  "38": {
+    "say": "• Assemble forms and supporting documents in a logical order.\n• Consider a cover letter summarizing the package and the purpose of the application.\n• A clear package is easier for the agency to process."
+  },
+  "39": {
+    "say": "• Electronic filing: use the USCIS e-filing system where available, following each application's prompts.\n• Paper filing: mail to the correct address from the USCIS instructions.\n• Fees: Form G-1650 for ACH bank payment or G-1450 for credit card; paper checks are no longer accepted."
+  },
+  "40": {
+    "say": "• Keep copies of every form and document submitted.\n• Confirm receipt: a confirmation email for e-filing, certified mail for paper.\n• Track status online with the USCIS receipt number."
+  },
+  "41": {
+    "say": "• Monitor progress and watch for updates or RFEs.\n• Tell the client about any development promptly.\n• Prepare the client for any interview related to the application."
+  },
+  "42": {
+    "say": "• The I-864 is often rejected over a few key fields.\n• Check the sponsor's last name, address, Social Security Number and signature.\n• Refer to the USCIS Tips for Filing Forms by Mail page.\n• Make sure the sponsor signs, as Daniel Reyes must on his I-864.",
+    "ask": "Which documents and forms would you put on the opening checklist for the Ferreira and Reyes file?"
+  },
+  "43": {
+    "say": "• Section five: types of visas, starting with permanent visas, also called green cards.\n• Family-based: Immediate Relative visas for spouses, unmarried children under 21 and parents of U.S. citizens; Family Preference for other relatives.\n• Employment-based: priority workers, advanced-degree professionals or exceptional ability, and skilled or needed unskilled workers.\n• Asylees and refugees can apply for a Green Card after one year."
+  },
+  "44": {
+    "say": "• Diversity Visa Lottery: a limited number of visas each year for countries with low U.S. immigration rates.\n• Special categories: VAWA, the Violence Against Women Act, and SIJ, Special Immigrant Juvenile status for minors.\n• Some long-term temporary residents may qualify through specific provisions."
+  },
+  "45": {
+    "say": "• Temporary visas for specific purposes.\n• L-1: intracompany transferees, either executives or managers, or employees with specialized knowledge.\n• P: athletes and members of internationally recognized entertainment groups.\n• R-1: ministers and non-ministers doing temporary religious work."
+  },
+  "46": {
+    "say": "• Three agencies: CBP (Customs and Border Protection), USCIS, and ICE (Immigration and Customs Enforcement).\n• Together they manage lawful immigration, protect borders, and collect and share immigration statistics.\n• Non-immigrant visas are temporary: tourists, students and temporary workers.\n• Some employment visas have annual caps; tourist and student visas have no numerical limits."
+  },
+  "47": {
+    "say": "• H visas: specialty occupations.\n• O visas: individuals with extraordinary ability or achievement.\n• E visas: treaty traders and qualified employees, and certain specialty occupation professionals from Australia.",
+    "ask": "Which visa category fits Ana Ferreira as the spouse of a U.S. citizen?"
+  },
+  "48": {
+    "say": "• Section six: legal research tools.\n• Databases such as Westlaw, LexisNexis and Bloomberg Law hold case law, statutes and secondary sources.\n• Government sites such as USCIS, ICE and the Department of State give current policies and procedures.\n• Immigration law journals and blogs keep you informed on recent developments."
+  },
+  "49": {
+    "say": "• Keep detailed research notes, including citation information.\n• Use case management software such as Clio or PracticePanther to store research with the case file.\n• Research stays linked to the client it supports."
+  },
+  "50": {
+    "say": "• Citation management tools such as Zotero or EndNote help format legal citations correctly.\n• Always follow the jurisdiction's own citation format rules."
+  },
+  "51": {
+    "say": "• Shepardizing or KeyCiting: using citation tools to confirm cases and statutes are still good law.\n• Check validity regularly, not just once.\n• Note: the Alerts line on this slide repeats the citation-format text from the previous slide."
+  },
+  "52": {
+    "say": "• Share insights and findings with colleagues through team research.\n• When in doubt, consult more experienced practitioners or immigration specialists.\n• On the Ferreira file, research questions with legal impact go to Atty. Alvarez."
+  },
+  "53": {
+    "say": "• Judge credibility: favor authoritative and current sources.\n• Watch for possible bias in publications and analyses."
+  },
+  "54": {
+    "say": "• Apply research findings directly to client cases to support arguments or strategies.\n• Use research to give clients informed updates and guidance based on legal precedents.\n• Updates go out within the assistant's role, with the attorney directing strategy.",
+    "ask": "What should you check before relying on a case found in research?"
+  },
+  "55": {
+    "say": "• Section seven: case management systems, starting with Clio.\n• Cloud-based access, document management and storage.\n• Time tracking and billing, plus a secure client portal.\n• Integrates with email and accounting software."
+  },
+  "56": {
+    "say": "• LawLogix is built specifically for immigration law.\n• Case management tailored to immigration forms and processes, with document assembly tools.\n• E-filing, plus compliance tracking and reporting such as reminders and expiration dates."
+  },
+  "57": {
+    "say": "• MyCase: a user-friendly interface with secure document storage.\n• Built-in billing and invoicing.\n• Client communication tools and calendar reminders."
+  },
+  "58": {
+    "say": "• Filevine focuses on collaboration and communication.\n• Document management and automation with customizable workflows and templates.\n• Case tracking, reporting and a client portal for direct updates."
+  },
+  "59": {
+    "say": "• INSZoom by Mitratech is built for immigration practices.\n• Manages petitions and applications with a USCIS form library that auto-fills.\n• Client questionnaires, a client portal, and deadline and compliance reporting."
+  },
+  "60": {
+    "say": "• eImmigration by Cerenade covers case, client and practice management.\n• Over 300 USCIS, DOL and DOS forms with e-filing directly to the agencies.\n• Client portal in 13 languages, assisted intake and data extraction, and Visa Bulletin tracking."
+  },
+  "61": {
+    "say": "• Docketwise: an immigration-specific system with form automation.\n• Full case management tools and a client portal for documents.\n• E-filing and team collaboration tools.\n• Whatever the platform, the assistant keeps case data and deadlines current.",
+    "ask": "Which features would matter most for tracking the Ferreira and Reyes filing deadlines?"
+  },
+  "62": {
+    "say": "• Section eight: billable hours and tracking.\n• Billable hours: time spent on a client's case that can be charged to that client.\n• Accurate tracking ensures attorneys are paid for their time and gives clients transparency on fees."
+  },
+  "63": {
+    "say": "• Hourly rate: a clear rate for different services such as consultations, document preparation and court appearances.\n• Flat fees can simplify billing for specific services.\n• Retainers secure upfront payment on ongoing cases."
+  },
+  "64": {
+    "say": "• Dedicated time tracking software such as Toggl, Harvest or Clio.\n• Many case management systems, such as PracticePanther and MyCase, have built-in time tracking.\n• Built-in tracking logs hours directly against the specific case."
+  },
+  "65": {
+    "say": "• Log hours in real time to reduce errors and omissions.\n• Each entry needs a detailed description of the task performed and the time spent.\n• Review time entries regularly for accuracy and completeness."
+  },
+  "66": {
+    "say": "• Invoices should itemize billable hours with dates, descriptions and rates.\n• Tell clients upfront how billing works and what counts as billable.\n• Clear expectations prevent misunderstandings later."
+  },
+  "67": {
+    "say": "• Billable hour data shows staff productivity and areas to improve.\n• Historical billing data helps set budgets for future cases.\n• It also helps manage client expectations about cost."
+  },
+  "68": {
+    "say": "• Every recorded hour must be accurate and reflect real work, to avoid ethical issues.\n• Keep time entries confidential, especially in shared software."
+  },
+  "69": {
+    "say": "• Next: activities that are typically billable.\n• Client meetings: initial and follow-up consultations.\n• Strategy sessions or discussions about case progress."
+  },
+  "70": {
+    "say": "• Research tied to a specific case: statutes, case law and regulations.\n• Researching policies, procedures or changes that affect a client's case."
+  },
+  "71": {
+    "say": "• Drafting and preparing applications, petitions and supporting documents.\n• Reviewing and revising client documents before submission.\n• Preparing the I-130, I-485 and I-864 for the Ferreira and Reyes file falls here."
+  },
+  "72": {
+    "say": "• Emails or letters to clients, opposing counsel or government agencies about a case.\n• Preparing responses to RFEs or other communications from immigration authorities."
+  },
+  "73": {
+    "say": "• E-filing applications or petitions with immigration agencies.\n• Preparing and submitting responses to legal inquiries or appeals."
+  },
+  "74": {
+    "say": "• Attending court hearings, interviews or appointments with immigration officials.\n• Representation at hearings related to immigration cases."
+  },
+  "75": {
+    "say": "• Follow-up communication to check case status.\n• Responding to client questions about ongoing matters."
+  },
+  "76": {
+    "say": "• Training sessions can be billable when they relate directly to a client's case.\n• The test: the training covers that case's specifics or legal strategy."
+  },
+  "77": {
+    "say": "• Now the non-billable side.\n• General office administration, such as filing and organizing case files.\n• Scheduling appointments and managing calendars."
+  },
+  "78": {
+    "say": "• Staff meetings or team discussions not about a specific client's case.\n• Training sessions unrelated to current client work."
+  },
+  "79": {
+    "say": "• Managing and administering the firm as a whole.\n• Financial tasks such as bookkeeping and payroll."
+  },
+  "80": {
+    "say": "• Staff training not tied to specific cases.\n• Professional development workshops not related to client work.\n• Compare with slide 76: case-specific training is billable."
+  },
+  "81": {
+    "say": "• All staff should know the billable versus non-billable definitions through training and written guidelines.\n• Use time tracking software that can label each entry as billable or non-billable.",
+    "ask": "Is organizing a client's case file billable or non-billable?"
+  },
+  "82": {
+    "say": "• Recap: the assistant manages client communication and case management to move the immigration process forward.\n• Key tasks: filing forms, legal research, organizing client information and tracking billable hours for invoicing.\n• Effective workflows let attorneys focus and give clients timely, thorough service."
+  },
+  "83": {
+    "say": "• Open the floor for questions on any part of today's material.\n• Revisit the filing workflow or billable rules if questions show gaps."
+  },
+  "84": {
+    "say": "• Thank trainees for their work on Day 4.\n• Hand over to the Practice Lab: the Ferreira and Reyes file, from opening the file to logging time.\n• Then complete the Day 4 Knowledge Check."
+  },
+  "85": {
+    "say": "• Close the session with the Legal Support Help logo on screen.\n• Remind trainees the Practice Lab and Knowledge Check are their next steps."
+  }
+}

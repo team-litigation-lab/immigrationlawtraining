@@ -1,6 +1,7 @@
 /* ============================================================
    🤖 The autograders' Worker: serves the course and grades written work with Claude
 
+   POST /api/roleplay {day, id, turns, score} → a Live Roleplay caller's next line, or the finished call's score (see roleplay())
    POST /api/grade  {kind: "note", day, id, answer, taskScore}   → the AI Grader on a Skill Activity's work note
                     {kind: "takeaway", day, id, answer}            → a Knowledge Check Takeaway (id = its index)
    The page sends only the trainee's answer and which item it answers; the rubric, the case file and the answer key are
@@ -15,10 +16,11 @@
    ============================================================ */
 import "./window-shim.js";
 import "../data/course.js";
+import "../data/roleplay.js";
 import "../grading.js";
 import Anthropic from "@anthropic-ai/sdk";
 
-const G = globalThis.LSH_GRADING, COURSE = globalThis.COURSE || { days: [] };
+const G = globalThis.LSH_GRADING, COURSE = globalThis.COURSE || { days: [] }, ROLEPLAY = globalThis.ROLEPLAY || {};
 const DEFAULT_MODEL = "claude-opus-5-5";
 const MAX_ANSWER = 6000, WINDOW_MS = 60 * 60 * 1000, PER_WINDOW = 60;
 
@@ -66,6 +68,11 @@ async function grade(request, env) {
     prompt = G.takeawayPrompt(t, answer); schema = G.TAKEAWAY_SCHEMA; clean = G.cleanTakeaway;
   } else return fail("bad_request", 400);
 
+  return ask(key, env, prompt, schema, clean);
+}
+
+// one Claude call with a JSON schema; the reply is kept only as `clean` keeps it
+async function ask(key, env, prompt, schema, clean, effort = "medium") {
   let msg;
   try {
     msg = await clientFor(key).beta.messages.create({
@@ -73,7 +80,7 @@ async function grade(request, env) {
       max_tokens: 16000,
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",
-      output_config: { effort: "medium", format: { type: "json_schema", schema } },
+      output_config: { effort, format: { type: "json_schema", schema } },
       messages: [{ role: "user", content: prompt }],
     });
   } catch (e) {
@@ -90,12 +97,37 @@ async function grade(request, env) {
   return result ? json({ ok: true, result, model: msg.model }) : fail("incomplete", 502, true);
 }
 
+/* 📞 POST /api/roleplay {day, id, turns: [{who: "caller"|"trainee", text}], score: bool}
+   → {ok, result: {reply, done}} (the caller's next line) or, with score, {ok, result: {met, flags, score, feedback}}.
+   The persona and the checklist come from data/roleplay.js; the page sends only which call and what was said. */
+async function roleplay(request, env) {
+  const key = String(env.ANTHROPIC_API_KEY || "").trim();
+  if (!key) return fail("not_configured", 503);
+  const origin = request.headers.get("origin");
+  if (origin && origin !== new URL(request.url).origin) return fail("bad_request", 403);
+  if (limited(request.headers.get("cf-connecting-ip") || "local")) return fail("busy", 429, true);
+  let b;
+  try { b = await request.json(); } catch (e) { return fail("bad_request", 400); }
+  const c = (ROLEPLAY[+b?.day] || []).find((x) => x.id === b?.id);
+  const turns = Array.isArray(b?.turns) ? b.turns.slice(-40).map((t) => ({ who: t?.who === "trainee" ? "trainee" : "caller", text: String(t?.text || "").slice(0, 1500) })) : [];
+  if (!c || JSON.stringify(turns).length > 40000) return fail("bad_request", 400);
+  if (b.score) {
+    if (!turns.some((t) => t.who === "trainee")) return fail("bad_request", 400);
+    return ask(key, env, G.roleplayScorePrompt(c, turns), G.RP_SCORE_SCHEMA, (g) => G.cleanCall(g, c.checklist.length));
+  }
+  return ask(key, env, G.roleplayPrompt(c, turns), G.RP_REPLY_SCHEMA, G.cleanReply, "low");   // a caller's line: quick, so the call keeps its pace
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/grade") {
       if (request.method !== "POST") return fail("bad_request", 405);
       return grade(request, env);
+    }
+    if (url.pathname === "/api/roleplay") {
+      if (request.method !== "POST") return fail("bad_request", 405);
+      return roleplay(request, env);
     }
     if (url.pathname === "/api/grade/status") return json({ ok: true, configured: !!String(env.ANTHROPIC_API_KEY || "").trim() });
     return env.ASSETS.fetch(request);
