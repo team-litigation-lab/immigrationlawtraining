@@ -465,7 +465,7 @@
     {
       "n": 51,
       "title": "Utilization of Legal Research Tools: Updating Research",
-      "text": "Shepardizing/KeyCiting: regularly check the validity of cases and statutes using citation tools to ensure they are still good law. Alerts: always adhere to jurisdiction-specific citation formats (text as shown on slide). (Note: the Alerts text repeats the citation-format line from the previous slide.)"
+      "text": "Shepardizing/KeyCiting: regularly check the validity of cases and statutes using citation tools to ensure they are still good law. Alerts: set up alerts in Westlaw, Lexis or Google Scholar to hear about new cases, rules and policy updates."
     },
     {
       "n": 52,
@@ -683,6 +683,20 @@
         {
           "label": "Cerenade: eImmigration immigration law software",
           "url": "https://cerenade.com/eimmigration"
+        }
+      ]
+    },
+    {
+      "slides": [
+        51
+      ],
+      "kind": "Slide error",
+      "title": "Alerts line repeated the slide before",
+      "text": "The Alerts point repeated slide 50's line about jurisdiction-specific citation formats. It now says what alerts are for: set them up in Westlaw, Lexis or Google Scholar to hear about new cases, rules and policy updates.",
+      "sources": [
+        {
+          "label": "Google Scholar help: email alerts",
+          "url": "https://scholar.google.com/intl/en/scholar/help.html"
         }
       ]
     }
