@@ -12,6 +12,36 @@ A static, five-day training portal in the Legal Support Help course dashboard de
 
 The **Final Assessment** draws 25 random questions from all five Knowledge Checks.
 
+## Aligned with the Case Management training (CM)
+
+The course runs the way CM does. Everything below is in `index.html` unless a data file is named.
+
+- **The look:** the LSH standard page style. The office photo shows through a wash at .40 and the panels on top of it are see-through glass (`--surface-glass`, `--surface-blur`), with the navy gradient bar, accent buttons and a lit edge on hover. Muted text is `#2B2F3E` so it keeps WCAG AA against the photo.
+- **The top bar:** the LSH mark, then one pill per section: 📚 Dashboard, 📘 Lessons, 📁 Case File, 🧪 Practice, ✅ Knowledge Checks, 🧰 Tools ▾ (Know Your Tools, USCIS Case Status, Website Simulators, Live Roleplay, Immigration Tools Lab), 📚 Guides ▾ (LSH Atlas, Orientation, My Notes, Attendance, and for trainers the Facilitator Guide and SOP Reference), then 🏅 Scorecard and 🎓 LSH Academy Index.
+  - Trainers (the course's owner or editors) get 🔓 Open Lessons, 👁 Switch View and 🛡 Admin in place of 🏅 Scorecard. 👁 Switch View shows the course exactly as a trainee sees it, locks included, and 👁 Trainer View switches back.
+  - On a copy with no sign-in (the deployed site), 🛡 Admin, Presenter view and the trainer guides stay on the bar.
+- **🔓 Open Lessons** (`#admin-open`, a third tab in Admin): opens a day for every trainee before they pass the day before. It is saved in the shared course data as `settings/open`.
+- **The lesson** (`#day-N`, `#day-N-sK`):
+  - Slide 0 is the **Training Agenda**.
+  - A section's first slide shows **🗺 The Roadmap**: the section's topics, in order, before any of them is taught.
+  - A glossary term is explained in a **📖 In plain English** box on the first slide that uses it. On those slides the key takeaway moves to the **💡 Tips** button on the band.
+  - The bottom bar adds **⛶ Full screen**, **🖥 Presenter view** and **Step k of N ▾**, a list of every slide by section to jump to.
+  - Leaving the deck for the Practice Lab or the Knowledge Check leaves full screen first.
+- **🖥 Presenter view:** opens a second window with only the slide (`?share=1`), to share in Google Meet. The trainer's window shows the slide, its **🗒 Talking points**, the check question and the next slide. Next and Previous in either window move both (a `BroadcastChannel`).
+  - The talking points are in `content/scripts/dayN.json`, keyed by slide number: `say` is 2–6 points starting "• ", each at most 25 words; `ask` is optional and must be a question.
+  - `scripts/build_course.py` checks them and writes `data/scripts.js`. They never appear on the slides trainees see.
+- **📋 SOP Reference** (`#sop-N`): each day's run of show, with Time, Segment, Do, Say and Watch for. It is generated from the lessons, the Skill Activities, the simulator, the roleplay calls and the talking points. A detailed slide-by-slide script follows, with a 🎤 Present button for each section.
+- **🧑‍🏫 Facilitator Guide** (`#guide`): how to run a live session with the course.
+- **📁 Case File** (`#casefile-N`) has three tabs:
+  - **📁 Case File:** the client, matter, role, the file and the day's Skill Activities.
+  - **📄 Documents:** every exhibit on the file, linked to the activity that uses it.
+  - **🗂 Workspace:** the trainee's own notes on the file, saved as they type (`ws` on the day).
+- **🕘 Attendance** (`#attendance`): check in and check out of each day's session. It is saved with progress as `att`, and trainers see the batch's check-ins on the same page.
+- **📞 Live Roleplay** (`#roleplay-N`): two calls a day on the day's file (`data/roleplay.js`: persona, mood, opening line, goal, checklist, "must never").
+  - The trainee types what they would say and the caller answers in character, through Claude inside the published page or the Worker's `POST /api/roleplay`.
+  - Ending the call scores it against the checklist, less 15 for each "must never". The best score is saved as `rp` on the day.
+  - The prompts are in `grading.js` (`roleplayPrompt`, `roleplayScorePrompt`). With no call partner connected, the trainee ticks the checklist themselves.
+
 ## Scorecards (same model as the Case Management training)
 There are six grading systems, each weighted the same. The overall score is the average of the systems that have a score. A trainee is **Ready** at 80% or more overall with all five days passed. Tints are green at 85% and above, amber at 70–84%, and red under 70%.
 
@@ -68,7 +98,7 @@ Each day's content is stored in `content/dayN.json`. That covers slide text, sec
 
     python3 scripts/build_course.py
 
-The script validates slide counts, question and activity counts, slide references and answer indexes, then writes `data/course.js`.
+The script validates slide counts, question and activity counts, slide references and answer indexes, then writes `data/course.js`. It also checks the Presenter view talking points in `content/scripts/dayN.json` and writes `data/scripts.js`.
 
 ## Legal review and slide revisions (as of December 2, 2026)
 Slides with outdated rules or errors were corrected **in the original deck design**. Only the wording changed; layout, fonts, colours and photos are kept.

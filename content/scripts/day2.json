@@ -1,0 +1,206 @@
+{
+  "1": {
+    "say": "• Welcome trainees to Day 2 of Immigration Law training with Legal Support Help.\n• Today moves from general visa concepts into the family-based filings a Virtual Assistant helps prepare.\n• The Practice Lab file for today is Daniel Whitfield and Ana Lucia Ferreira, a marriage-based case."
+  },
+  "2": {
+    "say": "• The objective: understand the processes behind visa consultation, documentation, filing and communication.\n• Communication among stakeholders matters as much as forms: client, attorney, USCIS and consulates.\n• Keep the Whitfield–Ferreira file in mind; every topic today connects to assembling a real filing."
+  },
+  "3": {
+    "say": "• Walk through the agenda: about visas, then the family-based immigration process.\n• Next, the I-130, I-485 and I-864 processes, the core forms of a family case.\n• Then marriage-based petitions and the K-1 fiancé(e) visa.\n• The day ends with the Practice Lab and Knowledge Check."
+  },
+  "4": {
+    "say": "• A visa is an official government document letting a foreign national enter, stay and sometimes work for a set period.\n• Visas are issued by embassies or consulates, either stamped in a passport or issued electronically.\n• They are needed for travel, work, study or immigration.\n• Stress that a visa does not guarantee entry; border officers make the final decision."
+  },
+  "5": {
+    "say": "• Visas allow people to enter and live in other countries for different purposes.\n• Knowing visa types, the application process and related rules is essential for anyone working in immigration.\n• Good preparation improves the chance of a successful application, which is where support staff add value."
+  },
+  "6": {
+    "say": "• Non-immigrant visas are temporary visas.\n• Cover the five types: tourist, business, student, work and transit.\n• Give the purpose of each in one line, as the slide does.\n• Example: Ana Lucia Ferreira entered the U.S. on a B-2 tourist visa, a non-immigrant visa."
+  },
+  "7": {
+    "say": "• Immigrant visas are for permanent immigration.\n• Family-sponsored: for relatives of U.S. citizens or permanent residents.\n• Employment-based: for people with job offers or in-demand skills.\n• Diversity visas: issued by lottery to people from underrepresented countries."
+  },
+  "8": {
+    "say": "• This slide covers special visas offered by the Philippines.\n• SEVUA: for foreign nationals doing business or investment in the Philippines.\n• Special employment visa for Offshore Banking Units, and the EO 22 visa for investors and their immediate family.\n• SVEG: encourages foreign investment and job creation through a streamlined process."
+  },
+  "9": {
+    "say": "• Walk through the six steps in order: determine visa type, complete the application, gather documentation.\n• Then pay fees, schedule an interview and wait for approval.\n• A Virtual Assistant mostly supports the middle steps: forms, documents and fees.\n• On the Whitfield file, the first task is confirming the right filing route."
+  },
+  "10": {
+    "say": "• Validity: the period during which the visa can be used, shown on the visa itself.\n• Validity can range from a few months to several years.\n• Duration of stay: how long the traveler may remain in the country on that visa.\n• Overstaying can lead to fines, deportation or bans on re-entry."
+  },
+  "11": {
+    "say": "• Visa waiver programs let citizens of certain countries travel without a visa for short stays.\n• These programs usually require travelers to meet specific criteria.\n• Exemptions: some travelers, such as diplomats or certain nationalities, may not need a visa for short visits."
+  },
+  "12": {
+    "say": "• Denials often come from incomplete applications, missing supporting documents or past immigration violations.\n• Regulations change often, so staying current is essential for legal practitioners and their teams.\n• Clients may benefit from consulting an immigration attorney; on the Whitfield file, legal questions go to Atty. Maya Alvarez.",
+    "ask": "What are three common reasons a visa application is denied?"
+  },
+  "13": {
+    "say": "• U.S. law lets certain family members of citizens and lawful permanent residents obtain a Green Card.\n• Green Card: lawful permanent residency, or LPR status.\n• Spouses, minor children and parents of U.S. citizens are immediate relatives with their own application page.\n• This section focuses on the family preference categories."
+  },
+  "14": {
+    "say": "• F1: unmarried sons and daughters, 21 or older, of U.S. citizens.\n• F2A: spouses and unmarried children under 21 of permanent residents.\n• F2B: unmarried sons and daughters, 21 or older, of permanent residents.\n• F3: married sons and daughters of U.S. citizens.\n• F4: siblings of U.S. citizens, if the citizen is at least 21."
+  },
+  "15": {
+    "say": "• Adjustment of status: applying for permanent residence from inside the U.S. with Form I-485.\n• Go through the list: properly filed I-485, inspected and admitted or paroled, physically present when filing.\n• The client must be eligible for an immigrant visa, with one available when the I-485 is filed and decided.\n• The relationship to the I-130 petitioner must still exist."
+  },
+  "16": {
+    "say": "• Further requirements: no bars to adjustment apply to the client.\n• The client qualifies for LPR status or is eligible for a waiver or other relief.\n• USCIS discretion: the client's positive factors must outweigh the negatives.\n• Point out the reference links: the Visa Bulletin, filing charts, priority dates and the USCIS Policy Manual."
+  },
+  "17": {
+    "say": "• Adjustment typically requires being in the U.S. after being inspected and admitted, or inspected and paroled.\n• Inspected means an immigration officer checked the person at entry.\n• There are a few exceptions, set out in the USCIS Policy Manual.\n• Ana Ferreira was inspected and admitted by CBP in Miami; note that on the intake check."
+  },
+  "18": {
+    "say": "• Form I-130: the petition a citizen or permanent resident files to establish the family relationship.\n• Three routes to immigrant visa eligibility: an approved I-130 or a pending I-130 later approved.\n• Or an I-130 filed together with the I-485, which is the Whitfield–Ferreira concurrent filing."
+  },
+  "19": {
+    "say": "• A client may be barred from adjusting status because of how they entered or past immigration violations.\n• INA Section 245(c) contains many of these bars.\n• Spotting a possible bar is a flag to raise with the attorney, not something to decide yourself."
+  },
+  "20": {
+    "say": "• The client must be admissible to the U.S.; INA 212(a) lists the grounds of inadmissibility.\n• Inadmissibility: a legal reason a person can be refused a Green Card.\n• Generally, USCIS approves only if no ground applies.\n• For family preference immigrants, the labor certification ground does not apply."
+  },
+  "21": {
+    "say": "• If a client is ineligible, the law may allow a waiver or other relief.\n• Form I-601: application for a waiver of grounds of inadmissibility.\n• Form I-212: permission to reapply for admission after deportation or removal.\n• If relief is granted, USCIS may approve the Green Card when other criteria are met."
+  },
+  "22": {
+    "say": "• Whether a waiver or relief is available depends on the specific ground and the client's adjustment category.\n• Eligibility criteria differ, so each case needs attorney review.\n• References: USCIS Policy Manual Volume 8 for admissibility and Volume 9 for waivers.",
+    "ask": "Which form requests a waiver of a ground of inadmissibility?"
+  },
+  "23": {
+    "say": "• This section lists what a principal applicant submits with the I-485.\n• Core items: Form I-485 and a copy of the I-797 notice for the I-130.\n• Form I-797: the USCIS receipt or approval notice; not needed when the I-130 is filed with the I-485.\n• Add two passport-style photos and a government photo ID, as Ana's package will need."
+  },
+  "24": {
+    "say": "• Identity and entry documents: birth certificate and passport page with the nonimmigrant visa, if applicable.\n• Passport page with the admission or parole stamp, if applicable.\n• Form I-94: the arrival and departure record; an electronic one can be downloaded and printed.\n• For Ana Ferreira, gather her B-2 visa page and I-94 record."
+  },
+  "25": {
+    "say": "• Include proof of continuous lawful status since arriving in the U.S.\n• Copy of the passport page with the admission or parole stamp, if applicable.\n• Form I-864 or I-864EZ: the Affidavit of Support, covered in detail next section.\n• Electronic CBP records may be downloaded and printed."
+  },
+  "26": {
+    "say": "• Form I-693: the medical exam and vaccination record, required with the I-485 since December 2, 2024.\n• USCIS may reject an I-485 filed without it, so check it is in the package.\n• Certified police and court records, only if the client has charges, arrests or convictions.\n• Form I-601 waiver application, only if applicable."
+  },
+  "27": {
+    "say": "• These items are submitted only if they apply to the client.\n• Form I-212: permission to reapply after deportation or removal.\n• J-1 or J-2 history: proof of meeting or waiving the two-year foreign residence requirement; see Form I-612.\n• Form I-508: for clients holding A, G or E nonimmigrant status."
+  },
+  "28": {
+    "say": "• Form I-566: for A, G or NATO dependents; I-485 Supplement A: for Section 245(i) adjustment, if applicable.\n• Several forms, including the I-485, carry a filing fee.\n• Submit the correct fee for each form unless the client is exempt or fee-waiver eligible.\n• Point to the slide's payment methods and confirm current fees on the USCIS Fee Schedule before filing.",
+    "ask": "What must accompany every form that has a filing fee?"
+  },
+  "29": {
+    "say": "• Form I-864, Affidavit of Support: shows the immigrant has adequate financial support.\n• Most family-based and some employment-based immigrants need it.\n• It shows the immigrant is not likely to rely on government financial support.\n• Where to file: use the USCIS Lockbox Filing Locations Chart, based on where the client lives."
+  },
+  "30": {
+    "say": "• There is no USCIS filing fee for Form I-864.\n• In consular cases through the National Visa Center, the Department of State charges a separate fee.\n• Always confirm current amounts on the USCIS Fee Schedule or travel.state.gov.\n• On the Whitfield file, the I-864 goes to USCIS with the I-485."
+  },
+  "31": {
+    "say": "• The filing checklist lists required initial evidence for Form I-864.\n• Do not submit the checklist with the form; it is an optional preparation tool.\n• It does not replace legal requirements.\n• Review every document before submission and send originals only if requested."
+  },
+  "32": {
+    "say": "• Foreign-language documents need a complete English translation.\n• Include the translator's certification of accuracy and competence.\n• Ana Ferreira's Brazilian birth certificate and divorce decree are in Portuguese, so both need certified translations."
+  },
+  "33": {
+    "say": "• For all sponsors: a complete copy of the latest federal tax return with W-2s.\n• Include all 1099s, schedules and proof of reported income.\n• If no return was filed, provide a statement explaining why.\n• Optional: three years of returns plus six months of pay stubs or an employer letter."
+  },
+  "34": {
+    "say": "• Self-employed sponsors add Schedule C, D, E or F from their latest return to verify business income.\n• Sponsoring several immigrants on one affidavit: photocopies for the additional immigrants are acceptable.\n• Supporting documents do not need to be repeated for those copies."
+  },
+  "35": {
+    "say": "• Armed forces or Coast Guard sponsors using 100% of the Federal Poverty Guidelines must verify active military status.\n• Form I-864A: filed by each household member whose income is used to qualify.\n• Carol Whitfield's pension counts toward Daniel's affidavit, so she completes an I-864A.\n• An intending immigrant completes an I-864A only if their spouse or children are also immigrating."
+  },
+  "36": {
+    "say": "• Provide residency and relationship proof for all household members.\n• This is especially important for non-immigrants and those not listed as dependents on the latest tax return.\n• If the intending immigrant's income is used, submit proof of continued employment.\n• For the Whitfield file, that means documents showing Carol lives in the household."
+  },
+  "37": {
+    "say": "• Household members' tax returns, W-2s and 1099s for the latest year, or proof of exemption.\n• Up to three years may be provided to help qualify.\n• Assets used to qualify need documentation of location, ownership, acquisition date and value.\n• Include proof of any liens or liabilities on those assets."
+  },
+  "38": {
+    "say": "• Each household member whose non-immigrant assets are used completes a separate Form I-864A.\n• Joint sponsors, substitute sponsors and relatives of employment-based immigrants must prove their status.\n• Acceptable status: U.S. citizen, lawful permanent resident or U.S. national."
+  },
+  "39": {
+    "say": "• U.S. citizens or nationals provide one of: birth certificate, passport, or Certificate of Naturalization or Citizenship.\n• Lawful permanent residents provide a copy of both sides of Form I-551, the Green Card.\n• Daniel Whitfield, born in Ohio, can use his birth certificate or passport."
+  },
+  "40": {
+    "say": "• If a legal guardian signs the I-864, the guardian must prove their appointment over the client's estate.\n• Include the court or agency order explicitly permitting the guardian to use the client's income and assets.\n• Both documents are needed for the affidavit to be accepted."
+  },
+  "41": {
+    "say": "• Instruct the client to give the completed I-864 and documents to the sponsored immigrant.\n• The immigrant submits them with Form OF-230 or Form I-485.\n• In National Visa Center cases, the client follows the instructions the NVC provides."
+  },
+  "42": {
+    "say": "• Show trainees where to find the official I-864 resources.\n• Tips for filing Form I-864 and guidance on financially sponsoring an immigrant.\n• Form I-864P: the HHS Poverty Guidelines used to judge if income is enough.\n• Also linked: State Department I-864 guidance and public charge resources.",
+    "ask": "Who completes a Form I-864A?"
+  },
+  "43": {
+    "say": "• Marriage-based petitions let U.S. citizens or permanent residents sponsor a foreign spouse, mainly for a Green Card.\n• Eligibility: the couple must be legally married; common-law marriages are accepted in certain states.\n• At least one spouse must be a U.S. citizen or lawful permanent resident.\n• Daniel Whitfield and Ana Ferreira's marriage is a marriage-based case."
+  },
+  "44": {
+    "say": "• Three types of petition or process.\n• Form I-130, Petition for Alien Relative, establishes the marriage relationship.\n• Adjustment of status: for spouses already in the U.S.\n• Consular processing: for spouses outside the U.S., handled through a U.S. embassy or consulate."
+  },
+  "45": {
+    "say": "• Proof of the petitioner's U.S. citizenship or permanent residence, such as a birth certificate or passport.\n• The marriage certificate.\n• Evidence of a bona fide marriage: proof the marriage is genuine, such as joint bank statements and photos.\n• Form I-864 Affidavit of Support to show financial support."
+  },
+  "46": {
+    "say": "• Citizen petitioner, spouse in the U.S. after lawful admission or parole: file the I-130 and I-485 together.\n• Citizen petitioner, spouse abroad: file the I-130, then consular processing after approval.\n• Permanent resident petitioner: file the I-130, then the I-485 or consular processing once a visa is available.\n• Lawful status rule: note the April 30, 2001 exception; Whitfield–Ferreira fits the first route."
+  },
+  "47": {
+    "say": "• The petitioner submits Form I-130, signed and with the fee.\n• Copy of the civil marriage certificate.\n• Copies of all divorce decrees, death certificates or annulment decrees, such as Ana's Brazilian divorce decree.\n• Passport-style photos of both spouses and evidence of any legal name changes."
+  },
+  "48": {
+    "say": "• A U.S. citizen petitioner proves status with a copy of one document.\n• Options: valid U.S. passport, U.S. birth certificate or Consular Report of Birth Abroad.\n• Or a Naturalization Certificate or Certificate of Citizenship.\n• For Daniel Whitfield, an Ohio birth certificate or U.S. passport works."
+  },
+  "49": {
+    "say": "• A permanent resident petitioner proves status with a front and back copy of Form I-551, the Green Card.\n• Alternatively, a copy of the foreign passport with a stamp showing temporary evidence of permanent residence."
+  },
+  "50": {
+    "say": "• If married less than two years when permanent residence is granted, the spouse receives conditional status.\n• To remove conditions, both spouses jointly file Form I-751.\n• Form I-90, for replacing a Green Card, does not apply here.\n• Clients can check petition status on the My Case Status page."
+  },
+  "51": {
+    "say": "• When a U.S. citizen files an I-130, the spouse may apply for a K-3 visa to live and work in the U.S. during processing.\n• Form I-129F can be filed for this, but it is optional.\n• In practice, the K-3 case closes once the I-130 is approved, so most spouses go straight to immigrant visa processing."
+  },
+  "52": {
+    "say": "• Following-to-join: lets a new permanent resident's spouse or children obtain status without a separate I-130.\n• It also avoids waiting for a visa number.\n• The U.S. consulate can be notified so the family can apply for immigrant visas.\n• Mention that forced marriage resources are linked on this slide.",
+    "ask": "Which form removes the conditions on a conditional resident's status?"
+  },
+  "53": {
+    "say": "• Spouse and children qualify if the relationship existed when the client became a permanent resident and still exists.\n• The client must have received an immigrant visa or adjusted status in a preference category.\n• After adjusting in the U.S., file Form I-824 with copies of the original petition, its I-797 and the I-551.\n• If the visa was received overseas, contact the National Visa Center."
+  },
+  "54": {
+    "say": "• Fiancé(e) visas mainly involve the K-1 visa.\n• The K-1 lets a foreign fiancé(e) enter the U.S. to marry their U.S. citizen partner.\n• This differs from the marriage-based petitions just covered, where the couple is already married."
+  },
+  "55": {
+    "say": "• The U.S. citizen files Form I-129F, Petition for Alien Fiancé(e).\n• The goal is a K-1 nonimmigrant visa, also called a fiancé(e) visa.\n• Only a U.S. citizen can file this petition."
+  },
+  "56": {
+    "say": "• Both must genuinely intend to marry within 90 days of the fiancé(e)'s arrival.\n• Both must be legally free to marry, with no existing marriages.\n• They must have met in person at least once in the two years before filing.\n• Exceptions exist for extreme hardship or cultural practices."
+  },
+  "57": {
+    "say": "• This slide repeats the eligibility requirements; use it to reinforce them.\n• Intent to marry within 90 days of arrival, both legally free to marry.\n• Met in person within two years before filing, with hardship or cultural exceptions."
+  },
+  "58": {
+    "say": "• After USCIS approves the petition, it goes to the National Visa Center, then the embassy or consulate.\n• The fiancé(e) completes Form DS-160, the online visa application, has a medical exam and attends an interview.\n• Required documents: the I-797 approval notice, a valid passport and evidence of the relationship."
+  },
+  "59": {
+    "say": "• Step 1: file Form I-129F per the form instructions, asking USCIS to recognize the relationship.\n• Step 2: USCIS reviews it and may mail a request for additional evidence.\n• Step 3: USCIS approves, or gives reasons for denial; step 4: it sends the approval to the National Visa Center.\n• USCIS, DOS and CBP each run background and security checks using fingerprints and biographic data."
+  },
+  "60": {
+    "say": "• Once the K-1 is issued, the fiancé(e) can enter the U.S. and must marry within 90 days.\n• After the marriage, the couple files Form I-485 for a Green Card.\n• The I-485 includes Form I-864 to show financial support, the same affidavit as on the Whitfield file."
+  },
+  "61": {
+    "say": "• Children of the fiancé(e) may qualify for K-2 visas to enter with the K-1 holder.\n• If the marriage is under two years old at Green Card approval, the spouse gets conditional residency.\n• The couple later files Form I-751 to remove the conditions.\n• The firm's role is to guide clients through each step, with legal questions going to the attorney.",
+    "ask": "Within how many days of arrival must a K-1 fiancé(e) marry the U.S. citizen?"
+  },
+  "62": {
+    "say": "• Summarize the legal framework: U.S. law supports family unity, letting citizens and permanent residents sponsor spouses or fiancé(e)s.\n• These processes involve detailed paperwork, supporting documents and possible interviews.\n• Meeting every requirement avoids delays or denials.\n• Couples must be ready to prove their marriage or engagement is genuine."
+  },
+  "63": {
+    "say": "• After marriage, further applications are filed to adjust status or obtain a Green Card.\n• These include financial sponsorship through the Affidavit of Support.\n• This is the stage of the Whitfield–Ferreira file: I-130, I-485 and I-864 together."
+  },
+  "64": {
+    "say": "• Open the floor for questions on any part of the day.\n• Revisit any form or requirement trainees found unclear.\n• Note any legal questions that would go to an attorney in real practice."
+  },
+  "65": {
+    "say": "• Thank trainees for their attention on Day 2.\n• Recap the arc: visas, family-based Green Cards, the I-485 and I-864 packages, marriage petitions and the K-1."
+  },
+  "66": {
+    "say": "• Hand over to the Practice Lab: the Daniel Whitfield and Ana Lucia Ferreira file.\n• Trainees confirm the filing route, assemble the I-130, I-485 and I-864 packages and handle client follow-up.\n• Every legal question on that file routes to Atty. Maya Alvarez.\n• Then complete the Day 2 Knowledge Check."
+  }
+}

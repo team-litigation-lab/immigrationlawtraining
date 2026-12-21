@@ -1,0 +1,187 @@
+{
+  "1": {
+    "say": "• Welcome trainees to Day 5 of the Immigration Law training\n• Today's theme: role complexities, task management, confidentiality and ethics\n• The day builds the habits a Virtual Assistant needs to work safely within their role"
+  },
+  "2": {
+    "say": "• Objective: handle intricate immigration cases while keeping workflows streamlined\n• Streamlined means organized work, clear priorities and nothing missed\n• Keep this goal in mind through every section today"
+  },
+  "3": {
+    "say": "• Walk through the agenda: role complexities, task management and file audits\n• Then confidentiality, legal ethics and the unauthorized practice of law\n• Close with which tasks belong to Virtual Assistants and which belong to attorneys"
+  },
+  "4": {
+    "say": "• Legal assistants boost firm productivity so attorneys can focus on legal services\n• The role blends legal knowledge, organization, communication and ethical awareness\n• It is challenging but rewarding; today names those challenges one by one"
+  },
+  "5": {
+    "say": "• Good task management raises individual productivity and the firm's overall success\n• Structured strategies and the right tools help meet client needs promptly\n• Quality and service standards stay high when work is organized"
+  },
+  "6": {
+    "say": "• Assistants need a solid grasp of legal terminology, procedures and documentation\n• This includes immigration and other areas of law\n• Laws and regulations change, so ongoing education and training are part of the job"
+  },
+  "7": {
+    "say": "• Handling many cases at once can feel overwhelming\n• Prioritize tasks, track deadlines, keep documents organized and easy to find\n• Strong organization and attention to detail make this manageable"
+  },
+  "8": {
+    "say": "• Assistants are often the client's primary point of contact\n• Sensitive issues call for empathy plus clear, accurate information\n• Balance professionalism with compassion in every client exchange"
+  },
+  "9": {
+    "say": "• Legal research takes time and can be complex\n• Assistants must be skilled with legal research tools and databases\n• Analyze and summarize findings to support the attorney"
+  },
+  "10": {
+    "say": "• Legal documents demand precision and knowledge of legal standards\n• Proofread and review every document carefully for accuracy\n• Extra care is needed with intricate issues or multiple jurisdictions"
+  },
+  "11": {
+    "say": "• There is a fine line between providing support and practicing law\n• Unauthorized practice of law (UPL): giving legal services or advice without a license\n• Know legal ethics and your own limits to stay compliant"
+  },
+  "12": {
+    "say": "• Firms rely more and more on technology\n• Assistants must be comfortable with case management software and e-filing systems\n• Keeping up with new tools is a continuous challenge"
+  },
+  "13": {
+    "say": "• Client information is sensitive and must follow confidentiality protocols\n• Store data securely and share it only with authorized personnel\n• A working knowledge of data protection practices is required"
+  },
+  "14": {
+    "say": "• Immigration clients come from many different backgrounds\n• Understanding cultural nuances and communication styles builds trust\n• Cultural competence makes client interactions more effective"
+  },
+  "15": {
+    "say": "• Regulations, court rulings and client needs can change unexpectedly\n• Assistants must stay flexible and ready to pivot\n• This closes the list of role complexities",
+    "ask": "Which of these complexities do you expect to face most often as a Virtual Assistant?"
+  },
+  "16": {
+    "say": "• Set realistic deadlines based on each task's complexity and urgency\n• Clear deadlines manage client expectations and keep cases moving\n• Break large projects into smaller milestones, each with its own deadline\n• On the Ruiz file, the package must be audited and ready for Atty. Alvarez by Monday, December 28"
+  },
+  "17": {
+    "say": "• Tools such as Trello, Asana or Clio show tasks and their status visually\n• They keep the team aligned and make updates easy\n• Checklists ensure nothing is overlooked on a task"
+  },
+  "18": {
+    "say": "• Time blocking: set aside specific blocks of the day for specific kinds of work\n• Pomodoro Technique: focused bursts, typically 25 minutes, then short breaks\n• Both improve focus; Pomodoro also helps reduce burnout"
+  },
+  "19": {
+    "say": "• Slack or Microsoft Teams allow quick, real-time updates among the team\n• Shared calendars track deadlines, appointments and team meetings\n• The agency notice deadline in the Ruiz file is one to calendar right away"
+  },
+  "20": {
+    "say": "• Delegate based on each team member's strengths and capacity\n• Clear delegation spreads workload evenly and builds ownership\n• Adjust strategies when client needs, deadlines or legal requirements change",
+    "ask": "What two factors should guide who a task is delegated to?"
+  },
+  "21": {
+    "say": "• Document verification: check each file against the audit checklist\n• I-130: the petition a citizen or resident files for a relative; I-485 is another application form\n• Also verify supporting documents and correspondence with immigration authorities\n• Accuracy: consistent information, correct dates and deadlines, required signatures present\n• Compliance: documents meet current immigration laws and firm policies"
+  },
+  "22": {
+    "say": "• Note document gaps: missing documents or incomplete information\n• Highlight errors and discrepancies, such as typographical errors\n• Prepare a Document Audit Results report: findings, issues, corrective actions, recommendations\n• Share findings with attorneys and support staff, as with the Ruiz package for Atty. Alvarez"
+  },
+  "23": {
+    "say": "• Address gaps by obtaining missing documents or correcting inaccuracies\n• Build action plans for systemic issues, such as document collection or compliance training\n• Schedule follow-up audits to confirm the fixes worked\n• Update the audit process based on feedback and changes in immigration law"
+  },
+  "24": {
+    "say": "• Keep detailed records of every audit, its findings and actions taken\n• Records support compliance and guide future audits\n• File audits keep client files accurate, complete and compliant",
+    "ask": "What are the main steps of a file audit, from verification to record-keeping?"
+  },
+  "25": {
+    "say": "• Confidentiality is a cornerstone of immigration practice\n• Best practices and ethical standards protect sensitive client information\n• Protecting clients also protects the firm's integrity and reputation"
+  },
+  "26": {
+    "say": "• Client trust: clients must feel safe sharing personal information\n• Attorneys and legal assistants are both bound by ethical duties of confidentiality\n• Breaches can expose clients to legal risks, discrimination or jeopardized immigration status"
+  },
+  "27": {
+    "say": "• Sensitive information: Social Security numbers, immigration status, financial details, personal histories\n• Secure both physical files and electronic records against unauthorized access\n• Email, phone and in-person meetings each carry their own security considerations\n• The Ruiz family's file holds exactly this kind of information"
+  },
+  "28": {
+    "say": "• Access control: only authorized personnel see confidential information\n• Set clear policies on who can view and handle client data\n• Use secure methods such as encrypted email or secure client portals\n• Get informed consent before sharing client information with third parties"
+  },
+  "29": {
+    "say": "• Staff should know confidentiality rules from the ABA and state bar associations\n• ABA: American Bar Association\n• Attorney-client privilege protects attorney-client communications from disclosure\n• Understand its scope and how it applies"
+  },
+  "30": {
+    "say": "• Recap the best practices: access limited to authorized personnel\n• Clear policies on who handles client data\n• Secure communication and informed consent before sharing with third parties",
+    "ask": "What must be obtained before sharing client information with another professional or agency?"
+  },
+  "31": {
+    "say": "• Attorney-client privilege protects attorney-client communications from disclosure\n• It encourages open, honest communication\n• Clients can share sensitive information without fear of it being used against them"
+  },
+  "32": {
+    "say": "• The ABA Model Rules of Professional Conduct require client information to stay confidential\n• Breaches can lead to disciplinary action"
+  },
+  "33": {
+    "say": "• Competence: attorneys must provide competent representation\n• That includes staying informed about changes in immigration law and best practices\n• The goal is accurate advice and effective representation"
+  },
+  "34": {
+    "say": "• Diligence: act with diligence and promptness for clients\n• Examples: timely filings, responding to inquiries, keeping clients informed\n• On the Ruiz file, calendaring the notice deadline supports this duty"
+  },
+  "35": {
+    "say": "• Attorneys must be honest with clients and with immigration authorities\n• Misrepresentation or deceit can have serious legal consequences"
+  },
+  "36": {
+    "say": "• Attorneys must identify and manage potential conflicts of interest\n• A conflict can impair the ability to represent a client effectively\n• Relationships or interests that affect impartiality must be disclosed"
+  },
+  "37": {
+    "say": "• Be sensitive to cultural differences\n• Treat every client with respect and dignity\n• Recognize the diverse backgrounds of people seeking immigration help"
+  },
+  "38": {
+    "say": "• Clients should understand the legal process, risks and options\n• Informed consent: the client agrees after being told what is involved\n• It is essential for transparency and ethical representation"
+  },
+  "39": {
+    "say": "• Regular, clear communication with clients is crucial\n• Attorneys give case progress updates and respond promptly to inquiries\n• This builds a collaborative relationship with the client"
+  },
+  "40": {
+    "say": "• Legal professionals have a duty to report colleague misconduct\n• This applies to misconduct that could harm clients or the profession\n• Reporting keeps the field accountable"
+  },
+  "41": {
+    "say": "• Violations can bring bar discipline: reprimand, suspension or disbarment\n• Disbarment: losing the license to practice law\n• Violations can also cause legal liability and damage the firm's reputation",
+    "ask": "What consequences can follow from violating legal or ethical standards?"
+  },
+  "42": {
+    "say": "• UPL: providing legal services or advice without the proper credentials or license\n• The rule keeps legal representation with qualified professionals\n• It protects clients and the integrity of the legal system"
+  },
+  "43": {
+    "say": "• Understanding UPL matters for all legal professionals, especially in immigration\n• Clear boundaries, good communication and following standards safeguard clients\n• Education and vigilance are key to preventing UPL"
+  },
+  "44": {
+    "say": "• UPL typically involves legal advice, preparing legal documents or representing clients\n• It also covers guidance on legal rights and obligations\n• Only people licensed in that jurisdiction may do these tasks\n• If Ana Ruiz asks what she should do legally, that question goes to the attorney"
+  },
+  "45": {
+    "say": "• Non-lawyers giving legal advice can cause real harm\n• Unauthorized document preparation services can lead to incomplete or incorrect filings\n• Misrepresentation: falsely presenting oneself as an attorney through ads or titles"
+  },
+  "46": {
+    "say": "• Clients risk adverse outcomes from poor representation, especially in immigration\n• Practicing without a license can bring criminal charges, civil penalties and bar discipline\n• UPL undermines licensed attorneys and erodes public trust"
+  },
+  "47": {
+    "say": "• Support staff assist attorneys but never give legal advice or represent clients\n• Only licensed attorneys and DOJ-accredited representatives may represent clients before USCIS and immigration courts\n• Always make clear to clients who provides legal representation\n• Firms should set clear policies and train staff on role limits",
+    "ask": "Who may represent clients before USCIS and the immigration courts?"
+  },
+  "48": {
+    "say": "• Attorneys give legal advice, interpret laws and guide clients on rights and options\n• Virtual Assistants handle administrative support\n• Examples: scheduling appointments, managing calendars, organizing files"
+  },
+  "49": {
+    "say": "• Only licensed attorneys represent clients in court, negotiations and administrative hearings\n• Virtual Assistants help prepare and organize documents for attorney review\n• The aim is to make sure all paperwork is in order"
+  },
+  "50": {
+    "say": "• Attorneys may delegate some document preparation but remain responsible for compliance\n• Virtual Assistants communicate with clients for administrative purposes\n• Examples: confirming appointments or gathering information, never legal advice\n• Answering Ana Ruiz's emails and calls follows this rule"
+  },
+  "51": {
+    "say": "• Attorneys hold initial consultations to assess needs and build case strategy\n• Virtual Assistants can do preliminary research, such as looking up deadlines\n• They must not interpret legal information or advise clients on findings"
+  },
+  "52": {
+    "say": "• Attorneys create and carry out case strategy for each case\n• Virtual Assistants can manage billing, track hours and prepare invoices"
+  },
+  "53": {
+    "say": "• Only attorneys can sign certain legal documents, such as court filings or contracts\n• Virtual Assistants handle data entry in case management systems\n• Accurate data entry keeps client information reliable",
+    "ask": "Which tasks on today's slides belong only to attorneys?"
+  },
+  "54": {
+    "say": "• Virtual Assistants free attorneys to focus on legal work\n• They handle routine tasks so attorneys can give time to complex matters"
+  },
+  "55": {
+    "say": "• Know when to escalate issues or questions to the attorney\n• Escalating keeps a Virtual Assistant from overstepping role boundaries\n• On the Ruiz file, legal questions go to Atty. Alvarez",
+    "ask": "When should a Virtual Assistant escalate a question to the attorney?"
+  },
+  "56": {
+    "say": "• Recap: effective strategies improve client relationships and communication\n• Task management keeps workloads prioritized and organized\n• Confidentiality and ethics ensure compliance and protect clients\n• Knowing VA versus attorney tasks streamlines work and collaboration"
+  },
+  "57": {
+    "say": "• Open the floor for questions on any of today's topics\n• Revisit any section trainees found unclear"
+  },
+  "58": {
+    "say": "• Thank trainees for their attention and participation\n• Point them to the Practice Lab on the Ruiz family's I-130/I-485 package\n• Then complete the Day 5 Knowledge Check"
+  },
+  "59": {
+    "say": "• Close the session with the Legal Support Help logo on screen\n• Remind trainees the Practice Lab and Knowledge Check complete Day 5"
+  }
+}

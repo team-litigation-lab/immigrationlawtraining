@@ -1,0 +1,226 @@
+{
+  "1": {
+    "say": "• Open Day 1 of the Immigration Law training for legal support staff\n• Explain the course supports Virtual Assistants who work alongside immigration attorneys\n• Set expectations: slides first, then the Practice Lab and Knowledge Check"
+  },
+  "2": {
+    "say": "• Read the objective: learn the basics of U.S. immigration law\n• Stress the purpose: a solid foundation so every task is executed correctly\n• Link it to daily work: forms, terms and processes the attorney relies on staff to handle"
+  },
+  "3": {
+    "say": "• Walk through the agenda in order: Overview, The Immigration World, Terminologies, Bases of Immigration\n• Then Types of Visas, Commonly Used Documents, Immigration Procedures and Eligibility Requirements\n• Note the day ends with a Practice Lab on a fictional client file: Daniel Okafor and his relatives",
+    "ask": "Which agenda topic covers the forms staff will see most often?"
+  },
+  "4": {
+    "say": "• U.S. immigration law governs the entry, stay and removal of foreign nationals\n• It reflects the country's values, economic needs and security concerns\n• It changes constantly, so staff must stay informed and check current rules before relying on them"
+  },
+  "5": {
+    "say": "• Each year the President works with Congress to set the annual refugee quota\n• USRAP: the U.S. Refugee Admissions Program, which admits refugees fleeing persecution and violence\n• Point out the FY 2026 ceiling shown on the slide: 17,500, the lowest in the program's history"
+  },
+  "6": {
+    "say": "• LPR: lawful permanent resident, also called a green card holder\n• Immigrant visa holders become LPRs automatically on arrival; asylees and refugees may apply for LPR status\n• After five years, or three in some cases, LPRs may apply for citizenship, but it is not mandatory\n• Daniel Okafor in the lab file followed this path: he naturalized in 2023"
+  },
+  "7": {
+    "say": "• CBP, USCIS and ICE collect and share immigration statistics\n• Together they manage lawful immigration and protect the borders\n• Temporary nonimmigrant visas go to tourists, students and temporary workers\n• Some employment-based visas have annual caps; tourist and student visas have no numerical limits"
+  },
+  "8": {
+    "say": "• The system balances economic needs, humanitarian concerns and family unity\n• Name the four principles: family reunification, admission of skilled immigrants, promotion of diversity, humanitarian protections\n• Explain that the rest of the day is organized around these paths",
+    "ask": "What are the four foundational principles of U.S. immigration law?"
+  },
+  "9": {
+    "say": "• No status or undocumented: present without legal permission or proper status\n• Nonimmigrant status: a temporary visa for a specific purpose and a specific duration\n• Permanent resident: allowed to live in the U.S. permanently and holds a green card"
+  },
+  "10": {
+    "say": "• U.S. citizen: full civic participation, such as voting, jury service and federal jobs\n• Citizenship comes by birth or through naturalization\n• Misc or other: various other statuses also let people live or work in the U.S.\n• On the Okafor file, Daniel is a citizen by naturalization; his relatives abroad have no U.S. status yet",
+    "ask": "What is the difference between a permanent resident and a U.S. citizen?"
+  },
+  "11": {
+    "say": "• Adjustment of Status: applying for a green card from inside the U.S.\n• Form I-864, Affidavit of Support: the sponsor shows they can financially support the immigrant\n• EAD: a card granting permission to work for a set period\n• Green card: permission to live and work permanently\n• Immigrant intends to stay permanently; nonimmigrant comes temporarily for tourism, work or study"
+  },
+  "12": {
+    "say": "• PERM labor certification: the employer proves no qualified U.S. workers are available\n• Priority date: the date the immigrant petition is filed; it sets the place in line\n• Visa Bulletin: the monthly Department of State list of visa availability by priority date\n• Consular processing: applying for an immigrant visa at a U.S. embassy or consulate abroad\n• Samuel Okafor's receipt notice shows the date that becomes his priority date"
+  },
+  "13": {
+    "say": "• Deportation: formal removal of a noncitizen for violating immigration laws\n• Naturalization: the process of a noncitizen becoming a U.S. citizen\n• TPS: temporary permission to remain for people from countries in conflict or disaster\n• Waiver: allows a noncitizen to overcome certain inadmissibility grounds, such as a prior overstay\n• Form I-140: the employer's petition to sponsor a foreign worker for a green card"
+  },
+  "14": {
+    "say": "• Visa: a document letting a foreign national enter, stay or work in a country\n• Nonimmigrant visa examples: B-2 tourism, B-1 business, F-1 study, H-1B work\n• Family-sponsored: citizens and LPRs sponsor certain relatives; employment-based: an employer sponsors\n• Form I-130: the petition a citizen or LPR files to establish a relationship with a relative\n• Daniel Okafor will file an I-130 for each relative"
+  },
+  "15": {
+    "say": "• Form DS-260: the online immigrant visa application used in consular processing\n• Conditional permanent resident: a marriage-based green card with conditions for two years\n• Removal proceedings: the legal process deciding whether a noncitizen is deported\n• Asylum: protection for people in the U.S. who fear persecution on five protected grounds\n• Refugee: a person who fled their country due to persecution or a well-founded fear of it"
+  },
+  "16": {
+    "say": "• Visa overstay: staying beyond the period a visa allows\n• Inadmissibility: grounds such as criminal history, health or immigration violations that can block entry\n• Re-entry permit: lets a permanent resident return after an extended trip abroad\n• K-1: the fiance(e) visa; naturalization test: the history, government and civics exam\n• Grace Okafor's 2015 overstay is the kind of fact to flag for the attorney"
+  },
+  "17": {
+    "say": "• Unlawful presence: staying without legal status; it can lead to bars on re-entry\n• BIA: the highest administrative body interpreting immigration law; IJ: the judge in removal proceedings\n• SIJS: relief for minors abused, neglected or abandoned by their parents\n• DACA: protection for certain people brought here as children; new initial requests are not being processed, renewals continue",
+    "ask": "What is the difference between a visa overstay and unlawful presence?"
+  },
+  "18": {
+    "say": "• U.S. citizens and LPRs can sponsor relatives for immigration\n• Immediate relatives (spouses, children, parents) have priority and no annual cap\n• A petition is required even for immediate family already in the U.S.\n• Grace, Daniel's wife, is an immediate relative of a citizen"
+  },
+  "19": {
+    "say": "• Walk the table row by row: immediate relatives are unlimited\n• F1 unmarried adult children of citizens; F2A and F2B relatives of LPRs\n• F3 married adult children of citizens; F4 brothers and sisters of citizens\n• Unused numbers flow between categories as the slide notes\n• Classify the Okafor relatives: Samuel F1, Ruth F3, Peter F4",
+    "ask": "Which preference category applies to a U.S. citizen's brother?"
+  },
+  "20": {
+    "say": "• An employer may sponsor a foreign national for permanent residence\n• Categories follow job skills: EB-1 extraordinary ability, EB-2 advanced degrees, EB-3 skilled workers\n• Skilled immigrants can come temporarily or permanently"
+  },
+  "21": {
+    "say": "• Temporary work visas let employers hire foreign nationals for set positions and periods\n• Most workers may work only for the sponsoring employer; job changes are restricted\n• Over 20 types, including L-1, P, R-1, E, O-1 and H\n• They differ in eligibility, duration and whether dependents are allowed"
+  },
+  "22": {
+    "say": "• The annual employment-based cap is 140,000, and it includes spouses and minor children\n• Unused family numbers from the prior year are added\n• Step one is a petition to USCIS, or a self-petition\n• Final step: an immigrant visa abroad, or adjustment of status inside the U.S."
+  },
+  "23": {
+    "say": "• EB-1, first preference: extraordinary ability in arts, sciences, education, business or athletics\n• Also outstanding professors and researchers, and multinational executives and managers\n• Yearly limit 40,040, plus unused 4th and 5th preference visas"
+  },
+  "24": {
+    "say": "• EB-2, second preference: professionals with advanced degrees\n• Also people with exceptional ability in the arts, sciences or business\n• Yearly limit 40,040, plus unused first preference visas"
+  },
+  "25": {
+    "say": "• EB-3, third preference: skilled workers with at least two years of training or experience\n• Also professionals with college degrees, and other unskilled workers in non-seasonal jobs\n• Yearly limit 40,040; other unskilled workers are limited to 10,000"
+  },
+  "26": {
+    "say": "• EB-4, fourth preference: special immigrants\n• Examples: religious workers, employees of U.S. foreign service posts, former U.S. government employees\n• Yearly limit 9,940"
+  },
+  "27": {
+    "say": "• EB-5, fifth preference: investors in a job-creating enterprise\n• The enterprise must employ at least 10 full-time U.S. workers and the investment stay two years\n• Amounts on the slide: $1,050,000, or $800,000 in a targeted employment area\n• Yearly limit 9,940; the amounts are set to change on Jan. 1, 2027"
+  },
+  "28": {
+    "say": "• The employment forms run in sequence; start with PERM\n• PERM: the employer files Form ETA-9089 with the Department of Labor\n• Next the employer files Form I-140 with USCIS to classify the worker for a green card"
+  },
+  "29": {
+    "say": "• Third step depends on location: Form I-485 inside the U.S., consular processing outside\n• I-485: the application to adjust status to permanent resident\n• I-765 can be filed with the I-485 to request work permission while it is pending\n• Note the separate $260 I-765 fee when filed with the I-485"
+  },
+  "30": {
+    "say": "• I-765 again: work permission while the I-485 is pending, $260 when filed together\n• I-131: the travel document application, used for advance parole\n• Advance parole lets the applicant travel while adjustment is pending; $630 when filed with the I-485\n• Peter Okafor's job offer would follow PERM, I-140, then consular processing",
+    "ask": "What is the order of the employment-based forms, from PERM to the green card?"
+  },
+  "31": {
+    "say": "• Refugees need a well-founded fear of persecution on a protected ground\n• They apply from outside the U.S.; admission weighs risk, special concern groups and family ties\n• The President sets the ceiling with Congress\n• Trace the numbers on the slide, ending with suspension in January 2025 and a 17,500 ceiling for FY 2026"
+  },
+  "32": {
+    "say": "• Asylum lets an eligible person stay in the U.S.\n• File Form I-589 within one year of arrival, affirmatively or defensively\n• A $100 filing fee applies, plus an annual fee while pending\n• A spouse and unmarried children under 21 in the U.S. can be included as dependents"
+  },
+  "33": {
+    "say": "• The Diversity Visa Program, or green card lottery, offers up to 50,000 visas a year\n• It is for people from countries with low immigration rates; the State Department runs it\n• Most winners use consular processing; visas expire September 30 of the fiscal year\n• Note DV-2027 registration has not opened as of December 2026"
+  },
+  "34": {
+    "say": "• Investment-based immigration gives residency through a substantial financial contribution\n• Each program has its own requirements, benefits and processing times\n• Research carefully and route questions to the attorney",
+    "ask": "Who runs the Diversity Visa Program?"
+  },
+  "35": {
+    "say": "• Family-based green cards: immediate relatives, and family preference relatives\n• Employment-based green cards: priority workers, advanced-degree professionals, skilled and needed unskilled workers\n• Asylees and refugees may apply for a green card after one year\n• Grace's case is an immediate relative green card; Daniel's other relatives fall under family preference"
+  },
+  "36": {
+    "say": "• Diversity visa lottery: a limited number of visas for low-immigration countries\n• Special categories, such as VAWA and SIJ status, have their own paths\n• Some long-term temporary residents may qualify under specific provisions"
+  },
+  "37": {
+    "say": "• L-1: intracompany transferees, either executives and managers or specialized knowledge staff\n• P: athletes and internationally recognized entertainment groups\n• R-1: ministers and others in religious work"
+  },
+  "38": {
+    "say": "• H visas: specialty occupations\n• O visas: people with extraordinary ability or achievement\n• E visas: treaty traders and qualified employees, and certain Australian specialty professionals"
+  },
+  "39": {
+    "say": "• Show the sample K-1 visa foil and point out its single entry\n• Note the annotation naming the U.S. citizen fiance(e)\n• K-1: lets a person engaged to a U.S. citizen enter to marry"
+  },
+  "40": {
+    "say": "• Show the sample H-1B foil with multiple entries\n• H-1B: a nonimmigrant visa for specialty occupations requiring theoretical or technical expertise\n• The U.S. employer sponsors the worker temporarily"
+  },
+  "41": {
+    "say": "• Show the sample immigrant visa and its IV case number and IR1 category\n• Read the annotation: once endorsed, it serves as a temporary I-551 for one year\n• An immigrant visa allows permanent living and working in the U.S."
+  },
+  "42": {
+    "say": "• Show the sample B1/B2 foil with multiple entries\n• B1 covers business visits; B2 covers tourism; together often called the tourist visa\n• Grace Okafor entered on a B1/B2 visa in 2015"
+  },
+  "43": {
+    "say": "• CR-1 or IR-1: the married spouse visa\n• It lets a spouse of a U.S. citizen or LPR immigrate as a permanent resident\n• Point to the IR1 category on the card; Grace's case maps here"
+  },
+  "44": {
+    "say": "• The green card is officially the Permanent Resident Card\n• Point out the labeled security features, such as color-shifting ink and embedded RFID\n• It grants the right to live and work permanently in the U.S.",
+    "ask": "What is the official name of the green card?"
+  },
+  "45": {
+    "say": "• Visa application: through an embassy or consulate, with documents and an interview\n• Adjustment of status: getting a green card without leaving the U.S.\n• Consular processing: the path for people outside the U.S.\n• Grace is in Lagos, so her case goes through consular processing"
+  },
+  "46": {
+    "say": "• Form I-485: the application to register permanent residence or adjust status\n• Point out the USCIS-use-only block, the attorney G-28 section and the A-Number field\n• Part 1 collects the applicant's own information"
+  },
+  "47": {
+    "say": "• Form I-129F: the petition for an alien fiance(e)\n• In Part 1 the petitioner chooses K-1 fiance(e) or K-3 spouse\n• Point out the USCIS-use-only block"
+  },
+  "48": {
+    "say": "• Form I-9: Employment Eligibility Verification\n• Section 1: the employee's information and attestation\n• Section 2: the employer reviews List A, or List B and C, documents\n• Supplements A and B are separate pages"
+  },
+  "49": {
+    "say": "• G-1055: the USCIS fee schedule, 55 pages; always check it before filing\n• Pay by Form G-1650 for ACH or Form G-1450 for card\n• USCIS stopped accepting checks on Oct. 28, 2025\n• The schedule also lists fee exemptions; use it for the Okafor filing fees"
+  },
+  "50": {
+    "say": "• G-1145: requests an email or text when USCIS accepts a Lockbox filing\n• Clip it to the first page of the package\n• The notice includes the receipt number; USCIS also mails an I-797C within 10 days\n• Add one to each Okafor filing package"
+  },
+  "51": {
+    "say": "• Form I-90: the application to replace a green card, 7 pages\n• Part 1 collects the A-Number, full name and any name changes\n• It also asks for mailing and physical addresses"
+  },
+  "52": {
+    "say": "• Form I-129: the petition for a nonimmigrant worker, 36 pages\n• Part 1 is the petitioner, usually the employer\n• It asks for name, address, contact details and the FEIN, the federal employer tax number"
+  },
+  "53": {
+    "say": "• Form I-797: the USCIS Notice of Action\n• Find the receipt number, receipt date and full name on the sample\n• Also note the case type, notice date and notice type\n• Practice this on Samuel Okafor's receipt notice in the lab"
+  },
+  "54": {
+    "say": "• Form I-862, the Notice to Appear, starts removal proceedings\n• It states the allegations against the respondent\n• It orders them before an immigration judge at a set date, time and place"
+  },
+  "55": {
+    "say": "• Form I-385: the Alien Booking Record\n• It shows name, age, citizenship, date apprehended and A-file number\n• Also bond, transfer and release information, and fingerprints"
+  },
+  "56": {
+    "say": "• Form N-560: the Certificate of Citizenship\n• Find the certificate number, USCIS A-Number, date of birth and full name"
+  },
+  "57": {
+    "say": "• Form I-571: the Refugee Travel Document\n• Point out last and first name, date of birth and USCIS A-Number\n• Also the expiration date and the category of admission, Refugee",
+    "ask": "Which form starts removal proceedings?"
+  },
+  "58": {
+    "say": "• Step 1: a citizen or LPR files Form I-130 to establish the relationship\n• Step 2: USCIS approves and forwards it to the National Visa Center\n• Step 3: the beneficiary abroad completes Form DS-260\n• Steps 4 and 5: interview at the embassy or consulate, then entry as a permanent resident\n• Map Grace's case through each step"
+  },
+  "59": {
+    "say": "• PERM labor certification, if required, to show no qualified U.S. workers\n• The employer files Form I-140\n• Check the Visa Bulletin for current priority dates\n• Then I-485 inside the U.S. or DS-260 outside; an interview may be required"
+  },
+  "60": {
+    "say": "• Eligibility assessment: confirm all requirements are met\n• Complete Form N-400, the naturalization application, with the fee\n• Biometrics: fingerprints and other identifying information\n• Interview and 2025 civics test, 12 of 20 correct to pass, then the Oath of Allegiance"
+  },
+  "61": {
+    "say": "• File Form I-589 within one year of arrival and pay the $100 fee\n• Interview with an asylum officer, or before a judge if referred; some cases may be referred without an interview\n• If granted, the person may apply for a green card after one year",
+    "ask": "What form does a U.S. citizen file to start a family-based case?"
+  },
+  "62": {
+    "say": "• Eligibility drives a successful naturalization application; gather documents and involve the attorney\n• Requirement 1: LPR for five years, or three if married to a U.S. citizen\n• Requirement 2: continuous residence for the same period\n• An absence over six months is presumed to break it; one year or more breaks it"
+  },
+  "63": {
+    "say": "• Requirement 3: physical presence for at least half the period, 30 of 60 months or 18 of 36\n• Requirement 4: good moral character for the statutory period\n• Requirement 5: basic English reading, writing and speaking, with some exceptions"
+  },
+  "64": {
+    "say": "• Requirement 6: pass the 2025 civics test, up to 20 questions from 128, 12 correct to pass\n• Requirement 7: willingness to take the Oath of Allegiance\n• Requirement 8: at least 18 years old at filing"
+  },
+  "65": {
+    "say": "• Marriage to a U.S. citizen shortens the residency requirement to three years\n• Continuous residence and good moral character must still be shown\n• This will apply to Grace once she is a permanent resident married to Daniel"
+  },
+  "66": {
+    "say": "• Applicants with physical or developmental disabilities may qualify for exemptions\n• The exemption covers the English or civics requirements they cannot meet because of the disability"
+  },
+  "67": {
+    "say": "• Certain military service members may have expedited naturalization\n• Their requirements can differ from the standard rules",
+    "ask": "How long must a permanent resident married to a U.S. citizen wait to apply for naturalization?"
+  },
+  "68": {
+    "say": "• Recap: immigration is complex, with many pathways to entry and residency\n• A Virtual Assistant needs these basics to support clients and the practice\n• Collaborate with the attorney; never give legal advice or predict outcomes\n• Questions like Daniel's yes-or-no overstay question go to Atty. Alvarez"
+  },
+  "69": {
+    "say": "• Open the floor for questions on any part of the day\n• Revisit unclear terms using the glossary\n• Note open questions to follow up on"
+  },
+  "70": {
+    "say": "• Thank the group for their attention\n• Remind them the Practice Lab uses the Okafor case file\n• Point them to the Knowledge Check after the lab"
+  },
+  "71": {
+    "say": "• Close the session\n• Hand over to the Practice Lab: screen, map, prepare and flag the Okafor file\n• Then complete the Day 1 Knowledge Check"
+  }
+}

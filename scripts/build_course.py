@@ -32,3 +32,23 @@ if errors:
 out = "window.COURSE = " + json.dumps({"reviewedOn": "December 2, 2026", "days": days}, ensure_ascii=False, separators=(",", ":")) + ";\n"
 (root / "data/course.js").write_text(out, encoding="utf-8")
 print(f"wrote data/course.js: {len(days)} days, {sum(len(d['slides']) for d in days)} slides")
+
+# 🖥 Presenter view's talking points: content/scripts/dayN.json ({"<slide n>": {"say": "• …\n• …", "ask": "…?"}}) into data/scripts.js
+scripts, serrors = {}, []
+for d in days:
+    f = root / f"content/scripts/day{d['day']}.json"
+    if not f.exists():
+        serrors.append(f"day{d['day']}: no content/scripts/day{d['day']}.json"); continue
+    s = json.loads(f.read_text(encoding="utf-8"))
+    for sl in d["slides"]:
+        e = s.get(str(sl["n"]))
+        lines = (e or {}).get("say", "").split("\n")
+        if not e or not 2 <= len(lines) <= 6 or any(not l.startswith("• ") or len(l[2:].split()) > 25 for l in lines) or len(" ".join(lines).split()) > 125:
+            serrors.append(f"day{d['day']} slide {sl['n']}: talking points missing or outside the limits")
+        if e and e.get("ask") and not e["ask"].strip().endswith("?"):
+            serrors.append(f"day{d['day']} slide {sl['n']}: ask must be a question")
+    scripts[d["day"]] = s
+if serrors:
+    sys.exit("\n".join(serrors))
+(root / "data/scripts.js").write_text("window.SCRIPTS = " + json.dumps(scripts, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+print(f"wrote data/scripts.js: {sum(len(v) for v in scripts.values())} slides with talking points")
