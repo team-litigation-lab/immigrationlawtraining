@@ -63,7 +63,10 @@ export function reporter(name) {
     watch(page, where) {
       page.on("pageerror", (e) => r.fail(`no script errors · ${where()}`, e.message));
       page.on("requestfailed", (q) => { const u = q.url(); if (!/lsh-refresh\.js|fonts\.g|\/api\//.test(u)) r.fail(`request loads · ${where()}`, `${u} · ${q.failure()?.errorText}`); });
-      page.on("response", (s) => { const u = s.url(); if (s.status() >= 400 && !/\/api\/|lsh-refresh\.js|fonts\.g/.test(u)) r.fail(`file found · ${where()}`, `${s.status()} ${u}`); });
+      // the site answers a missing file with the app's page (200, text/html), so an image, script or stylesheet that comes back as HTML is missing too
+      page.on("response", (s) => { const u = s.url(); if (/\/api\/|lsh-refresh\.js|fonts\.g/.test(u)) return;
+        if (s.status() >= 400) r.fail(`file found · ${where()}`, `${s.status()} ${u}`);
+        else if (s.status() === 200 && ["image", "script", "stylesheet"].includes(s.request().resourceType()) && /text\/html/.test(s.headers()["content-type"] || "")) r.fail(`file found · ${where()}`, `missing (the site sent its page instead) ${u}`); });
     },
     done() {
       const n = (s) => rows.filter((x) => x.s === s).length;

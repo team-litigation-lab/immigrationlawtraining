@@ -22,12 +22,18 @@ const get = async (path, opt = {}) => {
   }
 };
 const post = (path, body, headers = {}) => get(path, { method: "POST", timeout: 120000, headers: { "content-type": "application/json", origin: BASE.slice(0, -1), ...headers }, body: typeof body === "string" ? body : JSON.stringify(body) });
+// The site answers a missing file with the app's page (200, text/html), so a file only counts as served when it comes back as its own type.
+const TYPES = { "": "text/html", html: "text/html", js: "javascript", png: "image/png", webp: "image/webp" };
+const served = (r, f) => r.status === 200 && (r.headers?.get("content-type") || "").includes(TYPES[(f.match(/\.(\w+)$/) || [])[1] || ""]);
+const why = (r) => `${r.status} ${r.headers?.get("content-type") || r.error || ""}`;
 
 // 1. the files
-for (const f of ["", "index.html", "data/course.js", "data/websims.js", "data/scripts.js", "data/roleplay.js", "grading.js", "assets/lsh-logo.png", "assets/bg-office.webp", "favicon.png", "blueprint.html"]) {
+for (const f of ["", "index.html", "data/course.js", "data/websims.js", "data/scripts.js", "data/roleplay.js", "grading.js", "assets/lsh-logo.png", "assets/bg-office.webp", "favicon.png"]) {
   const r = await get(f, { method: "HEAD" });
-  R.expect(r.status === 200, `served · /${f}`, `${r.status} ${r.error || ""}`);
+  R.expect(served(r, f), `served · /${f}`, why(r));
 }
+{ const r = await get("assets/slides/day1/0.webp", { method: "HEAD" });
+  R.expect(!served(r, "0.webp"), "a missing file isn't counted as served", why(r)); }
 // the live course data is the same as this repository's (a deploy that didn't finish, or an old cache, shows up here)
 {
   const live = await (await get("data/course.js")).text(), g = {};
@@ -42,7 +48,7 @@ for (const d of C.days) {
   for (const u of d.updates || []) for (const n of u.slides) imgs.push(`assets/slides/original/day${d.day}/${n}.webp`);
 }
 const missing = [];
-for (let i = 0; i < imgs.length; i += 16) await Promise.all(imgs.slice(i, i + 16).map(async (f) => { const r = await get(f, { method: "HEAD" }); if (r.status !== 200) missing.push(`${f} (${r.status})`); }));
+for (let i = 0; i < imgs.length; i += 16) await Promise.all(imgs.slice(i, i + 16).map(async (f) => { const r = await get(f, { method: "HEAD" }); if (!served(r, f)) missing.push(`${f} (${why(r)})`); }));
 R.expect(!missing.length, `all ${imgs.length} slide images are served`, missing.slice(0, 20).join(", "));
 
 // 2. the pages in a browser
