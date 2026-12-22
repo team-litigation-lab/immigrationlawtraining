@@ -92,16 +92,16 @@ npx wrangler secret put ANTHROPIC_API_KEY
 
 ## Deploying
 
-Cloudflare Workers Builds deploys the Worker (`immigrationlawtraining`) from the GitHub repository. It has two build triggers:
+Cloudflare Workers Builds deploys the Worker (`immigrationlawtraining`) from the GitHub repository. `main` is the production branch:
 
-| Trigger | Branch | Command | What it does |
-|---|---|---|---|
-| Production | the production branch set in Cloudflare → Workers & Pages → immigrationlawtraining → Settings → Build → Branch control | `npx wrangler deploy` | Updates the live site |
-| Preview | `main` | `npx wrangler preview` | Creates a Cloudflare Preview of `main`; doesn't change the live site |
+| A push to | Cloudflare runs | What it does |
+|---|---|---|
+| `main` | `npx wrangler deploy` | Updates the live site |
+| any other branch | `npx wrangler preview` | Creates or updates a Cloudflare Preview of that branch, at its own address; the live site doesn't change |
+
+So a change reaches trainees only after its pull request is merged into `main`, and the crawlers check every pull request first. The settings are in Cloudflare → Workers & Pages → immigrationlawtraining → Settings → Build → Branch control: the production branch, and **Enable Preview Builds**, which must stay on.
 
 The `previews` block in `wrangler.json` is what `npx wrangler preview` needs: the settings a Preview runs with. Keep its `vars` in step with the top-level `vars`. Previews don't get the production secret, so the graders report "not configured" there.
-
-**The production branch should be `main`.** Then a change reaches trainees only after it is reviewed and merged, and the crawlers have checked it. To set it: Cloudflare → Workers & Pages → immigrationlawtraining → Settings → Build → Branch control → Production branch → `main`, with the deploy command `npx wrangler deploy`. Then turn on non-production branch builds with `npx wrangler versions upload`, so other branches build a preview version without going live.
 
 ## Crawlers (automated checks)
 
