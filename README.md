@@ -90,6 +90,19 @@ npx wrangler secret put ANTHROPIC_API_KEY
 
 **Checks:** `npm install`, then `npm run check` (syntax plus `wrangler deploy --dry-run`).
 
+## Deploying
+
+Cloudflare Workers Builds deploys the Worker (`immigrationlawtraining`) from the GitHub repository. It has two build triggers:
+
+| Trigger | Branch | Command | What it does |
+|---|---|---|---|
+| Production | the production branch set in Cloudflare → Workers & Pages → immigrationlawtraining → Settings → Build → Branch control | `npx wrangler deploy` | Updates the live site |
+| Preview | `main` | `npx wrangler preview` | Creates a Cloudflare Preview of `main`; doesn't change the live site |
+
+The `previews` block in `wrangler.json` is what `npx wrangler preview` needs: the settings a Preview runs with. Keep its `vars` in step with the top-level `vars`. Previews don't get the production secret, so the graders report "not configured" there.
+
+**The production branch should be `main`.** Then a change reaches trainees only after it is reviewed and merged, and the crawlers have checked it. To set it: Cloudflare → Workers & Pages → immigrationlawtraining → Settings → Build → Branch control → Production branch → `main`, with the deploy command `npx wrangler deploy`. Then turn on non-production branch builds with `npx wrangler versions upload`, so other branches build a preview version without going live.
+
 ## Crawlers (automated checks)
 
 Three crawlers in `tests/crawlers/` check that the course works end to end. GitHub Actions runs them (`.github/workflows/crawlers.yml`) on every pull request, on every merge to `main`, and every night at 10:17 UTC. You can also start a run from the Actions tab with **Run workflow**. If the nightly run fails, the workflow opens an issue labelled `crawler`, or comments on the one already open.
