@@ -11,3 +11,5 @@ scripts
 tools
 content
 tests
+.wrangler
+.gitignore
