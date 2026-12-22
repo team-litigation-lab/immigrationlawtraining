@@ -1873,8 +1873,13 @@ function roleplayPage(n) {
 }
 // no call partner here: the trainee ticks the checklist points they met
 function selfCheck(day, c, S) {
-  app.querySelectorAll('.rp-ck li').forEach((li, i) => { li.tabIndex = 0; li.setAttribute('role', 'checkbox'); li.setAttribute('aria-checked', 'false'); li.style.cursor = 'pointer';
-    li.onclick = () => { S.result.met[i] = !S.result.met[i]; S.result.score = Math.round(100 * S.result.met.filter(Boolean).length / c.checklist.length); S.result.feedback = 'Self-assessed against the checklist.'; roleplayPage(day); selfCheck(day, c, S); }; });
+  app.querySelectorAll('.rp-ck li').forEach((li, i) => { li.tabIndex = 0; li.setAttribute('role', 'checkbox'); li.setAttribute('aria-checked', String(!!S.result.met[i])); li.style.cursor = 'pointer';
+    const tick = () => { S.result.met[i] = !S.result.met[i]; S.result.score = Math.round(100 * S.result.met.filter(Boolean).length / c.checklist.length); S.result.feedback = 'Self-assessed against the checklist.';
+      // the self-check is this call's score, as a graded call's is: one attempt per call, its latest ticks, the best kept
+      const p = dp(day); p.rp ||= {}; const o = p.rp[c.id] || {}; S.base ||= {best: o.best ?? 0, attempts: o.attempts || 0};
+      p.rp[c.id] = {score: S.result.score, best: Math.max(S.base.best, S.result.score), attempts: S.base.attempts + 1, by: 'self', at: new Date().toISOString()}; save();
+      roleplayPage(day); selfCheck(day, c, S); app.querySelectorAll('.rp-ck li')[i]?.focus(); };
+    li.onclick = tick; li.onkeydown = e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); tick(); } }; });
 }
 
 const caseBanner = L => `<div class="case4"><span aria-hidden="true">📁</span><div><small>Your Case</small><b>${esc(L.caseFile.client)}</b> · ${esc(L.caseFile.matter)}</div></div>`;

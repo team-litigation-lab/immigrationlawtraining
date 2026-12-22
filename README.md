@@ -90,6 +90,31 @@ npx wrangler secret put ANTHROPIC_API_KEY
 
 **Checks:** `npm install`, then `npm run check` (syntax plus `wrangler deploy --dry-run`).
 
+## Crawlers (automated checks)
+
+Three crawlers in `tests/crawlers/` check that the course works end to end. GitHub Actions runs them (`.github/workflows/crawlers.yml`) on every pull request, on every merge to `main`, and every night at 10:17 UTC. You can also start a run from the Actions tab with **Run workflow**. If the nightly run fails, the workflow opens an issue labelled `crawler`, or comments on the one already open.
+
+| Crawler | What it checks | When it runs |
+|---|---|---|
+| 🔗 **Links** (`links.mjs`) | Starts on the dashboard and follows every link to every page (98 pages, about 4,600 links). Every `#` link must go to a page the course has, and slide and activity links must stay inside their day. Every linked file, slide image and Revision Log original must exist. Outside links must open in a new tab; the LSH Academy Index is the one that opens in the same tab on purpose. Every outside website must answer. | Pull requests, merges, nightly |
+| 🧭 **Trainee flows** (`flows.mjs`) | Plays a new hire from empty progress. Day 2 starts locked. On every day, every slide image loads and the Step menu and Next work. All five Skill Activities and the Website Simulator score 100% with the right answers. The Case File workspace saves and a Live Roleplay call is saved. Passing the Knowledge Check opens the next day. Then the Final Assessment, Attendance and the Scorecard. Presenter view opens a slides window that follows Next. A simulated trainer uses Open Lessons and Switch View. Finally, every page is checked at 1366×768, 1440×900 and 390×844 for script errors, sideways scroll, and page scroll on laptops. | Pull requests, merges, nightly |
+| 🌐 **Live site** (`live.mjs`) | Checks the deployed Worker. The page, the data files and all slide images are served, and the live course matches this repository. The main pages render. The graders are configured. The Worker refuses another site's requests and malformed ones. The nightly run also makes one real call to each grader (Live Roleplay reply and score, work note, Takeaway), which costs a few cents. | Merges (after the deploy), nightly |
+
+A failure is a real problem: a broken link, a page that errors, a score that doesn't save, or a layout that scrolls. Websites that refuse automated visits (uscis.gov, state.gov and some court sites answer robots with 403) are listed as warnings to click by hand. A run's summary on GitHub lists every failure and warning, and the full reports are attached to the run.
+
+To run them on your own computer, install Playwright once:
+
+    npm install --no-save playwright@1.63.0 && npx playwright install chromium
+
+Then run all three crawlers, or one of them:
+
+    npm run crawl
+    npm run crawl:links
+    npm run crawl:flows
+    npm run crawl:live
+
+`npm run crawl` runs the links and trainee-flow crawlers; `npm run crawl:live` checks the deployed site. Add `CRAWL_AI=1` to `crawl:live` to make the real grader calls, and set `CRAWL_URL` to check another deployment. Reports land in `tests/crawlers/out/`, which is not committed. When you add a page, add its hash to `VALID_ROUTE` in `tests/crawlers/lib.mjs`, or the link crawler flags every link to it.
+
 ## Run
 Open `index.html` in a browser. To serve it instead, run `python3 -m http.server` and visit http://localhost:8000. No build step is needed to view.
 

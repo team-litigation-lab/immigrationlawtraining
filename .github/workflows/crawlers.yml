@@ -1,0 +1,103 @@
+# 🕷 The course crawlers (tests/crawlers): three bots that check the course works end to end.
+#   links  · every page and link, every file, every outside website
+#   flows  · a new hire's path through all five days with the right answers, the trainer tools, and every page at 3 screen sizes
+#   live   · the deployed site: files, slide images, pages, and the graders (with real grader calls on the nightly run)
+# They run on every pull request, on every merge to main, every night, and from the Actions tab (Run workflow).
+# A failing nightly run opens an issue (or comments on the open one) so nobody has to watch the Actions tab.
+name: Course crawlers
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 10 * * *"   # every day at 10:17 UTC (2:17 am in Las Vegas)
+  workflow_dispatch:
+    inputs:
+      ai:
+        description: "Make real grader calls on the live site (costs a few cents)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: crawlers-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  course:
+    name: Links and trainee flows
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the browser
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: The course data builds and validates
+        run: python3 -I scripts/build_course.py && git diff --exit-code -- data/
+      - name: "Crawler 1: links"
+        run: node tests/crawlers/links.mjs
+      - name: "Crawler 2: trainee flows"
+        if: always()
+        run: node tests/crawlers/flows.mjs
+      - name: Keep the reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawler-reports-course
+          path: tests/crawlers/out/
+          if-no-files-found: ignore
+
+  live:
+    name: Live site
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wait for Cloudflare to deploy this commit
+        if: github.event_name == 'push'
+        run: sleep 150
+      - name: Install the browser
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: "Crawler 3: live site"
+        env:
+          CRAWL_URL: https://immigrationlawtraining.legalsupporthelp.workers.dev
+          CRAWL_AI: ${{ (github.event_name == 'schedule' || inputs.ai) && '1' || '0' }}
+        run: node tests/crawlers/live.mjs
+      - name: Keep the reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawler-reports-live
+          path: tests/crawlers/out/
+          if-no-files-found: ignore
+
+  report:
+    name: Open an issue when the nightly run fails
+    needs: [course, live]
+    if: failure() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const title = "🕷 Course crawlers: the nightly check failed";
+            const body = `The nightly crawl found a problem. The run's summary lists each failed check, page and detail:\n\n${run}\n\nThe crawlers are in \`tests/crawlers/\`; see the README's "Crawlers" section to run one locally.`;
+            const open = await github.rest.issues.listForRepo({ ...context.repo, state: "open", labels: "crawler" });
+            if (open.data.length) await github.rest.issues.createComment({ ...context.repo, issue_number: open.data[0].number, body: `Failed again: ${run}` });
+            else await github.rest.issues.create({ ...context.repo, title, body, labels: ["crawler"] });
