@@ -4,7 +4,11 @@
   "type": "module",
   "scripts": {
     "build:course": "python3 -I scripts/build_course.py",
-    "check": "node --check grading.js && wrangler deploy --dry-run"
+    "check": "node --check grading.js && wrangler deploy --dry-run",
+    "crawl": "node tests/crawlers/run.mjs",
+    "crawl:links": "node tests/crawlers/links.mjs",
+    "crawl:flows": "node tests/crawlers/flows.mjs",
+    "crawl:live": "node tests/crawlers/live.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0"
