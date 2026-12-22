@@ -3,7 +3,7 @@
 // Checks:
 //   · every #hash link goes to a page the router has (an unknown hash silently falls back to the dashboard)
 //   · slide and activity links point inside the day (Day 4 has 85 slides, 5 activities ...)
-//   · every file link exists (blueprint.html, kb.html ...)
+//   · every link to a file in the course exists
 //   · every outside link opens in a new tab, except the LSH Academy Index, which opens in the same tab on purpose
 //   · every outside website answers. A 404 / 410 / dead domain fails; sites that refuse automated visits (uscis.gov and
 //     state.gov answer robots with 403) are listed as warnings to click by hand.
