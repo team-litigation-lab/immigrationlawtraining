@@ -1047,6 +1047,7 @@ html.share main.fit>section{padding:8px}
 <main id="app"><section class="band"><div class="wrap"><p class="eyebrow">Loading course</p></div></section></main>
 <footer class="band foot"><div class="wrap fnav" id="fnav"></div><div class="wrap"><b>© 2026 Legal Support Help. All Rights Reserved.</b> · LSH US Immigration Law Training · Lab case files use fictional clients for practice.</div></footer>
 
+<script src="js/lsh-staff.js"></script>   <!-- 🧑‍💼 the self-paced staff edition: first, so the course's script can ask it -->
 <script src="data/course.js"></script>
 <script src="data/websims.js"></script>
 <script src="data/scripts.js"></script>
@@ -1067,12 +1068,13 @@ const img = (d, n) => `assets/slides/day${d}/${n}.webp`;
 const PASS = 70;
 
 /* ---------- state: this trainee's record ---------- */
-const KEY = 'lsh-immig-progress-v2';
+const STAFF = !!(window.lshStaff && lshStaff.on());   // 🧑‍💼 the self-paced staff edition (js/lsh-staff.js): its own progress in this browser
+const KEY = 'lsh-immig-progress-v2' + (STAFF ? '-staff' : '');
 let P = null;
 try { P = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
 if (!P || typeof P !== 'object') {
   P = {rev: 0, batch: '', days: {}, final: null};
-  try { const old = JSON.parse(localStorage.getItem('lsh-immig-progress-v1') || '{}'); D.forEach(d => { if (old['d' + d.day]?.seen) P.days[d.day] = {seen: old['d' + d.day].seen}; }); } catch (e) {}
+  try { const old = JSON.parse(localStorage.getItem('lsh-immig-progress-v1') || '{}'); D.forEach(d => { if (!STAFF && old['d' + d.day]?.seen) P.days[d.day] = {seen: old['d' + d.day].seen}; }); } catch (e) {}
 }
 P.days ||= {};
 const dp = n => { const x = (P.days[n] ||= {}); x.seen ||= []; x.act ||= {}; x.tk ||= {}; return x; };
@@ -1108,7 +1110,7 @@ const SYS = [
   ['aig', 'AI Grader', "Each activity's written work note, graded against the case file; latest of 3 attempts"],
   ['tr', 'Trainer Review', "Your trainer's score on each day's work, with their note"],
   ['final', 'Final Assessment', 'Twenty-five questions across all five days, best attempt'],
-];
+].filter(([k]) => !STAFF || k !== 'tr');   // (nobody reviews the staff edition)
 
 /* ---------- runtime: identity, shared scorecards, AI grading ---------- */
 const RT = {user: null, db: null, uid: null, trainer: false, rows: [], names: {}, rev: {}, myRev: null, open: [], asTrainee: (() => { try { return sessionStorage.getItem('lsh-immig-view') === 'trainee'; } catch (e) { return false; } })()};
@@ -1152,7 +1154,7 @@ async function loadMyReview() {
 
 /* ---------- gating ---------- */
 // a day opens when the day before is passed; trainers see every day (not in 👁 Trainee view), and 🔓 Open Lessons opens a day for everyone
-const unlocked = day => day === 1 || SHARE || asTrainer() || RT.open.includes(day) || (dp(day - 1).kc?.best ?? -1) >= PASS;
+const unlocked = day => day === 1 || STAFF || SHARE || asTrainer() || RT.open.includes(day) || (dp(day - 1).kc?.best ?? -1) >= PASS;
 const seenPct = d => Math.round(100 * dp(d.day).seen.filter(k => k <= d.slides.length).length / d.slides.length);
 const labPct = d => avg([...Object.values(dp(d.day).act).map(a => a.score), dp(d.day).web?.score].filter(fin));
 
@@ -1162,17 +1164,17 @@ const PORTAL_URL = 'https://cm-training-activity.pages.dev/programs.html';   // 
    Trainers get 🔓 Open Lessons, 👁 Switch View and 🛡 Admin in place of the trainee's 🏅 Scorecard; 👁 Trainee view shows them the trainee's bar. */
 const asTrainer = () => RT.trainer && !RT.asTrainee;
 // the trainer's notes and guides: trainers, and anyone on a copy with no sign-in (the deployed site, where the trainer runs the room)
-const canTrain = () => asTrainer() || (!RT.user && !RT.asTrainee);
+const canTrain = () => !STAFF && (asTrainer() || (!RT.user && !RT.asTrainee));
 function nav(h) {
   const r = resumeTarget() || D[0];
   const on = k => ({lessons: /^day-\d(-s\d+|-slides|-notes)?$/.test(h), practice: h === 'practice' || /^day-\d-(lab|web)/.test(h), checks: h === 'checks' || h === 'final' || /^day-\d-quiz/.test(h), admin: /^(admin|updates)/.test(h) && h !== 'admin-open', open: h === 'admin-open', scorecards: h === 'scorecards', casefile: /^casefile/.test(h), tools: /^(tools|case-status|roleplay)/.test(h), guides: /^(guide|attendance|sop)/.test(h)})[k] ?? h === k;
   const a = (k, t, href) => `<a href="${href}" ${on(k) ? 'aria-current="page"' : ''}>${t}</a>`;
   const menu = (k, t, items) => `<div class="nmenu"><button type="button" class="navb ${on(k) ? 'cur' : ''}" aria-haspopup="true" aria-expanded="false">${t} ▾</button><div class="nmenu-p" role="menu">${items.map(([t2, href, ext]) => `<a role="menuitem" href="${href}"${ext ? ' target="_blank" rel="noopener"' : ''}>${t2}</a>`).join('')}</div></div>`;
   const tools = [['🧰 Know Your Tools', '#tools'], ['🔎 USCIS Case Status', '#case-status'], ['🌐 Website Simulators', '#day-' + r.day + '-web'], ['📞 Live Roleplay', '#roleplay'], ['🛂 Immigration Tools Lab ↗', ELEV8_LAB, 1]];
-  const guides = [['📚 LSH Atlas ↗', PORTAL + 'kb.html', 1], ['🗒 My Notes', '#day-' + r.day + '-notes'], ['🕘 Attendance', '#attendance'], ...(canTrain() ? [['🧑‍🏫 Facilitator Guide', '#guide'], ['📋 SOP Reference', '#sop-' + r.day]] : [])];
+  const guides = [['📚 LSH Atlas ↗', PORTAL + 'kb.html', 1], ['🗒 My Notes', '#day-' + r.day + '-notes'], ...(STAFF ? [] : [['🕘 Attendance', '#attendance']]), ...(canTrain() ? [['🧑‍🏫 Facilitator Guide', '#guide'], ['📋 SOP Reference', '#sop-' + r.day]] : [])];
   const end = asTrainer()
     ? a('open', '🔓 Open Lessons', '#admin-open') + `<button type="button" class="navb sw" id="swview">👁 Switch View</button>` + a('admin', '🛡 Admin', '#admin')
-    : a('scorecards', '🏅 Scorecard', '#scorecards') + (RT.user ? '' : a('admin', '🛡 Admin', '#admin')) + (RT.trainer ? `<button type="button" class="navb sw on" id="swview">👁 Trainer View</button>` : '');
+    : a('scorecards', '🏅 Scorecard', '#scorecards') + (RT.user || STAFF ? '' : a('admin', '🛡 Admin', '#admin')) + (RT.trainer ? `<button type="button" class="navb sw on" id="swview">👁 Trainer View</button>` : '');
   const el = document.getElementById('nav');
   el.innerHTML = a('overview', '📚 Dashboard', '#overview') + a('lessons', '📘 Lessons', '#day-' + r.day) + a('casefile', '📁 Case File', '#casefile-' + r.day) + a('practice', '🧪 Practice', '#practice') + a('checks', '✅ Knowledge Checks', '#checks') +
     menu('tools', '🧰 Tools', tools) + menu('guides', '📚 Guides', guides) + end + `<a class="portal" href="${PORTAL_URL}">🎓 LSH Academy Index</a>`;
@@ -2450,6 +2452,7 @@ function caseStatusPage(q) {
 function route() {
   const h = (location.hash || '#overview').slice(1);
   app.classList.add('fit');   // every page fits one laptop / desktop screen; long content scrolls inside its own panel (phones scroll as usual)
+  if (STAFF && /^(admin|attendance|guide|sop)/.test(h)) { location.replace('#overview'); return; }   // the trainer's pages
   nav(h);
   const m = h.match(/^day-(\d)(?:-(slides|notes|lab|web|quiz|quiz-tk|s(\d+)|lab-(\d)))?$/);
   const d = m && D.find(x => x.day === +m[1]);

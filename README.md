@@ -146,3 +146,7 @@ Slides with outdated rules or errors were corrected **in the original deck desig
 - Revision log: each `content/dayN.json` has an `updates` list giving the reason and sources for each revision. The portal shows the list, with before and after images, at `#updates`.
 
 Re-check the sources before each new cohort. Several items are in active litigation (H-1B $100,000 payment, annual asylum fee, Diversity Visa program), and EB-5 amounts adjust on January 1, 2027.
+
+## 🧑‍💼 Staff edition (self-paced)
+
+LSH staff take this same course from its Staff card on the LSH Training Portal: same site, nothing a trainer runs. The Portal's ticket names the topic `STAFF IMMIGRATION LAW`; `js/lsh-staff.js` (loaded before the course's own script) sees it, and then every day is open, the trainer's parts (Presenter view, attendance, facilitator guide, trainer review, rankings) are out, and the wording says staff instead of trainee. This course has no sign-in, so staff progress is kept in the browser, apart from a trainee's in the same browser (`lsh-immig-progress-v2-staff`), and no record of it reaches the Portal. For trainees and trainers nothing changes. Checked by `node tests/crawlers/staff.mjs`.

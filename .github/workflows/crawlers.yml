@@ -48,6 +48,9 @@ jobs:
       - name: "Crawler 2: trainee flows"
         if: always()
         run: node tests/crawlers/flows.mjs
+      - name: "Crawler 4: the self-paced staff edition"
+        if: always()
+        run: node tests/crawlers/staff.mjs
       - name: Keep the reports
         if: always()
         uses: actions/upload-artifact@v4
