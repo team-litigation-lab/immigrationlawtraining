@@ -9,6 +9,12 @@
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/api/*"]
   },
+  "kv_namespaces": [
+    {
+      "binding": "LSH_KV",
+      "id": "b121aa911590471bbad351d03274d7f4"
+    }
+  ],
   "vars": {
     "ANTHROPIC_MODEL": "claude-opus-5-5"
   },

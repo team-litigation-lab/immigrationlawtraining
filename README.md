@@ -149,4 +149,12 @@ Re-check the sources before each new cohort. Several items are in active litigat
 
 ## 🧑‍💼 Staff edition (self-paced)
 
-LSH staff take this same course from its Staff card on the LSH Training Portal: same site, nothing a trainer runs. The Portal's ticket names the topic `STAFF IMMIGRATION LAW`; `js/lsh-staff.js` (loaded before the course's own script) sees it, and then every day is open, the trainer's parts (Presenter view, attendance, facilitator guide, trainer review, rankings) are out, and the wording says staff instead of trainee. This course has no sign-in, so staff progress is kept in the browser, apart from a trainee's in the same browser (`lsh-immig-progress-v2-staff`), and no record of it reaches the Portal. For trainees and trainers nothing changes. Checked by `node tests/crawlers/staff.mjs`.
+LSH staff take this same course from its Staff card on the LSH Training Portal: same site, nothing a trainer runs. The Portal's ticket names the topic `STAFF IMMIGRATION LAW`; `js/lsh-staff.js` (loaded before the course's own script) sees it, and then every day is open, the trainer's parts (Presenter view, attendance, facilitator guide, trainer review, rankings) are out, and the wording says staff instead of trainee. For trainees and trainers nothing changes. Checked by `node tests/crawlers/staff.mjs`.
+
+**Progress is kept on the person's record**, so the Portal's Staff CLE completion report and Trainee Monitoring show it and it follows them to another browser:
+
+- `worker/staff.js` checks the Portal's ticket (`PORTAL_SSO_SECRET`, the Portal's own value) and keeps `ilstaff:trainee:<id>` and `ilstaff:progress:<id>` in the shared course KV (`LSH_KV`), as every other staff edition does. A day is done when its Knowledge Check is passed (70%), with the date it was first passed.
+- `js/staff-sync.js` signs the page in from the ticket, remembers it for 30 days, and sends progress within 15 seconds (a Knowledge Check at once). `js/staff-record.js` holds the rules both sides share.
+- Each person's copy in the browser has its own key, so people sharing a computer don't mix. Progress from before records existed (`lsh-immig-progress-v2-staff`) goes to the first person who opens the course in that browser from their Staff card.
+- When progress can't reach the record (opened without the Staff card, a session over 30 days old, access closed in Program Access, no answer), a line at the top of the page says so and it stays in the browser. An admin who opens the Staff card leaves no record.
+- Trainees still have no sign-in here: their progress stays in their browser. Checked by `node tests/crawlers/staff-record.mjs`.

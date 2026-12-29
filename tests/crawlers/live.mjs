@@ -71,6 +71,8 @@ R.expect(st.ok && st.configured, "the graders are configured (ANTHROPIC_API_KEY 
 {
   const r1 = await post("api/grade", { kind: "takeaway", day: 1, id: 0, answer: "test" }, { origin: "https://example.com" });
   R.expect(r1.status === 403, "the grader refuses another site's request (403)", r1.status);
+  const sr = await post("api/staff/open", { ticket: "x.y" }), sj = await sr.json().catch(() => ({}));
+  R.expect(sr.status === 401 && sj.code === "signature", "staff records are connected and refuse a made-up ticket", `${sr.status} ${sj.code || ""}`);
   const r2 = await post("api/grade", "{not json");
   R.expect(r2.status === 400, "the grader refuses a malformed request (400)", r2.status);
   const r3 = await post("api/grade", { kind: "note", day: 1, id: "no-such-activity", answer: "x" });

@@ -18,6 +18,7 @@ import "./window-shim.js";
 import "../data/course.js";
 import "../data/roleplay.js";
 import "../grading.js";
+import { staff } from "./staff.js";
 import Anthropic from "@anthropic-ai/sdk";
 
 const G = globalThis.LSH_GRADING, COURSE = globalThis.COURSE || { days: [] }, ROLEPLAY = globalThis.ROLEPLAY || {};
@@ -129,6 +130,7 @@ export default {
       if (request.method !== "POST") return fail("bad_request", 405);
       return roleplay(request, env);
     }
+    if (url.pathname.startsWith("/api/staff/")) return staff(request, env, url.pathname);   // 🧑‍💼 staff progress on their record
     if (url.pathname === "/api/grade/status") return json({ ok: true, configured: !!String(env.ANTHROPIC_API_KEY || "").trim() });
     return env.ASSETS.fetch(request);
   },
