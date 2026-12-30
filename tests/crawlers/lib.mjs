@@ -23,9 +23,15 @@ const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", "
   ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".woff2": "font/woff2" };
 
 // Serves the repository the way the Worker's assets do (unknown paths fall back to index.html), on a free port.
-export function serve() {
-  const srv = http.createServer((req, res) => {
+// api(request, path): answers /api/ itself (the staff records, worker/staff.js); without it there is no Worker here.
+export function serve(api) {
+  const srv = http.createServer(async (req, res) => {
     let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
+    if (api && p.startsWith("/api/staff/")) {
+      const parts = []; for await (const c of req) parts.push(c);
+      const r = await api(new Request(`http://${req.headers.host}${req.url}`, { method: req.method, headers: req.headers, body: req.method === "POST" ? Buffer.concat(parts) : undefined }), p);
+      res.writeHead(r.status, { "content-type": "application/json" }); return res.end(await r.text());
+    }
     if (p.startsWith("/api/")) { res.writeHead(404, { "content-type": "application/json" }); return res.end('{"ok":false,"error":"no_worker_here"}'); }
     let f = path.join(ROOT, p);
     if (!f.startsWith(ROOT)) { res.writeHead(403); return res.end(); }

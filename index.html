@@ -1048,6 +1048,8 @@ html.share main.fit>section{padding:8px}
 <footer class="band foot"><div class="wrap fnav" id="fnav"></div><div class="wrap"><b>© 2026 Legal Support Help. All Rights Reserved.</b> · LSH US Immigration Law Training · Lab case files use fictional clients for practice.</div></footer>
 
 <script src="js/lsh-staff.js"></script>   <!-- 🧑‍💼 the self-paced staff edition: first, so the course's script can ask it -->
+<script src="js/staff-record.js"></script>   <!-- 🧑‍💼 staff progress kept on their record: what it is … -->
+<script src="js/staff-sync.js"></script>   <!-- … and sending it (reads the Portal's ticket before it leaves the address) -->
 <script src="data/course.js"></script>
 <script src="data/websims.js"></script>
 <script src="data/scripts.js"></script>
@@ -1068,10 +1070,11 @@ const img = (d, n) => `assets/slides/day${d}/${n}.webp`;
 const PASS = 70;
 
 /* ---------- state: this trainee's record ---------- */
-const STAFF = !!(window.lshStaff && lshStaff.on());   // 🧑‍💼 the self-paced staff edition (js/lsh-staff.js): its own progress in this browser
-const KEY = 'lsh-immig-progress-v2' + (STAFF ? '-staff' : '');
+const STAFF = !!(window.lshStaff && lshStaff.on());   // 🧑‍💼 the self-paced staff edition (js/lsh-staff.js): progress on the person's own record (js/staff-sync.js)
+const BASE = 'lsh-immig-progress-v2', KEY = () => STAFF ? lshStaffSync.keyFor(BASE) : BASE;   // '' while the Portal's ticket is being checked
+const keep = () => { const k = KEY(); if (k) try { localStorage.setItem(k, JSON.stringify(P)); } catch (e) {} };
 let P = null;
-try { P = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+try { P = JSON.parse(localStorage.getItem(KEY()) || 'null'); } catch (e) {}
 if (!P || typeof P !== 'object') {
   P = {rev: 0, batch: '', days: {}, final: null};
   try { const old = JSON.parse(localStorage.getItem('lsh-immig-progress-v1') || '{}'); D.forEach(d => { if (!STAFF && old['d' + d.day]?.seen) P.days[d.day] = {seen: old['d' + d.day].seen}; }); } catch (e) {}
@@ -1079,7 +1082,7 @@ if (!P || typeof P !== 'object') {
 P.days ||= {};
 const dp = n => { const x = (P.days[n] ||= {}); x.seen ||= []; x.act ||= {}; x.tk ||= {}; return x; };
 let syncT = null;
-const save = () => { P.rev = (P.rev || 0) + 1; try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} clearTimeout(syncT); syncT = setTimeout(sync, 1200); };
+const save = now => { P.rev = (P.rev || 0) + 1; keep(); if (STAFF) lshStaffSync.changed(now === true); clearTimeout(syncT); syncT = setTimeout(sync, 1200); };
 
 /* ---------- grading systems (same model as the Case Management training) ---------- */
 const avg = a => a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length) : null;
@@ -1134,7 +1137,7 @@ async function boot() {
     if (RT.db && RT.uid) {
       const snap = await RT.db.doc('scorecards/' + RT.uid).get();
       const r = snap.exists ? snap.data() : null;
-      if (r?.state && (r.rev || 0) > (P.rev || 0)) { P = JSON.parse(JSON.stringify(r.state)); P.days ||= {}; try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} }
+      if (r?.state && (r.rev || 0) > (P.rev || 0)) { P = JSON.parse(JSON.stringify(r.state)); P.days ||= {}; keep(); }
       else if (P.rev) sync();
       await loadMyReview();
     }
@@ -2083,7 +2086,7 @@ function quizPage(d, focusTk) {
   const put = (band, body, cls) => { app.innerHTML = dayShell(d, 'quiz', band, body, cls); };
   const run = () => runCheck({qs: d.knowledgeCheck, title: `Knowledge Check · Day ${d.day}`, day: d.day,
     render: (b, x) => put(b, x),
-    onDone: s => { const k = p.kc || {best: 0, attempts: 0}; p.kc = {best: Math.max(k.best, s), last: s, attempts: k.attempts + 1, at: new Date().toISOString()}; save(); nav(location.hash.slice(1)); },
+    onDone: s => { const k = p.kc || {best: 0, attempts: 0}; const at = new Date().toISOString(), passedAt = k.passedAt || (k.best >= PASS ? k.at : s >= PASS ? at : undefined); p.kc = {best: Math.max(k.best, s), last: s, attempts: k.attempts + 1, at, passedAt}; save(true); nav(location.hash.slice(1)); },
     result: (s, right, res) => {
       const pass = s >= PASS;
       put(`<div class="x"><b>${pass ? 'Passed.' : 'Not yet passed.'} ${right} of ${d.knowledgeCheck.length} correct.</b><span>${pass ? (d.day < D.length ? `Day ${d.day + 1} is now open. Answer the two Takeaways below.` : 'All five days are done once each check is passed. Answer the two Takeaways below.') : `You need ${PASS}% to open the next day. Review the missed items and retake.`}</span></div><span class="big">${s}%</span>`,
@@ -2190,7 +2193,7 @@ async function scorecards() {
   const sysTable = `<div class="wp"><div class="lbl k">Grading systems and graders</div><p style="margin-top:0">Knowledge Checks and Skill Activity tasks are graded automatically. Takeaways and work notes are graded by the AI Grader against a rubric and the case file. Your trainer adds a Trainer Review for each day. The overall is the average of the systems with a score; you are <b>Ready</b> at ${READY}% or more with all five days passed.</p><div class="tbl"><table><thead><tr><th>Grading system</th><th>What it counts</th></tr></thead><tbody>${SYS.map(([, t, x]) => `<tr><td><b>${t}</b></td><td style="white-space:normal">${x}</td></tr>`).join('')}</tbody></table></div>${legend}</div>`;
   {
     const ms = systems(P);
-    head(`<div class="x"><b>Your Scorecard · ${ms.overall == null ? "–" : ms.overall + "%"}${resChip(ms.result)}</b><span>${RT.db && RT.uid ? 'Saved to the course and visible to your trainer.' : 'Saved in this browser. Open the course from its shared link to send scores to your trainer.'}</span></div>
+    head(`<div class="x"><b>Your Scorecard · ${ms.overall == null ? "–" : ms.overall + "%"}${resChip(ms.result)}</b><span>${STAFF ? (lshStaffSync.status() === 'saved' ? 'Saved to your training record.' : 'Kept in this browser only.') : RT.db && RT.uid ? 'Saved to the course and visible to your trainer.' : 'Saved in this browser. Open the course from its shared link to send scores to your trainer.'}</span></div>
       <label class="toolbar" style="color:var(--navy);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase">Batch ID <input id="batch" value="${esc(P.batch || '')}" maxlength="24" placeholder="e.g. IMM-2026-12"></label>`,
       personDetail(P, 'Your scores') + sysTable);
     const b = document.getElementById('batch'); let bt; b.oninput = () => { clearTimeout(bt); bt = setTimeout(() => { P.batch = b.value.trim(); save(); }, 600); };
@@ -2491,6 +2494,9 @@ const fnav = document.getElementById('fnav');
 const footNav = () => { const n = app.querySelector('.dk-nav'); if (n) { fnav.replaceChildren(n); fnav.dataset.owner = location.hash; } else if (fnav.firstChild && fnav.dataset.owner !== location.hash && !app.querySelector('#dk')) fnav.replaceChildren(); document.body.classList.toggle('has-fnav', !!fnav.firstChild); };
 new MutationObserver(footNav).observe(app, {childList: true, subtree: true});
 route();
+// 🧑‍💼 staff: their record and this browser's copy brought together, in place, so an open page keeps
+// writing to it; then the page is drawn again, unless a check, an activity or a call is on it
+if (STAFF) lshStaffSync.start({base: BASE, get: () => P, set: s => { const days = P.days; Object.assign(P, s, {days}); for (const n in s.days) Object.assign(dp(n), s.days[n]); keep(); if (!app.querySelector('.ladder') && !/-lab-|-web|roleplay/.test(location.hash)) route(); }, draw: () => { if (location.hash === '#scorecards') route(); }});
 if (window.claude?.use) boot(); else addEventListener('load', () => setTimeout(boot, 0));
 }
 </script>

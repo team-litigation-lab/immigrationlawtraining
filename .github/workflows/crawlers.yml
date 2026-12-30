@@ -51,6 +51,9 @@ jobs:
       - name: "Crawler 4: the self-paced staff edition"
         if: always()
         run: node tests/crawlers/staff.mjs
+      - name: "Crawler 5: staff progress on the person's own record"
+        if: always()
+        run: node tests/crawlers/staff-record.mjs
       - name: Keep the reports
         if: always()
         uses: actions/upload-artifact@v4
