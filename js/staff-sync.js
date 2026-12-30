@@ -6,6 +6,7 @@
      keyFor(base)            where this browser keeps the progress of whoever is here ("" while the ticket is being checked)
      start({base, get, set}) signs in and brings the record and this browser's copy together, then set(progress)
      changed(now)            the course saved: send it soon (now: within a second, for a Knowledge Check)
+     navHtml(), signOut()    the menu's 👤 name · Sign out
      status()                "saved" | "opening" | "admin" | "off" (this browser only) */
 (function () {
 "use strict";
@@ -76,6 +77,13 @@ if (on) {
   addEventListener("pagehide", function () { send(true); });
   document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") send(true); });
 }
-window.lshStaffSync = { start: start, changed: changed, status: function () { return state; },
+// who is signed in, and Sign out: what isn't sent yet goes first, then this browser forgets them (their copy stays under their own key)
+function navHtml() {
+  if (!on || !me || !me.id || state === "off") return "";
+  var e = function (s) { return String(s || "").replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); };
+  return '<a class="portal" id="staffout" href="#" title="Signed in as ' + e(me.name || me.id) + ': your progress saves to your training record. Sign out." onclick="lshStaffSync.signOut();return false">👤 ' + e(String(me.name || me.id).split(" ")[0]) + " · Sign out</a>";
+}
+function signOut() { send(true); state = "admin"; put(SESSION, null); location.href = "https://cm-training-activity.pages.dev/programs.html?index=staff"; }
+window.lshStaffSync = { start: start, navHtml: navHtml, signOut: signOut, changed: changed, status: function () { return state; },
   keyFor: function (base) { return state === "admin" || (ticket && state === "opening") ? "" : base + "-staff" + (me && me.id && state !== "off" ? "-" + me.id : ""); } };
 })();
