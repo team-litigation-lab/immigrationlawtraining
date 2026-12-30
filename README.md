@@ -92,16 +92,16 @@ npx wrangler secret put ANTHROPIC_API_KEY
 
 ## Deploying
 
-Cloudflare Workers Builds deploys the Worker (`immigrationlawtraining`) from the GitHub repository. `main` is the production branch:
+Cloudflare Workers Builds deploys the Worker (`immigrationlawtraining`) from the GitHub repository. Only `main` builds:
 
 | A push to | Cloudflare runs | What it does |
 |---|---|---|
 | `main` | `npx wrangler deploy` | Updates the live site |
-| any other branch | `npx wrangler preview` | Creates or updates a Cloudflare Preview of that branch, at its own address; the live site doesn't change |
+| any other branch | nothing | Branch previews are off, so nothing is built or published |
 
-So a change reaches trainees only after its pull request is merged into `main`, and the crawlers check every pull request first. The settings are in Cloudflare → Workers & Pages → immigrationlawtraining → Settings → Build → Branch control: the production branch, and **Enable Preview Builds**, which must stay on.
+So a change reaches trainees only once it is on `main`. The crawlers check every pull request before it is merged, and every push to `main` again, live site included. The settings are in Cloudflare → Workers & Pages → immigrationlawtraining → Settings → Build → Branch control: the production branch is `main`, and **Enable Preview Builds** is off.
 
-The `previews` block in `wrangler.json` is what `npx wrangler preview` needs: the settings a Preview runs with. Keep its `vars` in step with the top-level `vars`. Previews don't get the production secret, so the graders report "not configured" there.
+Keep previews off. A preview would also need the shared course storage (`LSH_KV`), which holds the real staff records, so it could change them. The `previews` block in `wrangler.json` matters only if previews are turned back on: then give previews storage of their own, keep its `vars` in step with the top-level `vars`, and expect the graders to report "not configured" there, since previews don't get the production secret.
 
 ## Crawlers (automated checks)
 
