@@ -1047,9 +1047,9 @@ html.share main.fit>section{padding:8px}
 <main id="app"><section class="band"><div class="wrap"><p class="eyebrow">Loading course</p></div></section></main>
 <footer class="band foot"><div class="wrap fnav" id="fnav"></div><div class="wrap"><b>© 2026 Legal Support Help. All Rights Reserved.</b> · LSH US Immigration Law Training · Lab case files use fictional clients for practice.</div></footer>
 
-<script src="js/lsh-staff.js"></script>   <!-- 🧑‍💼 the self-paced staff edition: first, so the course's script can ask it -->
+<script src="js/lsh-staff.js?v=2026.12.30k"></script>   <!-- 🧑‍💼 the self-paced staff edition: first, so the course's script can ask it -->
 <script src="js/staff-record.js"></script>   <!-- 🧑‍💼 staff progress kept on their record: what it is … -->
-<script src="js/staff-sync.js"></script>   <!-- … and sending it (reads the Portal's ticket before it leaves the address) -->
+<script src="js/staff-sync.js?v=2026.12.30k"></script>   <!-- … and sending it (reads the Portal's ticket before it leaves the address) -->
 <script src="data/course.js"></script>
 <script src="data/websims.js"></script>
 <script src="data/scripts.js"></script>
@@ -1180,7 +1180,7 @@ function nav(h) {
     : a('scorecards', '🏅 Scorecard', '#scorecards') + (RT.user || STAFF ? '' : a('admin', '🛡 Admin', '#admin')) + (RT.trainer ? `<button type="button" class="navb sw on" id="swview">👁 Trainer View</button>` : '');
   const el = document.getElementById('nav');
   el.innerHTML = a('overview', '📚 Dashboard', '#overview') + a('lessons', '📘 Lessons', '#day-' + r.day) + a('casefile', '📁 Case File', '#casefile-' + r.day) + a('practice', '🧪 Practice', '#practice') + a('checks', '✅ Knowledge Checks', '#checks') +
-    menu('tools', '🧰 Tools', tools) + menu('guides', '📚 Guides', guides) + end + `<a class="portal" href="${PORTAL_URL}">🎓 LSH Academy Index</a>`;
+    menu('tools', '🧰 Tools', tools) + menu('guides', '📚 Guides', guides) + end + `<a class="portal" href="${PORTAL_URL}">🎓 LSH Academy Index</a>` + (STAFF ? lshStaffSync.navHtml() : '');
   el.querySelectorAll('.nmenu > button').forEach(b => b.onclick = e => { e.stopPropagation(); const m = b.parentNode, o = !m.classList.contains('open'); el.querySelectorAll('.nmenu.open').forEach(x => { x.classList.remove('open'); x.firstChild.setAttribute('aria-expanded', 'false'); }); if (o) { m.classList.add('open'); b.setAttribute('aria-expanded', 'true'); } });
   const sw = document.getElementById('swview'); if (sw) sw.onclick = () => { RT.asTrainee = !RT.asTrainee; try { sessionStorage.setItem('lsh-immig-view', RT.asTrainee ? 'trainee' : ''); } catch (e) {} route(); };
 }
@@ -2167,7 +2167,7 @@ function personDetail(S, name, R, editId) {
     ${d.practiceLab.activities.map((a, i) => `<div class="kv"><span>${two(i + 1)} ${esc(a.title)}</span><span style="display:flex;flex-direction:column;gap:3px;align-items:flex-end">${chip(x.act?.[a.id]?.score ?? null, x.act?.[a.id] ? 'Tasks ' + x.act[a.id].score + '%' : null)}${chip(x.aig?.[a.id]?.score ?? null, x.aig?.[a.id] ? (x.aig[a.id].by === 'self' ? 'Self ' : 'AI ') + x.aig[a.id].score + '%' : null)}</span></div>`).join('')}
     ${WS_OF(d) ? `<div class="kv"><span>🌐 ${esc(WS_OF(d).title)}</span><span class="kvc">${chip(x.web?.score ?? null, x.web ? 'Website ' + x.web.score + '%' : null)}</span></div>` : ''}
     ${d.takeaways.map((t, i) => `<div class="kv"><span>Takeaway ${i + 1}${x.tk?.[i]?.by === 'self' ? ' (self)' : ''}</span>${chip(x.tk?.[i]?.score ?? null)}</div>`).join('')}
-    <div class="kv"><span>Trainer Review</span>${chip(rv?.score ?? null)}</div>${rv?.note && !editId ? `<p style="font-size:14px;margin:4px 0 0"><b>Trainer:</b> ${esc(rv.note)}</p>` : ''}
+    ${STAFF ? '' : `<div class="kv"><span>Trainer Review</span>${chip(rv?.score ?? null)}</div>`}${rv?.note && !editId ? `<p style="font-size:14px;margin:4px 0 0"><b>Trainer:</b> ${esc(rv.note)}</p>` : ''}
     ${editId ? `<div class="trv" data-day="${d.day}"><input type="number" min="0" max="100" inputmode="numeric" aria-label="Day ${d.day} trainer score" placeholder="Score 0–100" value="${rv?.score ?? ''}"><button class="btn pri" type="button">Save</button><textarea aria-label="Day ${d.day} trainer note" placeholder="Note to the trainee">${esc(rv?.note || '')}</textarea></div>` : ''}
     ${Object.keys(x.aig || {}).length ? `<details class="wk"><summary>Graded work notes</summary>${d.practiceLab.activities.filter(a => x.aig?.[a.id]?.draft).map(a => { const g = x.aig[a.id]; return `<p><b>${esc(a.title)} · ${g.score ?? '–'}%</b>${g.summary ? `\n${esc(g.summary)}` : ''}\n<i>${esc(g.draft)}</i></p>`; }).join('')}</details>` : ''}</div>`; }).join('')}</div></div>`;
 }
@@ -2194,9 +2194,9 @@ async function scorecards() {
   {
     const ms = systems(P);
     head(`<div class="x"><b>Your Scorecard · ${ms.overall == null ? "–" : ms.overall + "%"}${resChip(ms.result)}</b><span>${STAFF ? (lshStaffSync.status() === 'saved' ? 'Saved to your training record.' : 'Kept in this browser only.') : RT.db && RT.uid ? 'Saved to the course and visible to your trainer.' : 'Saved in this browser. Open the course from its shared link to send scores to your trainer.'}</span></div>
-      <label class="toolbar" style="color:var(--navy);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase">Batch ID <input id="batch" value="${esc(P.batch || '')}" maxlength="24" placeholder="e.g. IMM-2026-12"></label>`,
+      ${STAFF ? '' : `<label class="toolbar" style="color:var(--navy);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase">Batch ID <input id="batch" value="${esc(P.batch || '')}" maxlength="24" placeholder="e.g. IMM-2026-12"></label>`}`,
       personDetail(P, 'Your scores') + sysTable);
-    const b = document.getElementById('batch'); let bt; b.oninput = () => { clearTimeout(bt); bt = setTimeout(() => { P.batch = b.value.trim(); save(); }, 600); };
+    const b = document.getElementById('batch'); let bt; if (b) b.oninput = () => { clearTimeout(bt); bt = setTimeout(() => { P.batch = b.value.trim(); save(); }, 600); };
     return;
   }
 }
